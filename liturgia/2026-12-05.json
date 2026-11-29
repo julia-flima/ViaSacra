@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-05",
+  "gerado_em": "2026-11-29T08:47:38-03:00",
+  "calendario": {
+    "data": "2026-12-05",
+    "dia_semana": "Sábado",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 1,
+    "cor": "roxo",
+    "celebracao": "1ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 30,19-21.23-26",
+      "introducao": "Leitura do Livro do Profeta Isaías 30,19-21.23-26",
+      "aclamacao": null,
+      "texto": "Assim fala o Senhor, o Santo de Israel:\n\n\"Povo de Sião, que habitas em Jerusalém,\nnão terás motivo algum para chorar:\nele se comoverá à voz do teu clamor;\nlogo que te ouvir, ele atenderá.\n\nO Senhor decerto dará a todos\no pão da angústia e a água da aflição,\nnão se apartará mais de ti o teu mestre;\nteus olhos poderão vê-lo\n\ne teus ouvidos poderão ouvir a palavra de aviso atrás de ti:\n'O caminho é este para todos, segui por ele',\nsem desviar-vos à direita ou à esquerda.\n\nEle te dará chuva para a semente\nque tiveres semeado na terra,\ne o fruto da terra será abundante e rico;\nnesse dia, o teu rebanho pastará em vastas pastagens,\n\nteus bois e os animais que lavram a terra\ncomerão forragem salgada,\nlimpa com pá e peneira.\n\nHaverá em toda montanha alta\ne em toda colina elevada\narroios de água corrente,\nnum dia em que muitos serão mortos\ncom o desabamento de seus torreões.\n\nA lua brilhará como a luz do sol\ne o sol brilhará sete vezes mais,\ncomo a luz de sete dias,\nno dia em que o Senhor curar a ferida de seu povo\ne fizer sarar a lesão de sua chaga\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 146",
+      "refrao": "Felizes são aqueles, que esperam no Senhor!",
+      "estrofes": [
+        "Louvai o Senhor Deus, porque ele é bom,†\ncantai ao nosso Deus, porque é suave:*\nele é digno de louvor, ele o merece!",
+        "O Senhor reconstruiu Jerusalém,*\ne os dispersos de Israel juntou de novo.",
+        "ele conforta os corações despedaçados,*\nele enfaixa suas feridas e as cura;",
+        "fixa o número de todas as estrelas*\ne chama a cada uma por seu nome.",
+        "É grande e onipotente o nosso Deus,*\nseu saber não tem medida nem limites.",
+        "O Senhor Deus é o amparo dos humildes,*\nmas dobra até o chão os que são ímpios."
+      ],
+      "texto": "Louvai o Senhor Deus, porque ele é bom,†\ncantai ao nosso Deus, porque é suave:*\nele é digno de louvor, ele o merece!\n\nO Senhor reconstruiu Jerusalém,*\ne os dispersos de Israel juntou de novo.\n\nele conforta os corações despedaçados,*\nele enfaixa suas feridas e as cura;\n\nfixa o número de todas as estrelas*\ne chama a cada uma por seu nome.\n\nÉ grande e onipotente o nosso Deus,*\nseu saber não tem medida nem limites.\n\nO Senhor Deus é o amparo dos humildes,*\nmas dobra até o chão os que são ímpios.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 9,35-10,1.6-8",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 9,35-10,1.6-8",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. É o Senhor nosso juiz e nosso Rei. O Senhor legislador nos salvará.",
+      "texto": "Naquele tempo,\n\nJesus percorria todas as cidades e povoados,\nensinando em suas sinagogas,\npregando o Evangelho do Reino,\ne curando todo tipo de doença e enfermidade.\n\nVendo Jesus as multidões, compadeceu-se delas,\nporque estavam cansadas e abatidas,\ncomo ovelhas que não têm pastor.\nEntão disse a seus discípulos:\n\n\"A Messe é grande, mas os trabalhadores são poucos.\n\nPedi pois ao dono da messe\nque envie trabalhadores para a sua colheita!\"\n\n10,1\n\nE, chamando os seus doze discípulos\ndeu-lhes poder para expulsarem os espíritos maus\ne para curarem todo tipo de doença e enfermidade.\nEnviou-os com as seguintes recomendações:\n\n\"Ide, antes, às ovelhas perdidas da casa de Israel!\n\nEm vosso caminho, anunciai:\n'O Reino dos Céus está próximo'.\n\nCurai os doentes, ressuscitai os mortos,\npurificai os leprosos, expulsai os demônios.\nDe graça recebestes, de graça deveis dar!\"",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "IPLh1IIEsNs",
+    "salmo_video_titulo": "Salmo 146(147A)   (05/12/2026) Felizes são aqueles, que esperam no Senhor!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05.mp3?v=3a1052826e29d1c9",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=IPLh1IIEsNs",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 66.64,
+      "evangelho": 110.25
+    },
+    "liturgia_audio_hash": "3a1052826e29d1c9",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05-homilia.mp3?v=7a05f77f153712ea",
+    "homilia_audio_hash": "7a05f77f153712ea",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05.mp3?v=3a1052826e29d1c9",
+        "hash": "3a1052826e29d1c9",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 66.64,
+          "evangelho": 110.25
+        }
+      },
+      "pm_alex": {
+        "hash": "7e9ac3796e4869c3",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 66.94,
+          "evangelho": 110.61
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05-pm_alex.mp3?v=7e9ac3796e4869c3"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05-homilia.mp3?v=7a05f77f153712ea",
+        "hash": "7a05f77f153712ea"
+      },
+      "pm_alex": {
+        "hash": "7019fb6df346833e",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-05-homilia-pm_alex.mp3?v=7019fb6df346833e"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Jesus diz: «A seara é grande, mas os trabalhadores são poucos. Pedi ao dono da seara que mande trabalhadores para a sua seara» (...). Como um semeador, Deus saiu pelo mundo para semear com generosidade e colocou no coração do homem e da história o desejo do infinito, de uma vida plena, de uma salvação que o liberte. Por isso, a seara é grande: o Reino de Deus, como uma semente, germina no solo e as mulheres e os homens de hoje, mesmo quando parecem dominados por tantas outras coisas, esperam uma verdade maior, procuram um sentido mais pleno para as suas vidas, desejam a justiça, levam dentro de si um anseio de vida eterna. Por outro lado, são poucos os operários que vão trabalhar no campo semeado pelo Senhor e que, além disso, são capazes de reconhecer, com os olhos de Jesus, o bom trigo que está pronto para a colheita (cf. Jo 4, 35-38).\n\nHá algo grande que o Senhor quer fazer na nossa vida e na história da humanidade, mas poucos são aqueles que se apercebem disso, que param para acolher o dom, que o anunciam e o levam aos outros. (...) Para fazer isso, não são necessárias muitas ideias teóricas sobre conceitos pastorais: é preciso, acima de tudo, rezar ao Dono da messe. Com efeito, em primeiro lugar está a relação com o Senhor, cultivando o diálogo com Ele. Então, será Ele que nos tornará seus operários e nos enviará ao campo do mundo como testemunhas do seu Reino.\n\n( Papa Leão XIV, Angelus de 6 de julho de 2025 )",
+      "resumo": "Jesus diz: «A seara é grande, mas os trabalhadores são poucos. Pedi ao dono da seara que mande trabalhadores para a sua seara» (...). Como um semeador, Deus saiu pelo mundo para semear com generosidade e colocou no coração do homem e da história o desejo do infinito, de uma vida…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/05.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Confissões, I, 1",
+        "texto": "Tu és grande, Senhor, e muito digno de louvor. Tu mesmo nos incitas a louvar-te com prazer, porque nos fizeste para ti, e o nosso coração está inquieto enquanto não repousar em ti.",
+        "url": "https://www.newadvent.org/fathers/110101.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Confessiones) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Sabas, abade",
+      "resumo": "Sabas demonstrou ser um tipo enérgico quando, ainda jovem, saiu de casa para se tornar monge. Foi à Terra Santa e, na Palestina, fundou uma comunidade monacal, chamada \"Grande Laura\". Era severo na disciplina do convento, mas a sua força foi útil no combate à heresia monofisista. Faleceu em 532.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/05.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

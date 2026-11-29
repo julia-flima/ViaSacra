@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-03",
-  "gerado_em": "2026-11-28T08:37:34-03:00",
+  "gerado_em": "2026-11-29T08:47:30-03:00",
   "calendario": {
     "data": "2026-12-03",
     "dia_semana": "Quinta-feira",
@@ -52,17 +52,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "QG6H_ImQ3DI",
-    "salmo_video_titulo": "Salmo 117(118) (03/12/2026) Bendito é aquele que vem vindo em nome do Senhor!",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-03.mp3?v=7132eefec1aa8bfa",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=QG6H_ImQ3DI",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",
