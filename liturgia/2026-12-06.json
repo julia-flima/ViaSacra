@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-06",
+  "gerado_em": "2026-11-30T10:22:28-03:00",
+  "calendario": {
+    "data": "2026-12-06",
+    "dia_semana": "Domingo",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "roxo",
+    "celebracao": "2º Domingo do Advento",
+    "grau": "domingo",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 40,1-5.9-11",
+      "introducao": "Leitura do Livro do Profeta Isaías40,1-5.9-11",
+      "aclamacao": null,
+      "texto": "\"Consolai o meu povo, consolai-o!\n— diz o vosso Deus —.\n\nFalai ao coração de Jerusalém\ne dizei em alta voz que sua servidão acabou\ne a expiação de suas culpas foi cumprida;\nela recebeu das mãos do Senhor\no dobro por todos os seus pecados\".\n\nGrita uma voz:\n\"Preparai no deserto o caminho do Senhor,\naplainai na solidão a estrada de nosso Deus.\n\nNivelem-se todos os vales,\nrebaixem-se todos os montes e colinas;\nendireite-se o que é torto\ne alisem-se as asperezas:\n\na glória do Senhor então se manifestará,\ne todos os homens verão juntamente\no que a boca do Senhor falou.\n\nSobe a um alto monte,\ntu, que trazes a boa-nova a Sião;\nlevanta com força a tua voz,\ntu, que trazes a boa-nova a Jerusalém,\nergue a voz, não temas;\ndize às cidades de Judá: 'Eis o vosso Deus,\n\neis que o Senhor Deus vem com poder,\nseu braço tudo domina:\neis, com ele, sua conquista,\neis à sua frente a vitória.\n\nComo um pastor, ele apascenta o rebanho,\nreúne, com a força dos braços, os cordeiros\ne carrega-os ao colo;\nele mesmo tange as ovelhas-mães'\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 84(85),9ab-10.11-12.13-14",
+      "refrao": "Mostrai-nos, ó Senhor, vossa bondade,\ne a vossa salvação nos concedei!",
+      "estrofes": [
+        "Quero ouvir o que o Senhor irá falar: *\né a paz que ele vai anunciar;",
+        "a paz para o seu povo e seus amigos, *\npara os que voltam ao Senhor seu coração.",
+        "Está perto a salvação dos que o temem, *\ne a glória habitará em nossa terra.",
+        "A verdade e o amor se encontrarão, *\na justiça e a paz se abraçarão;",
+        "da terra brotará a fidelidade, *\ne a justiça olhará dos altos céus.",
+        "O Senhor nos dará tudo o que é bom, *\ne a nossa terra nos dará suas colheitas;",
+        "a justiça andará na sua frente *\ne a salvação há de seguir os passos seus."
+      ],
+      "texto": "Quero ouvir o que o Senhor irá falar: *\né a paz que ele vai anunciar;\n\na paz para o seu povo e seus amigos, *\npara os que voltam ao Senhor seu coração.\n\nEstá perto a salvação dos que o temem, *\ne a glória habitará em nossa terra.\n\nA verdade e o amor se encontrarão, *\na justiça e a paz se abraçarão;\n\nda terra brotará a fidelidade, *\ne a justiça olhará dos altos céus.\n\nO Senhor nos dará tudo o que é bom, *\ne a nossa terra nos dará suas colheitas;\n\na justiça andará na sua frente *\ne a salvação há de seguir os passos seus.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "2Pd 3,8-14",
+      "introducao": "Leitura da Segunda Carta de São Pedro3,8-14",
+      "aclamacao": null,
+      "texto": "Uma coisa vós não podeis desconhecer, caríssimos:\npara o Senhor, um dia é como mil anos\ne mil anos como um dia.\n\nO Senhor não tarda a cumprir sua promessa,\ncomo pensam alguns, achando que demora.\nEle está usando de paciência para convosco.\nPois não deseja que alguém se perca.\nAo contrário, quer que todos venham a converter-se.\n\nO dia do Senhor chegará como um ladrão,\ne então os céus acabarão com barulho espantoso;\nos elementos, devorados pelas chamas, se dissolverão,\ne a terra será consumida com tudo o que nela se fez.\n\nSe desse modo tudo se vai desintegrar,\nqual não deve ser o vosso empenho\nnuma vida santa e piedosa,\n\nenquanto esperais com anseio a vinda do Dia de Deus,\nquando os céus em chama se vão derreter,\ne os elementos, consumidos pelo fogo, se fundirão?\n\nO que nós esperamos, de acordo com a sua promessa,\nsão novos céus e uma nova terra,\nonde habitará a justiça.\n\nCaríssimos, vivendo nesta esperança,\nesforçai-vos para que ele vos encontre\nnuma vida pura e sem mancha e em paz.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Mc 1,1-8",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Marcos 1,1-8",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Preparai o caminho do Senhor;\nendireitai suas veredas.\nToda a carne há de ver\na salvação do nosso Deus.",
+      "texto": "Início do Evangelho de Jesus Cristo, Filho de Deus.\n\nEstá escrito no livro do profeta Isaías:\n\"Eis que envio meu mensageiro à tua frente,\npara preparar o teu caminho.\n\nEsta é a voz daquele que grita no deserto:\n'Preparai o caminho do Senhor,\nendireitai suas estradas!'\"\n\nFoi assim que João Batista apareceu no deserto,\npregando um batismo de conversão\npara o perdão dos pecados.\n\nToda a região da Judeia e todos os moradores de Jerusalém\niam ao seu encontro.\nConfessavam os seus pecados\ne João os batizava no rio Jordão.\n\nJoão se vestia com uma pele de camelo\ne comia gafanhotos e mel do campo.\n\nE pregava, dizendo:\n\"Depois de mim virá alguém mais forte do que eu.\nEu nem sou digno de me abaixar\npara desamarrar suas sandálias.\n\nEu vos batizei com água,\nmas ele vos batizará com o Espírito Santo\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "TUBdeXDSPNw",
+    "salmo_video_titulo": "Salmo 84(85). (06/12/2026) Mostrai-nos, ó Senhor, vossa bondade,    e a vossa salvação nos concedei!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06.mp3?v=92978c69184ec381",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=TUBdeXDSPNw",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 63.29,
+      "segunda_leitura": 123.66,
+      "evangelho": 182.75
+    },
+    "liturgia_audio_hash": "92978c69184ec381",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06-homilia.mp3?v=3d0a62df3e0ec49b",
+    "homilia_audio_hash": "3d0a62df3e0ec49b",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06.mp3?v=92978c69184ec381",
+        "hash": "92978c69184ec381",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.29,
+          "segunda_leitura": 123.66,
+          "evangelho": 182.75
+        }
+      },
+      "pm_alex": {
+        "hash": "cfbaa31c74d79c4e",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.33,
+          "segunda_leitura": 123.83,
+          "evangelho": 182.96
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06-pm_alex.mp3?v=cfbaa31c74d79c4e"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06-homilia.mp3?v=3d0a62df3e0ec49b",
+        "hash": "3d0a62df3e0ec49b"
+      },
+      "pm_alex": {
+        "hash": "9b75be1dea6143cc",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-06-homilia-pm_alex.mp3?v=9b75be1dea6143cc"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "João Batista é um homem muito amado pelas multidões, a ponto de ser temido pelas autoridades de Jerusalém. Teria sido fácil explorar esta fama, mas ele não cede de forma alguma à tentação do sucesso e da popularidade. Diante de Jesus, reconhece a própria pequenez e abre espaço para a grandeza d’Ele. Sabe que foi enviado para preparar o caminho do Senhor e, quando o Senhor vem, reconhece com alegria e humildade a sua presença, retirando-se de cena.\n\nQuão importante é para nós, hoje, o seu testemunho! Realmente, muitas vezes é dada uma demasiada importância à aprovação, ao consenso e à visibilidade, a ponto de condicionar as ideias, os comportamentos e os estados de espírito das pessoas, causando sofrimento e divisões, criando estilos de vida e de relacionamento efémeros, decepcionantes e aprisionadores. Na realidade, não precisamos desses “substitutos de felicidade”. A nossa alegria e grandeza não se baseiam em ilusões passageiras de sucesso e fama, mas em saber-nos amados e queridos pelo nosso Pai que está nos céus. (...)\n\nNão desperdicemos tempo e energia buscando o que é apenas aparência. Aprendamos com João Batista a manter o espírito vigilante, amando as coisas simples e as palavras sinceras, vivendo com sobriedade e profundidade de mente e coração, contentando-nos com o necessário e encontrando, de preferência todos os dias, um momento especial para nos determos em silêncio a rezar, refletir, escutar, enfim, “fazer deserto”, a fim de encontrar o Senhor e estar com Ele.\n\n( Papa Leão XIV, Angelus de 18 de janeiro de 2026 )",
+      "resumo": "João Batista é um homem muito amado pelas multidões, a ponto de ser temido pelas autoridades de Jerusalém. Teria sido fácil explorar esta fama, mas ele não cede de forma alguma à tentação do sucesso e da popularidade. Diante de Jesus, reconhece a própria pequenez e abre espaço…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/06.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Nicolau de Bari, bispo de Mira",
+      "resumo": "São Nicolau é um dos Santos mais populares e amados, por causa da tradição que elegeu como Santo protetor das crianças e dos jovens. A sua festa litúrgica é dia 6 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/06/s--nicolau-de-bari--bispo-de-mira.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Asela, virgem romana",
+      "resumo": "Asela, colaboradora de São Jerônimo, viveu em Roma, no século IV, como monja de clausura. Ao consagrar-se ao Senhor, praticou o jejum e a penitência, ajudava os pobres e visitava, à noite, os túmulos dos mártires, sem se descuidar da oração. O historiador Paládio também escreveu sobre ela.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/06.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
