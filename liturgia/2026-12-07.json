@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-01T17:49:59-03:00",
+  "calendario": {
+    "data": "2026-12-07",
+    "dia_semana": "Segunda-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "branco",
+    "celebracao": "Santo Ambrósio, bispo e doutor da Igreja, Memória",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 35,1-10",
+      "introducao": "Leitura do Livro do Profeta Isaías 35,1-10",
+      "aclamacao": null,
+      "texto": "Alegre-se a terra que era deserta e intransitável,\nexulte a solidão e floresça como um lírio.\n\nGermine e exulte\nde alegria e louvores.\nFoi-lhe dada a glória do Líbano,\no esplendor do Carmelo e de Saron;\nseus habitantes verão a glória do Senhor,\na majestade do nosso Deus.\n\nFortalecei as mãos enfraquecidas\ne firmai os joelhos debilitados.\n\nDizei às pessoas deprimidas:\n\"Criai ânimo, não tenhais medo!\nVede, é vosso Deus,\né a vingança que vem, é a recompensa de Deus;\né ele que vem para vos salvar\".\n\nEntão se abrirão os olhos dos cegos\ne se descerrarão os ouvidos dos surdos.\n\nO coxo saltará como um cervo\ne se desatará a língua dos mudos,\nassim como brotarão águas no deserto\ne jorrarão torrentes no ermo.\n\nA terra árida se transformará em lago,\ne a região sedenta, em fontes d'água;\nnas cavernas onde viviam dragões\ncrescerá o caniço e o junco.\n\nAli haverá uma vereda e um caminho;\no caminho se chamará estrada santa:\npor ela não passará o impuro;\nmas será uma estrada reta\nem que até os débeis não se perderão.\n\nAli não existem leões,\nnão andam por ela animais de predadores,\nnem mesmo aparecem lá;\nos que forem libertados, poderão percorrê-la,\n\nos que o Senhor salvou, voltarão para casa.\nEles virão a Sião cantando louvores,\ncom infinita alegria brilhando em seus rostos:\ncheios de gozo e contentamento,\nnão mais conhecerão a dor e o pranto\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 84(85),9ab-10.11-12.13-14",
+      "refrao": "Eis que vem o nosso Deus! Ele vem para salvar.",
+      "estrofes": [
+        "Quero ouvir o que o Senhor irá falar:*\né a paz que ele vai anunciar;",
+        "a paz para o seu povo e seus amigos,*\npara os que voltam ao Senhor seu coração.",
+        "Está perto a salvação dos que o temem,*\ne a glória habitará em nossa terra.",
+        "A verdade e o amor se encontrarão,*\na justiça e a paz se abraçarão;",
+        "da terra brotará a fidelidade,*\ne a justiça olhará dos altos céus.",
+        "O Senhor nos dará tudo o que é bom,*\ne a nossa terra nos dará suas colheitas;",
+        "a justiça andará na sua frente*\ne a salvação há de seguir os passos seus."
+      ],
+      "texto": "Quero ouvir o que o Senhor irá falar:*\né a paz que ele vai anunciar;\n\na paz para o seu povo e seus amigos,*\npara os que voltam ao Senhor seu coração.\n\nEstá perto a salvação dos que o temem,*\ne a glória habitará em nossa terra.\n\nA verdade e o amor se encontrarão,*\na justiça e a paz se abraçarão;\n\nda terra brotará a fidelidade,*\ne a justiça olhará dos altos céus.\n\nO Senhor nos dará tudo o que é bom,*\ne a nossa terra nos dará suas colheitas;\n\na justiça andará na sua frente*\ne a salvação há de seguir os passos seus.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 5,17-26",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 5,17-26",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Eis que o rei há de vir, Senhor da terra,\nele mesmo de nós afastará o jugo do nosso cativeiro.",
+      "texto": "Um dia Jesus estava ensinando.\nE à sua volta estavam sentados fariseus e doutores da Lei,\nvindos de todas as aldeias\nda Galileia, da Judeia e de Jerusalém.\nE a virtude do Senhor o levava a curar.\n\nUns homens traziam um paralítico num leito\ne procuravam fazê-lo entrar para apresentá-lo.\n\nMas, não achando por onde introduzi-lo,\ndevido à multidão, subiram ao telhado\ne por entre as telhas o desceram com o leito\nno meio da assembleia diante de Jesus.\n\nVendo-lhes a fé, ele disse:\n\"Homem, teus pecados estão perdoados\".\n\nOs escribas e fariseus começaram a murmurar, dizendo:\n\"Quem é este que assim blasfema?\nQuem pode perdoar os pecados senão Deus?\n\nConhecendo-lhes os pensamentos,\nJesus respondeu, dizendo:\n\"Por que murmurais em vossos corações?\n\nO que é mais fácil dizer:\n'teus pecados estão perdoados',\nou dizer: 'levanta-te e anda'?\n\nPois, para que saibais que o Filho do homem\ntem na terra poder de perdoar os pecados\n- disse ao paralítico - eu te digo:\nlevanta-te, pega o leito e vai para casa' \".\n\nImediatamente, diante deles, ele se levantou,\ntomou o leito e foi para casa, louvando a Deus.\n\nTodos ficaram fora de si, glorificavam a Deus\ne cheios de temor diziam:\n\"Hoje vimos coisas maravilhosas!\"",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "opuWxGAPuZ0",
+    "salmo_video_titulo": "Salmo 84(85).   (07/12/2026). Eis que vem o nosso Deus! Ele vem para salvar.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07.mp3?v=f52c31065ace112c",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=opuWxGAPuZ0",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 81.13,
+      "evangelho": 128.39
+    },
+    "liturgia_audio_hash": "f52c31065ace112c",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07-homilia.mp3?v=75a6cf98aa0165ce",
+    "homilia_audio_hash": "75a6cf98aa0165ce",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07.mp3?v=f52c31065ace112c",
+        "hash": "f52c31065ace112c",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 81.13,
+          "evangelho": 128.39
+        }
+      },
+      "pm_alex": {
+        "hash": "258fd92c3bbb654b",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 81.41,
+          "evangelho": 128.76
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07-pm_alex.mp3?v=258fd92c3bbb654b"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07-homilia.mp3?v=75a6cf98aa0165ce",
+        "hash": "75a6cf98aa0165ce"
+      },
+      "pm_alex": {
+        "hash": "f2752341058a283c",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07-homilia-pm_alex.mp3?v=f2752341058a283c"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Tendo visto a sua fé, Ele diz ao paralítico: \"Filho, os teus pecados estão perdoados\" (Mc 2, 5). Agindo deste modo, Ele demonstra que deseja purificar em primeiro lugar o espírito. O paralítico é a imagem de cada ser humano impedido, pelo pecado, de se movimentar livremente, de caminhar pela vereda do bem e de dar o melhor de si mesmo.\n\nCom efeito, inserindo-se na alma, o mal amarra o homem com os laços da falsidade, da ira, da inveja e dos outros pecados, paralisando-o pouco a pouco. Por isso Jesus, suscitando o escândalo dos escribas presentes, diz primeiro: \"os teus pecados estão perdoados\", e só depois, para demonstrar a autoridade que lhe tinha sido conferida por Deus para perdoar os pecados, acrescenta: \"Levanta-te, toma o teu leito e vai para casa\" (Mc 2, 11), purificando-o completamente.\n\nA mensagem é clara: paralisado pelo pecado,o homem tem necessidade da misericórdia de Deus, que Cristo veio transmitir-lhe a fim de que, purificado no coração, toda a sua existência possa reflorescer. Também hoje a humanidade traz em si os sinais do pecado, que a impede de progredir rapidamente nos valores da fraternidade, da justiça e da paz, que contudo ela se propôs em declarações solenes. Por quê? O que é que obstaculiza o seu caminho? O que é que paralisa este desenvolvimento integral? Sabemos bem que, no plano histórico, as causas são múltiplas, e o problema é complexo. Todavia, a Palavra de Deus convida-nos a ter um olhar de fé e a confiar, como as pessoas que levaram o paralítico, que só Jesus pode curar verdadeiramente. (...) Apenas o amor de Deus pode renovar o coração do homem, e somente se se purificar no coração, é que a humanidade paralisada poderá levantar-se e caminhar. O amor de Deus é a verdadeira força que renova o mundo.\n\n( Papa Bento XVI, Angelus de 19 de fevereiro de 2006 )",
+      "resumo": "Tendo visto a sua fé, Ele diz ao paralítico: \"Filho, os teus pecados estão perdoados\" (Mc 2, 5). Agindo deste modo, Ele demonstra que deseja purificar em primeiro lugar o espírito. O paralítico é a imagem de cada ser humano impedido, pelo pecado, de se movimentar livremente, de…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/07.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "O Sermão do Senhor na Montanha, I, 1, 1",
+        "texto": "Quem meditar com piedade e sobriedade o sermão que Nosso Senhor Jesus Cristo pronunciou no monte, tal como o lemos no Evangelho segundo Mateus, encontrará nele, quanto aos bons costumes, a norma perfeita da vida cristã.",
+        "url": "https://www.newadvent.org/fathers/16011.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (De Sermone Domini in Monte). Este trecho abre também a Catena Aurea de São Tomás de Aquino sobre Mt 5 em várias edições; curadoria aberta à comunidade."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Ambrósio, bispo de Milão e doutor da Igreja",
+      "resumo": "Santo Ambrósio é um dos grandes Doutores da Igreja do Ocidente. Bispo de Milão, autor de célebres hinos e textos litúrgicos e promotor dos estudos de Mariologia, Ambrósio personificou o papel ideal de pastor. A Igreja recorda este santo, inflexível contra as heresias, em 7 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/07/s--ambrosio--bispo-de-milao-e-doutor-da-igreja.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
