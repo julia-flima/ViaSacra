@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-08",
+  "gerado_em": "2026-12-02T23:00:14-03:00",
+  "calendario": {
+    "data": "2026-12-08",
+    "dia_semana": "Terça-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "branco",
+    "celebracao": "Imaculada Conceição da Bem-aventurada Virgem Maria, Solenidade",
+    "grau": "solenidade",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Gn 3,9-15.20",
+      "introducao": "Leitura do Livro do Gênesis 3,9-15.20",
+      "aclamacao": null,
+      "texto": "O Senhor Deus chamou Adão, dizendo:\n\"Onde estás?\"\n\nE ele respondeu:\n\"Ouvi tua voz no jardim,\ne fiquei com medo porque estava nu; e me escondi\".\n\nDisse-lhe o Senhor Deus:\n\"E quem te disse que estavas nu?\nEntão comeste da árvore,\nde cujo fruto te proibi comer?\"\n\nAdão disse:\n\"A mulher que tu me deste por companheira,\nfoi ela que me deu do fruto da árvore, e eu comi\".\n\nDisse o Senhor Deus à mulher:\n\"Por que fizeste isso?\"\nE a mulher respondeu:\n\"A serpente enganou-me e eu comi\".\n\nEntão o Senhor Deus disse à serpente:\n\"Porque fizeste isso, serás maldita\nentre todos os animais domésticos\ne todos os animais selvagens!\nRastejarás sobre o ventre\ne comerás pó todos os dias da tua vida!\n\nPorei inimizade entre ti e a mulher,\nentre a tua descendência e a dela.\nEsta te ferirá a cabeça\ne tu lhe ferirás o calcanhar\".\n\nE Adão chamou à sua mulher \"Eva\",\nporque ela é a mãe de todos os viventes.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 97(98),1.2-3ab.3cd-4",
+      "refrao": "Cantai ao Senhor Deus um canto novo,\nporque ele fez prodígios!",
+      "estrofes": [
+        "Cantai ao Senhor Deus um canto novo, *\nporque ele fez prodígios!\nSua mão e o seu braço forte e santo *\nalcançaram-lhe a vitória.",
+        "O Senhor fez conhecer a salvação, *\ne às nações, sua justiça;",
+        "recordou o seu amor sempre fiel *\npela casa de Israel.",
+        "Os confins do universo contemplaram *\na salvação do nosso Deus.",
+        "Aclamai o Senhor Deus, ó terra inteira, *\nalegrai-vos e exultai!"
+      ],
+      "texto": "Cantai ao Senhor Deus um canto novo, *\nporque ele fez prodígios!\nSua mão e o seu braço forte e santo *\nalcançaram-lhe a vitória.\n\nO Senhor fez conhecer a salvação, *\ne às nações, sua justiça;\n\nrecordou o seu amor sempre fiel *\npela casa de Israel.\n\nOs confins do universo contemplaram *\na salvação do nosso Deus.\n\nAclamai o Senhor Deus, ó terra inteira, *\nalegrai-vos e exultai!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "Ef 1,3-6.11-12",
+      "introducao": "Leitura da Carta de São Paulo aos Efésios 1,3-6.11-12",
+      "aclamacao": null,
+      "texto": "Bendito seja Deus,\nPai de nosso Senhor Jesus Cristo.\nEle nos abençoou com toda a bênção do seu Espírito\nem virtude de nossa união com Cristo, no céu.\n\nEm Cristo, ele nos escolheu,\nantes da fundação do mundo,\npara que sejamos santos e irrepreensíveis\nsob o seu olhar, no amor.\n\nEle nos predestinou para sermos seus filhos adotivos\npor intermédio de Jesus Cristo,\nconforme a decisão da sua vontade,\n\npara o louvor da sua glória\ne da graça com que ele nos cumulou no seu Bem-amado.\n\nNele também nós recebemos a nossa parte.\nSegundo o projeto daquele\nque conduz tudo conforme a decisão de sua vontade,\nnós fomos predestinados\n\na sermos, para o louvor de sua glória,\nos que de antemão colocaram a sua esperança em Cristo.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Lc 1,26-38",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,26-38",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Maria, alegra-te, ó cheia de graça, o Senhor é contigo!",
+      "texto": "Naquele tempo,\n\nno sexto mês, o anjo Gabriel foi enviado por Deus\na uma cidade da Galileia, chamada Nazaré,\n\na uma virgem, prometida em casamento\na um homem chamado José.\nEle era descendente de Davi\ne o nome da Virgem era Maria.\n\nO anjo entrou onde ela estava e disse:\n\"Alegra-te, cheia de graça,\no Senhor está contigo!\"\n\nMaria ficou perturbada com estas palavras\ne começou a pensar\nqual seria o significado da saudação.\n\nO anjo, então, disse-lhe:\n\"Não tenhas medo, Maria,\nporque encontraste graça diante de Deus.\n\nEis que conceberás e darás à luz um filho,\na quem porás o nome de Jesus.\n\nEle será grande,\nserá chamado Filho do Altíssimo,\ne o Senhor Deus lhe dará o trono de seu pai Davi.\n\nEle reinará para sempre sobre os descendentes de Jacó,\ne o seu reino não terá fim\".\n\nMaria perguntou ao anjo:\n\"Como acontecerá isso,\nse eu não conheço homem algum?\"\n\nO anjo respondeu:\n\"O Espírito virá sobre ti,\ne o poder do Altíssimo te cobrirá com sua sombra.\nPor isso, o menino que vai nascer\nserá chamado Santo, Filho de Deus.\n\nTambém Isabel, tua parenta,\nconcebeu um filho na velhice.\nEste já é o sexto mês\ndaquela que era considerada estéril,\n\nporque para Deus nada é impossível\".\n\nMaria, então, disse:\n\"Eis aqui a serva do Senhor;\nfaça-se em mim segundo a tua palavra!\"\nE o anjo retirou-se.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "JYE_S_Dp1RI",
+    "salmo_video_titulo": "Salmo  97(98)   (08/12/2026). Cantai ao Senhor Deus um canto novo,porque ele fez prodígios!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08.mp3?v=81455c33a9d0673d",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=JYE_S_Dp1RI",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 56.42,
+      "segunda_leitura": 98.26,
+      "evangelho": 143.28
+    },
+    "liturgia_audio_hash": "81455c33a9d0673d",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia.mp3?v=71745e015864a9fa",
+    "homilia_audio_hash": "71745e015864a9fa",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08.mp3?v=81455c33a9d0673d",
+        "hash": "81455c33a9d0673d",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 56.42,
+          "segunda_leitura": 98.26,
+          "evangelho": 143.28
+        }
+      },
+      "pm_alex": {
+        "hash": "14420582ad137111",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 56.34,
+          "segunda_leitura": 98.35,
+          "evangelho": 143.37
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-pm_alex.mp3?v=14420582ad137111"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia.mp3?v=71745e015864a9fa",
+        "hash": "71745e015864a9fa"
+      },
+      "pm_alex": {
+        "hash": "af9225685058e340",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia-pm_alex.mp3?v=af9225685058e340"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Hoje celebramos a Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria. Expressamos a nossa alegria porque o Pai do Céu a quis «inteiramente imune da mancha do pecado original» (cf. B. Pio IX, Const. ap. Ineffabilis Deus , 8 de dezembro de 1854). (...) O Senhor concedeu a Maria a graça extraordinária de um coração totalmente puro, em vista de um milagre ainda maior: a vinda ao mundo, como homem, do Cristo Salvador.\n\nA Virgem recebeu esta notícia, com o espanto típico dos humildes, pela saudação do Anjo: «Salve, ó cheia de graça, o Senhor está contigo» e com fé respondeu o seu “sim”: «Eis a serva do Senhor: faça-se em mim segundo a tua palavra». (...) O dom da plenitude da graça, na jovem de Nazaré, pôde dar fruto porque ela, na sua liberdade, o acolheu abraçando o projeto de Deus. O Senhor age sempre assim: faz-nos grandes dons, mas deixa-nos livres para os aceitar ou não. (...) Assim, esta festa, que nos alegra pela beleza imaculada da Mãe de Deus, convida-nos também a acreditar como ela acreditou, dando o nosso consentimento generoso à missão para a qual o Senhor nos chama. O milagre que aconteceu a Maria na sua concepção renovou-se para nós no Batismo: lavados do pecado original, tornamo-nos filhos de Deus, sua morada e templos do Espírito Santo. (...)\n\nCaríssimos, grande é o dom da Imaculada Conceição, mas também o é o dom do Batismo que recebemos! O “sim\" da Mãe do Senhor é maravilhoso, mas o nosso também pode sê-lo, se renovado todos os dias com fidelidade, gratidão, humildade e perseverança, na oração e nas obras concretas de amor, desde os gestos mais extraordinários até aos compromissos e serviços mais quotidianos, para que Jesus seja conhecido, acolhido e amado em toda a parte e a sua salvação chegue a todos.\n\n( Papa Leão XIV, Angelus de 8 de dezembro de 2025 )",
+      "resumo": "Hoje celebramos a Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria. Expressamos a nossa alegria porque o Pai do Céu a quis «inteiramente imune da mancha do pecado original» (cf. B. Pio IX, Const. ap. Ineffabilis Deus , 8 de dezembro de 1854). (...) O Senhor…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/08.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Eutiquiano papa, no cemitério de Calisto",
+      "resumo": "Eutiquiano nasceu, no século III, em Luni, mais tarde destruída pelos Normandos. Foi eleito Papa em 275. Durante o seu pontificado, combateu a heresia maniqueísta e promoveu um culto particular aos mártires, tanto que foi inserido no Martirológio, após a sua morte, ocorrida no ano 283.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/08.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

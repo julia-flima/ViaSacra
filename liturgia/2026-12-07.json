@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-07",
-  "gerado_em": "2026-12-01T17:49:59-03:00",
+  "gerado_em": "2026-12-02T23:00:09-03:00",
   "calendario": {
     "data": "2026-12-07",
     "dia_semana": "Segunda-feira",
@@ -51,17 +51,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "opuWxGAPuZ0",
-    "salmo_video_titulo": "Salmo 84(85).   (07/12/2026). Eis que vem o nosso Deus! Ele vem para salvar.",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07.mp3?v=f52c31065ace112c",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=opuWxGAPuZ0",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",
@@ -76,12 +69,12 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "f52c31065ace112c",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 81.13,
       "evangelho": 128.39
     },
-    "liturgia_audio_hash": "f52c31065ace112c",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-07-homilia.mp3?v=75a6cf98aa0165ce",
     "homilia_audio_hash": "75a6cf98aa0165ce",
     "liturgia_vozes": {
