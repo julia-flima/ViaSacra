@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-10",
+  "gerado_em": "2026-12-05T08:45:37-03:00",
+  "calendario": {
+    "data": "2026-12-10",
+    "dia_semana": "Quinta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "roxo",
+    "celebracao": "2ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "luminosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 41,13-20",
+      "introducao": "Leitura do Livro do Profeta Isaías 41,13-20",
+      "aclamacao": null,
+      "texto": "Eu sou o Senhor, teu Deus,\nque te tomo pela mão\ne te digo: \"Não temas;\neu te ajudarei\".\n\nNão tenhas medo, Jacó, pobre verme,\nnão temais, homens de Israel.\nEu vos ajudarei, diz o Senhor e Salvador,\no Santo de Israel.\n\nEis que te transformei num carro novo de triturar,\nguarnecido de dentes de serra.\nHás de triturar e despedaçar os montes,\ne reduzirás as colinas a poeira.\n\nAo expô-los ao vento, o vento os levará\ne o temporal os dispersará;\nexultarás no Senhor\ne te alegrarás no Santo de Israel.\n\nPobres e necessitados procuram água, mas não há,\nestão com a língua seca de sede.\nEu, o Senhor, os atenderei,\neu, Deus de Israel, não os abandonarei.\n\nFarei nascer rios nas colinas escalvadas\ne fontes no meio dos vales;\ntransformarei o deserto em lagos\ne a terra seca em nascentes d'água.\n\nPlantarei no deserto o cedro,\na acácia e a murta e a oliveira;\ncrescerão no ermo o pinheiro,\no olmo e o cipreste juntamente,\n\npara que os homens vejam e saibam,\nconsiderem e compreendam\nque a mão do Senhor fez essas coisas\ne o Santo de Israel tudo criou.\nPalavra do Senhor.\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 144(145),1.9.10-11.12-13ab",
+      "refrao": "Misericórdia e piedade é o Senhor!",
+      "estrofes": [
+        "Ele é amor, é paciência, é compaixão.",
+        "Ó meu Deus, quero exaltar-vos, ó meu Rei, *\ne bendizer o vosso nome pelos séculos.",
+        "O Senhor é muito bom para com todos, *\nsua ternura abraça toda criatura.",
+        "Que vossas obras, ó Senhor, vos glorifiquem, *\ne os vossos santos com louvores vos bendigam!",
+        "Narrem a glória e o esplendor do vosso reino *\ne saibam proclamar vosso poder!",
+        "Para espalhar vossos prodígios entre os homens *\ne o fulgor de vosso reino esplendoroso.",
+        "O vosso reino é um reino para sempre, *\nvosso poder, de geração em geração."
+      ],
+      "texto": "Ele é amor, é paciência, é compaixão.\n\nÓ meu Deus, quero exaltar-vos, ó meu Rei, *\ne bendizer o vosso nome pelos séculos.\n\nO Senhor é muito bom para com todos, *\nsua ternura abraça toda criatura.\n\nQue vossas obras, ó Senhor, vos glorifiquem, *\ne os vossos santos com louvores vos bendigam!\n\nNarrem a glória e o esplendor do vosso reino *\ne saibam proclamar vosso poder!\n\nPara espalhar vossos prodígios entre os homens *\ne o fulgor de vosso reino esplendoroso.\n\nO vosso reino é um reino para sempre, *\nvosso poder, de geração em geração.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 11,11-15",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 11,11-15",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Que os céus, lá do alto, derramem o orvalho,\nque chova das nuvens o Justo esperado,\nque a terra se abra e germine o Senhor!",
+      "texto": "Naquele tempo, disse Jesus à multidão:\n\nEm verdade eu vos digo,\nde todos os homens que já nasceram,\nnenhum é maior do que João Batista.\nNo entanto, o menor no Reino dos Céus\né maior do que ele.\n\nDesde os dias de João Batista até agora,\no Reino dos Céus sofre violência,\ne são os violentos que o conquistam.\n\nCom efeito, todos os profetas e a Lei\nprofetizaram até João.\n\nE se quereis aceitar,\nele é o Elias que há de vir.\n\nQuem tem ouvidos, ouça\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "yG8VzJ9odyU",
+    "salmo_video_titulo": "Salmo 144 (145) (10/12/2026) Misericórdia e piedade é o Senhor!Ele é amor, é paciência, é compaixão.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10.mp3?v=bf696f3469c61088",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=yG8VzJ9odyU",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 65.38,
+      "evangelho": 111.34
+    },
+    "liturgia_audio_hash": "bf696f3469c61088",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia.mp3?v=8673799c0b2e1957",
+    "homilia_audio_hash": "8673799c0b2e1957",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10.mp3?v=bf696f3469c61088",
+        "hash": "bf696f3469c61088",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 65.38,
+          "evangelho": 111.34
+        }
+      },
+      "pm_alex": {
+        "hash": "f6d531cb13a6e8d1",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 65.4,
+          "evangelho": 111.49
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-pm_alex.mp3?v=f6d531cb13a6e8d1"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia.mp3?v=8673799c0b2e1957",
+        "hash": "8673799c0b2e1957"
+      },
+      "pm_alex": {
+        "hash": "65ca6235f15945ae",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia-pm_alex.mp3?v=65ca6235f15945ae"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "João Batista. Jesus disse algo de maravilhoso a seu respeito: que é o maior entre os nascidos de mulher (...). Então, compreendemos porque tantas pessoas acorriam a ele, com o desejo de um novo início, com o desejo de recomeçar. (...) João Batista parecia verdadeiramente grande, parecia credível na sua personalidade. (...) Mas Jesus, imediatamente depois deste grande elogio, acrescenta algo que nos faz pensar: «Digo-vos que, entre os nascidos de mulher, ninguém é maior do que João, e o menor no Reino de Deus é maior do que ele» (...).\n\nIrmãos e irmãs, a esperança encontra-se inteiramente neste salto de qualidade. Não depende de nós, mas do Reino de Deus. Eis a surpresa: acolher o Reino de Deus leva-nos a entrar numa nova ordem de grandeza. É disto que o nosso mundo, que todos nós precisamos! (...) “Recomeçar!”, não esqueçamos isto. (...) Então, perguntemo-nos: tenho em mim um verdadeiro desejo de recomeçar? Pensai, cada um de vós: dentro de mim, quero recomeçar? Quero aprender com Jesus, que é verdadeiramente grande? O mais pequenino, no Reino de Deus, é grande. (...) Assim, com João Batista aprendamos a acreditar de novo. (...) A sua grandeza é diferente! E nós recomecemos a partir desta originalidade de Deus, que resplandeceu em Jesus e que agora nos compromete a servir, a amar fraternalmente, a reconhecer-nos pequeninos.\n\n( Papa Francisco, Audiência Jubilar de 11 de janeiro de 2025 )",
+      "resumo": "João Batista. Jesus disse algo de maravilhoso a seu respeito: que é o maior entre os nascidos de mulher (...). Então, compreendemos porque tantas pessoas acorriam a ele, com o desejo de um novo início, com o desejo de recomeçar. (...) João Batista parecia verdadeiramente grande,…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/10.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Confissões, I, 1",
+        "texto": "Tu és grande, Senhor, e muito digno de louvor. Tu mesmo nos incitas a louvar-te com prazer, porque nos fizeste para ti, e o nosso coração está inquieto enquanto não repousar em ti.",
+        "url": "https://www.newadvent.org/fathers/110101.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Confessiones) para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 169, 13",
+        "texto": "Aquele que te criou sem ti não te justificará sem ti. Criou-te sem que o soubesses; justifica-te, porém, somente se o quiseres.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 169) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "Nossa Senhora de Loreto",
+      "resumo": "\"Coração mariano da cristandade\": Assim, São João Paulo II definiu o Santuário da Virgem Maria, em Loreto, Itália, padroeira dos aviadores, celebrada em 10 de dezembro. Ao longo dos séculos, milhões de fiéis visitaram a \"Senhora Negra\", no lugar para aonde os anjos transportaram sua Santa Casa.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/10/nossa-senhora-de-loreto.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Gregório III, papa",
+      "resumo": "Natural da Síria, Gregório III foi Papa por dez anos: de 731 a 741. Durante seu pontificado, lutou contra a iconoclastia e defendeu o patrimônio de São Pedro. Gregório foi o grande evangelizador da Alemanha. Enviou o Pálio de arcebispo a Bonifácio e criou novas dioceses.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/10.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Mauro mártir, na via Salária",
+      "resumo": "Na Via Salaria, em Roma, há uma antiga catacumba ou cemitério de Trasone, um nobre romano. Ali, segundo o Martirológio Jeronimiano, Mauro, menino conhecido por seu martírio heroico, teria sido enterrado. São Dâmaso escreveu: \"Nenhum suplício distanciou esta criança da fé\".",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/10.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

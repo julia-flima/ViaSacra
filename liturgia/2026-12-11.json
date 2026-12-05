@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-11",
+  "gerado_em": "2026-12-05T08:45:41-03:00",
+  "calendario": {
+    "data": "2026-12-11",
+    "dia_semana": "Sexta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "roxo",
+    "celebracao": "2ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 48,17-19",
+      "introducao": "Leitura do Livro do Profeta Isaías 48,17-19",
+      "aclamacao": null,
+      "texto": "Isto diz o Senhor,\no teu libertador, o Santo de Israel:\n\"Eu, o Senhor teu Deus, te ensino coisas úteis,\nte conduzo pelo caminho em que andas.\n\nAh, se tivesses observado os meus mandamentos!\nTua paz teria sido como um rio\ne tua justiça como as ondas do mar;\n\ntua descendência seria como a areia do mar\ne os filhos do teu ventre como os grãos de areia;\neste nome não teria desaparecido\nnem teria sido cancelado de minha presença\".\nPalavra do Senhor. </div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 1,1-2.3.4 e 6",
+      "refrao": "Senhor, quem vos seguir, terá a luz da vida.",
+      "estrofes": [
+        "Feliz é todo aquele que não anda*\nconforme os conselhos dos perversos;\nque não entra no caminho dos malvados,*\nnem junto aos zombadores vai sentar-se;",
+        "mas encontra seu prazer na lei de Deus*\na medita, dia e noite, sem cessar.",
+        "Eis que ele é semelhante a uma árvore,*\nque à beira da torrente está plantada;\nela sempre dá seus frutos a seu tempo, †\ne jamais as suas folhas vão murchar.*\nEis que tudo o que ele faz vai prosperar.",
+        "Mas bem outra é a sorte dos perversos. †\nAo contrário, são iguais à palha seca*\nespalhada e dispersada pelo vento.",
+        "Pois Deus vigia o caminho dos eleitos,*\nmas a estrada dos malvados leva à morte."
+      ],
+      "texto": "Feliz é todo aquele que não anda*\nconforme os conselhos dos perversos;\nque não entra no caminho dos malvados,*\nnem junto aos zombadores vai sentar-se;\n\nmas encontra seu prazer na lei de Deus*\na medita, dia e noite, sem cessar.\n\nEis que ele é semelhante a uma árvore,*\nque à beira da torrente está plantada;\nela sempre dá seus frutos a seu tempo, †\ne jamais as suas folhas vão murchar.*\nEis que tudo o que ele faz vai prosperar.\n\nMas bem outra é a sorte dos perversos. †\nAo contrário, são iguais à palha seca*\nespalhada e dispersada pelo vento.\n\nPois Deus vigia o caminho dos eleitos,*\nmas a estrada dos malvados leva à morte.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 11,16-19",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 11,16-19",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. O Senhor há de vir, acorrei-lhe ao encontro;\né o Príncipe da paz.",
+      "texto": "Naquele tempo, disse Jesus às multidões:\n\n\"Com quem vou comparar esta geração?\nSão como crianças sentadas nas praças,\nque gritam para os colegas, dizendo:\n\n'Tocamos flauta e vós não dançastes.\nEntoamos lamentações e vós não batestes no peito!'\n\nVeio João, que não come nem bebe,\ne dizem: 'Ele está com um demônio'.\n\nVeio o Filho do Homem, que come e bebe,\ne dizem: 'É um comilão e beberrão,\namigo de cobradores de impostos e de pecadores'.\nMas a sabedoria foi reconhecida com base em suas obras\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "fRrCJTJjbKU",
+    "salmo_video_titulo": "Salmo 1,1-2.3.4 e 6 (R. cf. Jo 8,12) (11/12/2026) Senhor, quem vos seguir, terá a luz da vida.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11.mp3?v=f2c77ef24208541d",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=fRrCJTJjbKU",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 32.94,
+      "evangelho": 81.07
+    },
+    "liturgia_audio_hash": "f2c77ef24208541d",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11-homilia.mp3?v=89988c0812b3cc7f",
+    "homilia_audio_hash": "89988c0812b3cc7f",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11.mp3?v=f2c77ef24208541d",
+        "hash": "f2c77ef24208541d",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 32.94,
+          "evangelho": 81.07
+        }
+      },
+      "pm_alex": {
+        "hash": "a3f593629c4c97eb",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 32.94,
+          "evangelho": 81.05
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11-pm_alex.mp3?v=a3f593629c4c97eb"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11-homilia.mp3?v=89988c0812b3cc7f",
+        "hash": "89988c0812b3cc7f"
+      },
+      "pm_alex": {
+        "hash": "d275db84db2e8911",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11-homilia-pm_alex.mp3?v=d275db84db2e8911"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "É precisamente a classe dirigente que fecha as portas ao modo como Deus nos quer salvar. Neste sentido compreendem-se os diálogos fortes de Jesus com a classe dirigente do seu tempo: discutem, põem-no à prova, fazem-lhe armadilhas para ver se ele cai, porque é a resistência a serem salvos. Jesus diz-lhes: 'Mas eu não vos entendo! Vós sois como aquelas crianças: tocamos flauta para vós e não dançastes; cantamos um lamento e não chorastes. Mas o que quereis?'; 'Queremos a nossa: queremos ser salvos à nossa maneira!'. É sempre este fechamento ao modo de Deus.\n\nEles não acreditam na misericórdia e no perdão, mas nos sacrifícios. 'Misericórdia quero, e não sacrifícios'. Acreditam em tudo organizado, bem arranjado, tudo claro. Este é o drama da resistência à salvação. Nós também, cada um de nós traz esse drama dentro de si. Mas nos fará bem perguntar-nos: como eu quero ser salvo? À minha maneira? Ao modo de uma espiritualidade que é boa, que me faz bem, mas que é rígida, tem tudo claro e não oferece risco? Ou ao modo divino, isto é, no caminho de Jesus que sempre nos surpreende, que sempre nos abre as portas para aquele mistério da Onipotência de Deus, que é a misericórdia e o perdão? (…) Fará bem a todos nós fazer hoje essas perguntas. E a última: resisto à salvação de Jesus?\n\n( Papa Francisco, Homilia na Capela da Casa Santa Marta de 3 de outubro de 2014 )",
+      "resumo": "É precisamente a classe dirigente que fecha as portas ao modo como Deus nos quer salvar. Neste sentido compreendem-se os diálogos fortes de Jesus com a classe dirigente do seu tempo: discutem, põem-no à prova, fazem-lhe armadilhas para ver se ele cai, porque é a resistência a…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/11.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Confissões, I, 1",
+        "texto": "Tu és grande, Senhor, e muito digno de louvor. Tu mesmo nos incitas a louvar-te com prazer, porque nos fizeste para ti, e o nosso coração está inquieto enquanto não repousar em ti.",
+        "url": "https://www.newadvent.org/fathers/110101.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Confessiones) para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 169, 13",
+        "texto": "Aquele que te criou sem ti não te justificará sem ti. Criou-te sem que o soubesses; justifica-te, porém, somente se o quiseres.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 169) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Dâmaso I, papa",
+      "resumo": "Graças a São Dâmaso, Papa de 366 a 384, a memória de tantos mártires não caiu no esquecimento. Todo túmulo encontrado era adornado com uma epígrafe, que descrevia os feitos do falecido. Defendeu, com força, a primazia de Pedro e encomendou a Jerônimo a tradução da Bíblia para o latim.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/11.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

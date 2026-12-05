@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-09",
+  "gerado_em": "2026-12-05T08:45:33-03:00",
+  "calendario": {
+    "data": "2026-12-09",
+    "dia_semana": "Quarta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "roxo",
+    "celebracao": "2ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 40,25-31",
+      "introducao": "Leitura do Livro do Profeta Isaías 40,25-31",
+      "aclamacao": null,
+      "texto": "\"Com quem haveis de me comparar,\ne a quem seria eu igual?\"\n- fala o Santo.\n\nLevantai os olhos para o alto\ne vede: Quem criou tudo isto?\n- Aquele que expressa em números\no exército das estrelas\ne a cada uma chama pelo nome:\ntal é a grandeza e força e poder de Deus\nque nenhuma delas falta à chamada.\n\nEntão, por que dizes, Jacó,\ne por que falas, Israel:\n\"Minha vida ocultou-se da vista do Senhor\ne meu julgamento escapa ao do meu Deus?\"\n\nAcaso ignoras, ou não ouviste?\nO Senhor é o Deus eterno\nque criou os confins da terra;\nele não falha nem se cansa,\ninsondável é sua sabedoria;\n\nele dá coragem ao desvalido\ne aumenta o vigor do mais fraco.\n\nCansam-se as crianças e param,\nos jovens tropeçam e caem,\n\nmas os que esperam no Senhor\nrenovam suas forças,\ncriam asas como as águias,\ncorrem sem se cansar,\ncaminham sem parar.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 102(103),1-2.3-4.8.10",
+      "refrao": "Bendize, ó minha alma ao Senhor.",
+      "estrofes": [
+        "Bendize, ó minha alma, ao Senhor, *\ne todo o meu ser, seu santo nome!",
+        "Bendize, ó minha alma, ao Senhor, *\nnão te esqueças de nenhum de seus favores!",
+        "Pois ele te perdoa toda culpa, *\ne cura toda a tua enfermidade;",
+        "da sepultura ele salva a tua vida *\ne te cerca de carinho e compaixão;",
+        "O Senhor é indulgente, é favorável, *\né paciente, é bondoso e compassivo.",
+        "Não nos trata como exigem nossas faltas, *\nnem nos pune em proporção às nossas culpas."
+      ],
+      "texto": "Bendize, ó minha alma, ao Senhor, *\ne todo o meu ser, seu santo nome!\n\nBendize, ó minha alma, ao Senhor, *\nnão te esqueças de nenhum de seus favores!\n\nPois ele te perdoa toda culpa, *\ne cura toda a tua enfermidade;\n\nda sepultura ele salva a tua vida *\ne te cerca de carinho e compaixão;\n\nO Senhor é indulgente, é favorável, *\né paciente, é bondoso e compassivo.\n\nNão nos trata como exigem nossas faltas, *\nnem nos pune em proporção às nossas culpas.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 11,28-30",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 11,28-30",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Eis que o Senhor há de vir,\na fim de salvar o seu povo;\nfelizes são todos aqueles que estão prontos para ir-lhe ao encontro.",
+      "texto": "Naquele tempo, tomou Jesus a palavra e disse:\n\n\"Vinde a mim todos vós que estais cansados\ne fatigados sob o peso dos vossos fardos,\ne eu vos darei descanso.\n\nTomai sobre vós o meu jugo e aprendei de mim,\nporque sou manso e humilde de coração,\ne vós encontrareis descanso.\n\nPois o meu jugo é suave e o meu fardo é leve\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "AVA2TVxc_Xc",
+    "salmo_video_titulo": "Salmo 102(103)   (09/12/2026)  Bendize, ó minha alma ao Senhor.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09.mp3?v=5387b5be76d9fe08",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=AVA2TVxc_Xc",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 51.59,
+      "evangelho": 88.97
+    },
+    "liturgia_audio_hash": "5387b5be76d9fe08",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia.mp3?v=df94587820dc624d",
+    "homilia_audio_hash": "df94587820dc624d",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09.mp3?v=5387b5be76d9fe08",
+        "hash": "5387b5be76d9fe08",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 51.59,
+          "evangelho": 88.97
+        }
+      },
+      "pm_alex": {
+        "hash": "401d51a937737f7f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 51.44,
+          "evangelho": 88.72
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-pm_alex.mp3?v=401d51a937737f7f"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia.mp3?v=df94587820dc624d",
+        "hash": "df94587820dc624d"
+      },
+      "pm_alex": {
+        "hash": "ea58b35cb8b76f09",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia-pm_alex.mp3?v=ea58b35cb8b76f09"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Este convite de Jesus estende-se até aos nossos dias, para alcançar numerosos irmãos e irmãs oprimidos por condições de vida precárias, por situações existenciais difíceis e às vezes desprovidas de pontos de referência válidos. Nos países mais pobres, mas também nas periferias dos países mais ricos encontram-se muitas pessoas cansadas e abatidas, sob o peso insuportável do abandono e da indiferença. (...)\n\nA cada um destes filhos do Pai que está no Céu, Jesus repete: «Vinde a mim, vós todos!». Mas di-lo também àqueles que possuem tudo, mas cujo coração está vazio, sem Deus. Inclusive a eles, Jesus dirige este convite: «Vinde a mim!». A exortação de Jesus está destinada a todos. Mas de modo especial àqueles que sofrem em maior medida. Jesus promete dar alívio a todos, mas dirige-nos também um convite, que se parece com um mandamento: «Tomai sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração» (Mt 11, 29).\n\nO «jugo» do Senhor consiste em carregar o peso dos outros com amor fraterno. Quando recebemos o alívio e a consolação de Cristo, por nossa vez somos chamados a tornar-nos alívio e consolação para os irmãos, com atitude mansa e humilde, à imitação do Mestre. A mansidão e a humildade do coração ajudam-nos não apenas a carregar o fardo dos outros, mas também e não pesar sobre eles com os nossos pontos de vista pessoais, os nossos juízos, as nossas críticas ou a nossa indiferença.\n\n( Papa Francisco, Angelus de 6 de julho de 2014 )",
+      "resumo": "Este convite de Jesus estende-se até aos nossos dias, para alcançar numerosos irmãos e irmãs oprimidos por condições de vida precárias, por situações existenciais difíceis e às vezes desprovidas de pontos de referência válidos. Nos países mais pobres, mas também nas periferias…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/09.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Confissões, I, 1",
+        "texto": "Tu és grande, Senhor, e muito digno de louvor. Tu mesmo nos incitas a louvar-te com prazer, porque nos fizeste para ti, e o nosso coração está inquieto enquanto não repousar em ti.",
+        "url": "https://www.newadvent.org/fathers/110101.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Confessiones) para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 169, 13",
+        "texto": "Aquele que te criou sem ti não te justificará sem ti. Criou-te sem que o soubesses; justifica-te, porém, somente se o quiseres.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 169) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. João Diogo Cuauhtlatoatzin",
+      "resumo": "A narração das aparições de Nossa Senhora de Guadalupe é convincente. O protagonista é um índio mexicano desconhecido, Juan Diego, que, em meados de 1500, encontrou a Virgem Maria em uma colina, lugar que, ao longo dos séculos, se tornou centro de peregrinação mariana mundial.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/09/s--joao-diogo-cuauhtlatoatzin.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Leocádia, virgem e mártir",
+      "resumo": "Na época da perseguição de Diocleciano, a jovem Leocádia foi presa, em Toledo, pelo Prefeito Dácio e morreu na prisão. No século VIII, no dia da sua festa, Leocádia apareceu a São Ildefonso, que cortou um pedaço do seu véu, ainda conservado como relíquia em Toledo.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/09.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Siro, bispo de Pavia",
+      "resumo": "Por muito tempo, Siro foi erroneamente identificado com o jovem que entregou os pães e os peixes a Jesus para o milagre da multiplicação. Na realidade, foi o primeiro Bispo da Igreja de Pavia, consagrado no século IV. Foi um pastor itinerante, que evangelizou uma vasta área do norte da Itália.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/09.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Pedro Fourier, cônego regular",
+      "resumo": "Filho de tecelões de Lorena, na França, tornou-se pároco, em 1597 e fundador da Ordem dos Cônegos Regulares. Pedro Fourier defendeu os artesãos da usura, com a criação de um Banco de Crédito. Fundou dois institutos, ainda existentes, e escolas gratuitas para crianças.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/09.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
