@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-08",
-  "gerado_em": "2026-12-05T08:45:28-03:00",
+  "gerado_em": "2026-12-06T08:42:11-03:00",
   "calendario": {
     "data": "2026-12-08",
     "dia_semana": "Terça-feira",
@@ -55,17 +55,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "JYE_S_Dp1RI",
-    "salmo_video_titulo": "Salmo  97(98)   (08/12/2026). Cantai ao Senhor Deus um canto novo,porque ele fez prodígios!",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08.mp3?v=81455c33a9d0673d",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=JYE_S_Dp1RI",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

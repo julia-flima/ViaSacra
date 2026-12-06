@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-12",
+  "gerado_em": "2026-12-06T08:42:27-03:00",
+  "calendario": {
+    "data": "2026-12-12",
+    "dia_semana": "Sábado",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 2,
+    "cor": "branco",
+    "celebracao": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América, Festa",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Gl 4,4-7",
+      "introducao": "Leitura da Carta de São Paulo aos Gálatas 4,4-7",
+      "aclamacao": null,
+      "texto": "Irmãos,\n\nquando se completou o tempo previsto,\nDeus enviou o seu Filho, nascido de uma mulher,\nnascido sujeito à Lei,\n\na fim de resgatar os que eram sujeitos à Lei\ne para que todos recebêssemos a filiação adotiva.\n\nE porque sois filhos,\nDeus enviou aos nossos corações o Espírito do seu\nFilho, que clama: Abá - ó Pai!\n\nAssim já não és mais escravo, mas filho;\ne se és filho, és também herdeiro:\ntudo isso, por graça de Deus.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 95(96),1-2a.2b-3.10",
+      "refrao": "Manifestai a sua glória entre as nações.",
+      "estrofes": [
+        "Cantai ao Senhor Deus um canto novo, †\ncantai ao Senhor Deus, ó terra inteira! *\nCantai e bendizei seu santo nome!",
+        "Dia após dia anunciai sua salvação, †\nmanifestai a sua glória entre as nações, *\ne entre os povos do universo seus prodígios!",
+        "Publicai entre as nações: \"Reina o Senhor! †\nEle firmou o universo inabalável, *\ne os povos ele julga com justiça\"."
+      ],
+      "texto": "Cantai ao Senhor Deus um canto novo, †\ncantai ao Senhor Deus, ó terra inteira! *\nCantai e bendizei seu santo nome!\n\nDia após dia anunciai sua salvação, †\nmanifestai a sua glória entre as nações, *\ne entre os povos do universo seus prodígios!\n\nPublicai entre as nações: \"Reina o Senhor! †\nEle firmou o universo inabalável, *\ne os povos ele julga com justiça\".",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 1,39-47",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,39-47",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Maria, alegra-te, ó cheia de graça, o Senhor é contigo;\nés bendita entre todas as mulheres da terra!",
+      "texto": "Naqueles dias,\nMaria partiu para a região montanhosa,\ndirigindo-se, apressadamente,\na uma cidade da Judéia.\n\nEntrou na casa de Zacarias\ne cumprimentou Isabel.\n\nQuando Isabel ouviu a saudação de Maria,\na criança pulou no seu ventre\ne Isabel ficou cheia do Espírito Santo.\n\nCom um grande grito, exclamou:\n\"Bendita és tu entre as mulheres\ne bendito é o fruto do teu ventre!\n\nComo posso merecer\nque a mãe do meu Senhor me venha visitar?\n\nLogo que a tua saudação chegou aos meus ouvidos,\na criança pulou de alegria no meu ventre.\n\nBem-aventurada aquela que acreditou,\nporque será cumprido,\no que o Senhor lhe prometeu\".\n\nEntão Maria disse:\n\"A minha alma engrandece o Senhor,\n\ne se alegrou o meu espírito em Deus, meu Salvador\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "KQtSwM0gQWk",
+    "salmo_video_titulo": "Salmo 95(96) (12/12/2026)Manifestai a sua glória entre as nações.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12.mp3?v=2255c59b74e51920",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=KQtSwM0gQWk",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 34.48,
+      "evangelho": 64.71
+    },
+    "liturgia_audio_hash": "2255c59b74e51920",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12-homilia.mp3?v=b9ab0538863711ab",
+    "homilia_audio_hash": "b9ab0538863711ab",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12.mp3?v=2255c59b74e51920",
+        "hash": "2255c59b74e51920",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 34.48,
+          "evangelho": 64.71
+        }
+      },
+      "pm_alex": {
+        "hash": "d5edb8bd77e4d31b",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 34.4,
+          "evangelho": 64.75
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12-pm_alex.mp3?v=d5edb8bd77e4d31b"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12-homilia.mp3?v=b9ab0538863711ab",
+        "hash": "b9ab0538863711ab"
+      },
+      "pm_alex": {
+        "hash": "605b27a8e31c7a1d",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12-homilia-pm_alex.mp3?v=605b27a8e31c7a1d"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Encontramos um dos personagens mais fascinantes de toda a Sagrada Escritura: o profeta Elias. Ele supera os limites do seu tempo e podemos ver a sua presença também nalguns episódios do Evangelho. Ele aparece ao lado de Jesus, juntamente com Moisés, no momento da Transfiguração (cf. Mt 17, 3). O próprio Jesus refere-se à sua figura para dar crédito ao testemunho de João Batista (cf. Mt 17, 10-13). Na Bíblia, Elias aparece repentinamente, de uma forma misteriosa, proveniente de uma pequena aldeia que é completamente marginal (cf. 1 Rs 17, 1); e no final deixará a cena, sob o olhar do seu discípulo Eliseu, numa carruagem de fogo que o levará para o céu (cf. 2 Rs 2, 11-12). Portanto, é um homem sem uma origem exata, e sobretudo sem um fim, raptado para o céu: por este motivo, o seu regresso era esperado antes da vinda do Messias, como um precursor. Era assim que se esperava o regresso de Elias. (...)\n\nElias é o homem de vida contemplativa e, ao mesmo tempo, de vida ativa, preocupado com os acontecimentos do seu tempo, capaz de se lançar contra o rei e a rainha, quando eles mandaram matar Nabot para se apoderarem da sua vinha (cf. 1 Rs 21, 1-24). Quanta necessidade temos de crentes, de cristãos zelosos, que ajam diante de pessoas que desempenham responsabilidades de dirigentes, com a coragem de Elias, para dizer: “isto não se deve fazer! Isto é um assassínio!”. Precisamos do espírito de Elias. Deste modo, ele mostra-nos que não deve haver dicotomia na vida de quantos rezam: está-se perante o Senhor e vai-se ao encontro dos irmãos aos quais Ele envia.\n\n( Papa Francisco, Audiência Geral de 7 de outubro de 2020 )",
+      "resumo": "Encontramos um dos personagens mais fascinantes de toda a Sagrada Escritura: o profeta Elias. Ele supera os limites do seu tempo e podemos ver a sua presença também nalguns episódios do Evangelho. Ele aparece ao lado de Jesus, juntamente com Moisés, no momento da Transfiguração…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/12.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "Nossa Senhora de Guadalupe",
+      "resumo": "A Bem-aventurada Virgem de Guadalupe é a Estrela da Evangelização dos povos e socorro dos indígenas e pobres. Os fiéis invocam a sua ajuda, humildemente, no monte Tepeyac. A Virgem de Guadalupe é a “grande missionária” que levou o Evangelho ao continente americano. Sua festa é dia 12 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/12/nossa-senhora-de-guadalupe.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "São Vicelino, Bispo de Oldenburg",
+      "resumo": "Vicelino nasceu em Hameln. Durante a sua juventude, conheceu Norberto de Xantes, descobriu sua vocação e foi ordenado sacerdote em 1126. Trabalhou pela conversão dos Vagri, um povo pagão do norte da Alemanha. Fundou, em Neumünster, uma comunidade de Cônegos Regulares Agostinianos.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "Beato Bártolo Buonpedoni",
+      "resumo": "Filho de Condes de São Gimignano, Bártolo retirou-se entre os Beneditinos de Pisa, para decidir seu futuro. Ali, Jesus lhe apareceu e o chamou ao sofrimento. Transferiu-se para Volterra e entrou para a Terceira Ordem Franciscana. Adoeceu de lepra e ajudou os hansenianos até à sua morte, em 1310.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "São Simão Phan Dàc Hòa, mártir",
+      "resumo": "Entre os 117 Mártires vietnamitas, canonizados por São João Paulo II, em 1988, Simão foi assassinado em 1840, durante uma violenta perseguição anticristã sob o império de Minh. Simão, médico e pai de família, tornou-se prefeito e afiliado à Sociedade das Missões Estrangeiras (PIME) de Paris.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "Beato Pio Bartosik, sacerdote da Ordem dos Conventuais e mártir",
+      "resumo": "Entre os 108 Mártires poloneses da II Guerra Mundial, Ludwik entrou para o Convento dos Frades Conventuais, aos 17 anos, com o nome de Pio. Ordenado sacerdote aos 26 anos, chamou a atenção de São Maximiliano Kolbe, que o chamou de Niepokalanow. Morreu em Auschwitz, em 1941, durante a ocupação alemã.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
