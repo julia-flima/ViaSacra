@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-13",
+  "gerado_em": "2026-12-07T10:04:19-03:00",
+  "calendario": {
+    "data": "2026-12-13",
+    "dia_semana": "Domingo",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 3,
+    "cor": "rosa",
+    "celebracao": "3º Domingo do Advento",
+    "grau": "domingo",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 61,1-2a.10-11",
+      "introducao": "Leitura do Livro do Profeta Isaías61,1-2a.10-11",
+      "aclamacao": null,
+      "texto": "O espírito do Senhor Deus está sobre mim,\nporque o Senhor me ungiu;\nenviou-me para dar a boa-nova aos humildes,\ncurar as feridas da alma,\npregar a redenção para os cativos\ne a liberdade para os que estão presos;\n\npara proclamar o tempo da graça do Senhor.\n\nExulto de alegria no Senhor\ne minh'alma regozija-se em meu Deus;\nele me vestiu com as vestes da salvação,\nenvolveu-me com o manto da justiça\ne adornou-me como um noivo com sua coroa,\nou uma noiva com suas joias.\n\nAssim como a terra faz brotar a planta\ne o jardim faz germinar a semente,\nassim o Senhor Deus fará germinar a justiça\ne a sua glória diante de todas as nações.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Lc 1,46-48.49-50.53-54",
+      "refrao": "A minh'alma se alegra no meu Deus.",
+      "estrofes": [
+        "A minha alma engrandece ao Senhor, *\ne se alegrou o meu espírito em Deus, meu Salvador,",
+        "pois, ele viu a pequenez de sua serva, *\ndesde agora as gerações hão de chamar-me de bendita.",
+        "O Poderoso fez por mim maravilhas, *\ne Santo é o seu nome!",
+        "Seu amor, de geração em geração,*\nchega a todos os que o respeitam.",
+        "De bens saciou os famintos, *\ne despediu, sem nada os ricos.",
+        "Acolheu Israel, seu servidor, *\nfiel ao seu amor."
+      ],
+      "texto": "A minha alma engrandece ao Senhor, *\ne se alegrou o meu espírito em Deus, meu Salvador,\n\npois, ele viu a pequenez de sua serva, *\ndesde agora as gerações hão de chamar-me de bendita.\n\nO Poderoso fez por mim maravilhas, *\ne Santo é o seu nome!\n\nSeu amor, de geração em geração,*\nchega a todos os que o respeitam.\n\nDe bens saciou os famintos, *\ne despediu, sem nada os ricos.\n\nAcolheu Israel, seu servidor, *\nfiel ao seu amor.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "1Ts 5,16-24",
+      "introducao": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses5,16-24",
+      "aclamacao": null,
+      "texto": "Irmãos:\n\nEstai sempre alegres!\n\nRezai sem cessar.\n\nDai graças em todas as circunstâncias,\nporque essa é a vosso respeito\na vontade de Deus em Jesus Cristo.\n\nNão apagueis o espírito!\n\nNão desprezeis as profecias,\n\nmas examinai tudo e guardai o que for bom.\n\nAfastai-vos de toda espécie de maldade!\n\nQue o próprio Deus da paz vos santifique totalmente,\ne que tudo aquilo que sois\n— espírito, alma, corpo —\nseja conservado sem mancha alguma\npara a vinda de nosso Senhor Jesus Cristo!\n\nAquele que vos chamou é fiel;\nele mesmo realizará isso.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Jo 1,6-8.19-28",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo João 1,6-8.19-28",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. O Espírito do Senhor\nsobre mim fez a sua unção,\nenviou-me aos empobrecidos a fazer feliz proclamação.",
+      "texto": "Surgiu um homem enviado por Deus;\nSeu nome era João.\n\nEle veio como testemunha,\npara dar testemunho da luz,\npara que todos chegassem à fé por meio dele.\n\nEle não era a luz,\nmas veio para dar testemunho da luz.\n\nEste foi o testemunho de João,\nquando os judeus enviaram de Jerusalém\nsacerdotes e levitas para perguntar:\n\"Quem és tu?\"\n\nJoão confessou e não negou.\nConfessou: \"Eu não sou o Messias\".\n\nEles perguntaram: \"Quem és, então?\nÉs tu Elias?\"\nJoão respondeu: \"Não sou\".\nEles perguntaram: \"És o Profeta?\"\nEle respondeu: \"Não\".\n\nPerguntaram então: \"Quem és, afinal?\nTemos que levar uma resposta para aqueles que nos enviaram.\nO que dizes de ti mesmo?\"\n\nJoão declarou:\n\"Eu sou a voz que grita no deserto:\n'Aplainai o caminho do Senhor'\"\n— conforme disse o profeta Isaías.\n\nOra, os que tinham sido enviados\npertenciam aos fariseus\n\ne perguntaram: \"Por que então andas batizando,\nse não és o Messias, nem Elias, nem o Profeta?\"\n\nJoão respondeu: \"Eu batizo com água;\nmas no meio de vós está aquele\nque vós não conheceis,\n\ne que vem depois de mim.\nEu não mereço desamarrar a correia de suas sandálias\".\n\nIsso aconteceu em Betânia além do Jordão,\nonde João estava batizando.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13.mp3?v=1a8b4b62a8ca829f",
+    "creditos": [
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 42.52,
+      "segunda_leitura": 77.88,
+      "evangelho": 113.33
+    },
+    "liturgia_audio_hash": "1a8b4b62a8ca829f",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia.mp3?v=c4fef68a6838c455",
+    "homilia_audio_hash": "c4fef68a6838c455",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13.mp3?v=1a8b4b62a8ca829f",
+        "hash": "1a8b4b62a8ca829f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 42.52,
+          "segunda_leitura": 77.88,
+          "evangelho": 113.33
+        }
+      },
+      "pm_alex": {
+        "hash": "547c121dd99ada14",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 42.8,
+          "segunda_leitura": 78.29,
+          "evangelho": 114.02
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-pm_alex.mp3?v=547c121dd99ada14"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia.mp3?v=c4fef68a6838c455",
+        "hash": "c4fef68a6838c455"
+      },
+      "pm_alex": {
+        "hash": "a1907158eb02c5c8",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia-pm_alex.mp3?v=a1907158eb02c5c8"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "O Evangelho fala-nos de João Batista, o (...) e descreve-o como «a voz de quem grita no deserto». O deserto, lugar vazio, onde não se comunica, e a voz, meio para falar, parecem duas imagens contraditórias, mas no Batista elas conjugam-se. O deserto. João prega ali, junto do rio Jordão, perto do ponto onde o seu povo, muitos séculos antes, tinha entrado na terra prometida (cf. Js 3,1-17). Ao fazê-lo, é como se dissesse: para escutar Deus, é preciso voltar ao lugar onde, durante quarenta anos, Ele acompanhou, protegeu e educou o seu povo, no deserto. É o lugar do silêncio e da essencialidade, onde não podemos dar-nos ao luxo de nos determos em coisas inúteis, mas devemos concentrar-nos no que é indispensável para viver.\n\nE esta é uma chamada de atenção sempre atual: para prosseguir no caminho da vida é necessário despojar-se daquele “mais”, pois viver bem não significa encher-se de coisas inúteis, mas livrar-se do supérfluo, para ir ao fundo de si mesmo, para captar o que é verdadeiramente importante diante de Deus. Só se, através do silêncio e da oração, dermos espaço a Jesus, que é a Palavra do Pai, é que nos poderemos libertar da poluição das palavras vãs e da tagarelice. O silêncio e a sobriedade - nas palavras, no uso das coisas, dos meios de comunicação social e das redes sociais - não são apenas “sacrifícios” ou virtudes, são elementos essenciais da vida cristã.\n\n( Papa Francisco, Angelus de 10 de dezembro de 2023 )",
+      "resumo": "O Evangelho fala-nos de João Batista, o (...) e descreve-o como «a voz de quem grita no deserto». O deserto, lugar vazio, onde não se comunica, e a voz, meio para falar, parecem duas imagens contraditórias, mas no Batista elas conjugam-se. O deserto. João prega ali, junto do rio…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/13.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Luzia, virgem e mártir de Siracusa",
+      "resumo": "Santa Luzia sofreu o martírio em 13 de dezembro de 304. Narra-se que, durante o processo, o juiz ficou encantado com os seus olhos. Para acabar com esta paixão, ela teria arrancado seus olhos e os teria enviado a ele em uma bandeja de prata. Assim, Santa Luzia ficou sendo protetora dos olhos.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/13/s--luzia--virgem-e-martir-de-siracusa.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Aristão, mártir de Porto Romano",
+      "resumo": "Foi um dos primeiros mártires dos quais não temos notícia. Segundo um documento, Aristão teria sido amigo dos famosos mártires Marcos e Marceliano, mortos em Roma. Sabe-se que, no VII século, havia uma \"ecclesia\" na Via Ostiense, em Roma, dedicada a ele e a Cristina de Bolsena e Vitória de Sabina.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/13.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
