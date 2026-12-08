@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-14",
+  "gerado_em": "2026-12-08T11:12:32-03:00",
+  "calendario": {
+    "data": "2026-12-14",
+    "dia_semana": "Segunda-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 3,
+    "cor": "branco",
+    "celebracao": "São João da Cruz, presbítero e doutor da Igreja, Memória",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Nm 24,2-7.15-17a",
+      "introducao": "Leitura do Livro dos Números 24,2-7.15-17a",
+      "aclamacao": null,
+      "texto": "Naqueles dias,\n\nBalaão levantou os olhos\ne viu Israel acampado por tribos.\nO espírito de Deus veio sobre ele,\n\ne Balaão pronunciou seu poema:\n\"Oráculo de Balaão, filho de Beor,\noráculo do homem que tem os olhos abertos;\n\noráculo daquele que ouve as palavras de Deus,\nque vê o que o Poderoso lhe faz ver,\nque cai, e seus olhos se abrem.\n\nComo são belas as tuas tendas, ó Jacó,\ne as tuas moradas, ó Israel!\n\nElas se estendem como vales,\ncomo jardins ao longo de um rio,\ncomo aloés que o Senhor plantou,\ncomo cedros junto das águas.\n\nA água transborda de seus cântaros,\ne sua semente é ricamente regada.\nSeu rei é mais poderoso do que Agag,\nseu reino está em ascensão\".\n\nE Balaão continuou pronunciando o seu poema:\n\"Oráculo de Balaão, filho de Beor,\noráculo do homem que tem os olhos abertos,\n\noráculo daquele que ouve as palavras de Deus,\ne conhece os pensamentos do Altíssimo,\nque vê o que o Poderoso lhe faz ver,\nque cai, e seus olhos se abrem.\n\nEu o vejo, mas não agora;\ne o contemplo, mas não de perto.\nUma estrela sai de Jacó,\ne um cetro se levanta de Israel\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 24(25),4bc-5ab.6-7bc.8-9",
+      "refrao": "Fazei-me conhecer a vossa estrada, ó Senhor!",
+      "estrofes": [
+        "Mostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!",
+        "Vossa verdade me oriente e me conduza, *\nporque sois o Deus da minha salvação.",
+        "Recordai, Senhor meu Deus, vossa ternura *\ne a vossa compaixão que são eternas!",
+        "De mim lembrai-vos, porque sois misericórdia *\ne sois bondade sem limites, ó Senhor!",
+        "O Senhor é piedade e retidão, *\ne reconduz ao bom caminho os pecadores.",
+        "Ele dirige os humildes na justiça, *\ne aos pobres ele ensina o seu caminho."
+      ],
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!\n\nVossa verdade me oriente e me conduza, *\nporque sois o Deus da minha salvação.\n\nRecordai, Senhor meu Deus, vossa ternura *\ne a vossa compaixão que são eternas!\n\nDe mim lembrai-vos, porque sois misericórdia *\ne sois bondade sem limites, ó Senhor!\n\nO Senhor é piedade e retidão, *\ne reconduz ao bom caminho os pecadores.\n\nEle dirige os humildes na justiça, *\ne aos pobres ele ensina o seu caminho.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 21,23-27",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 21,23-27",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Mostrai-nos, ó Senhor, vossa bondade\ne a vossa salvação nos concedei!",
+      "texto": "Naquele tempo,\n\nJesus voltou ao Templo.\nEnquanto ensinava,\nos sumos sacerdotes e os anciãos do povo\naproximaram-se dele e perguntaram:\n\"Com que autoridade fazes estas coisas?\nQuem te deu tal autoridade?\"\n\nJesus respondeu-lhes:\n\"Também eu vos farei uma pergunta.\nSe vós me responderdes, também eu vos direi\ncom que autoridade faço estas coisas.\n\nDonde vinha o batismo de João?\nDo céu ou dos homens?\"\nEles refletiam entre si:\n\"Se dissermos: 'Do céu', ele nos dirá:\n'Por que não acreditastes nele?'\n\nSe dissermos: 'Dos homens', temos medo do povo,\npois todos têm João Batista na conta de profeta\".\n\nEles então responderam a Jesus: \"Não sabemos\".\nAo que Jesus também respondeu:\n\"Eu também não vos direi\ncom que autoridade faço estas coisas\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14.mp3?v=acc3ab99a0d80dc9",
+    "creditos": [
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 67.35,
+      "evangelho": 111.56
+    },
+    "liturgia_audio_hash": "acc3ab99a0d80dc9",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14-homilia.mp3?v=e0e21a5825c03652",
+    "homilia_audio_hash": "e0e21a5825c03652",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14.mp3?v=acc3ab99a0d80dc9",
+        "hash": "acc3ab99a0d80dc9",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 67.35,
+          "evangelho": 111.56
+        }
+      },
+      "pm_alex": {
+        "hash": "9a89e1ad0b0a48b0",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 67.87,
+          "evangelho": 111.97
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14-pm_alex.mp3?v=9a89e1ad0b0a48b0"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14-homilia.mp3?v=e0e21a5825c03652",
+        "hash": "e0e21a5825c03652"
+      },
+      "pm_alex": {
+        "hash": "560876cc0055f137",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-14-homilia-pm_alex.mp3?v=560876cc0055f137"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Quando no povo de Deus não há profecia, o vazio deixado é ocupado pelo clericalismo: é precisamente esse clericalismo que pergunta a Jesus: 'Com que autoridade fazes estas coisas? Com que legalidade?'. E a memória da promessa e a esperança de seguir em frente são reduzidas apenas ao presente: nem passado, nem futuro esperançoso. O presente é legal: se é legal, segue em frente\".\n\n\"A nossa oração nestes dias (…) seja: 'Senhor, que não faltem profetas no teu povo!'. Todos nós, batizados, somos profetas. 'Senhor, que não nos esqueçamos da tua promessa! Que não nos cansemos de seguir em frente! Que não nos fechemos nas legalidades que fecham as portas! Senhor, liberta o teu povo do espírito do clericalismo e ajuda-o com o espírito de profecia.\n\n( Papa Francisco, Homilia na Capela da Casa Santa Marta, 16 de dezembro de 2013 )",
+      "resumo": "Quando no povo de Deus não há profecia, o vazio deixado é ocupado pelo clericalismo: é precisamente esse clericalismo que pergunta a Jesus: 'Com que autoridade fazes estas coisas? Com que legalidade?'. E a memória da promessa e a esperança de seguir em frente são reduzidas…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/14.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 169, 13",
+        "texto": "Aquele que te criou sem ti não te justificará sem ti. Criou-te sem que o soubesses; justifica-te, porém, somente se o quiseres.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 169) para fins devocionais."
+      },
+      {
+        "autor": "São Tomás de Aquino (Catena Aurea)",
+        "obra": "Catena Aurea sobre São João, cap. 15 (a Videira Verdadeira)",
+        "texto": "Assim como o ramo não pode dar fruto por si mesmo se não permanecer na videira, assim também ninguém pode produzir obras de vida eterna se não permanecer unido a Cristo pela fé viva e pela caridade.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Síntese devocional a partir da Catena Aurea (século XIII — domínio público)."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. João da Cruz, presbítero e doutor da Igreja, carmelita descalço",
+      "resumo": "São João da Cruz, mestre de teologia e místico espanhol do século XVI, reformou a família Carmelita, junto com sua amiga Santa Teresa de Ávila. Proclamado Doutor da Igreja, em 1926, pelo Papa Pio XI, é chamado, segundo a tradição, como “Doutor místico”. Sua festa litúrgica ocorre em 14 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/14/s--joao-da-cruz--presbitero-e-doutor-da-igreja--carmelita-descal.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

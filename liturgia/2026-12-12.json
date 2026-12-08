@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-12",
-  "gerado_em": "2026-12-07T10:04:15-03:00",
+  "gerado_em": "2026-12-08T11:12:22-03:00",
   "calendario": {
     "data": "2026-12-12",
     "dia_semana": "Sábado",
@@ -47,10 +47,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "4kNKsUQIeyc",
+    "salmo_video_titulo": "Salmo 95(96) - 12/12/2026: Manifestai a sua glória entre as nações.",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-12.mp3?v=2255c59b74e51920",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=4kNKsUQIeyc",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

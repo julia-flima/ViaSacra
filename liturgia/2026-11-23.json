@@ -52,7 +52,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "XYXrHBMZVwY",
     "salmo_video_titulo": "Salmo 23(24) - 23/11/2026: É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23.mp3?v=7a60b811d1ec1009",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -60,59 +59,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=XYXrHBMZVwY",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "7a60b811d1ec1009",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 48.39,
-      "evangelho": 102.29
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23-homilia.mp3?v=471f0e47e55f5295",
-    "homilia_audio_hash": "471f0e47e55f5295",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23.mp3?v=7a60b811d1ec1009",
-        "hash": "7a60b811d1ec1009",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 48.39,
-          "evangelho": 102.29
-        }
-      },
-      "pm_alex": {
-        "hash": "77034b02cdbdbe69",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 48.65,
-          "evangelho": 102.76
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23-pm_alex.mp3?v=77034b02cdbdbe69"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23-homilia.mp3?v=471f0e47e55f5295",
-        "hash": "471f0e47e55f5295"
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-23-homilia-pm_alex.mp3?v=2b97dd3b2041c7c9",
-        "hash": "2b97dd3b2041c7c9"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

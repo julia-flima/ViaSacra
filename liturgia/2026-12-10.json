@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-10",
-  "gerado_em": "2026-12-07T10:04:07-03:00",
+  "gerado_em": "2026-12-08T11:12:14-03:00",
   "calendario": {
     "data": "2026-12-10",
     "dia_semana": "Quinta-feira",
@@ -51,10 +51,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "NXGEthxw40g",
+    "salmo_video_titulo": "Salmo 144(145) - 10/12/2026: Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10.mp3?v=bf696f3469c61088",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=NXGEthxw40g",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

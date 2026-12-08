@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-11",
-  "gerado_em": "2026-12-07T10:04:11-03:00",
+  "gerado_em": "2026-12-08T11:12:19-03:00",
   "calendario": {
     "data": "2026-12-11",
     "dia_semana": "Sexta-feira",
@@ -49,10 +49,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "pdLgADfGY0A",
+    "salmo_video_titulo": "Salmo 1 - 11/12/2026: Senhor, quem vos seguir terá a luz da vida.",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-11.mp3?v=f2c77ef24208541d",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=pdLgADfGY0A",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

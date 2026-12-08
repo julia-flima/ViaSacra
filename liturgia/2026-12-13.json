@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-13",
-  "gerado_em": "2026-12-07T10:04:19-03:00",
+  "gerado_em": "2026-12-08T11:12:26-03:00",
   "calendario": {
     "data": "2026-12-13",
     "dia_semana": "Domingo",
@@ -56,10 +56,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "DvmtNwJqKME",
+    "salmo_video_titulo": "Salmo (Lc 1) - 13/12/2026: A minha alma se alegra no meu Deus.",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13.mp3?v=1a8b4b62a8ca829f",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=DvmtNwJqKME",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",
@@ -74,13 +81,13 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "1a8b4b62a8ca829f",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 42.52,
       "segunda_leitura": 77.88,
       "evangelho": 113.33
     },
-    "liturgia_audio_hash": "1a8b4b62a8ca829f",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia.mp3?v=c4fef68a6838c455",
     "homilia_audio_hash": "c4fef68a6838c455",
     "liturgia_vozes": {
