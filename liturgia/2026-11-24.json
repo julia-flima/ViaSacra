@@ -50,7 +50,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "x0vymeMAx0w",
     "salmo_video_titulo": "Salmo 95(96) - 24/11/2026: O Senhor vem julgar nossa terra.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24.mp3?v=01c35d537487f3d3",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -58,59 +57,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=x0vymeMAx0w",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "01c35d537487f3d3",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 58.21,
-      "evangelho": 91.75
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24-homilia.mp3?v=bfb6bc31f1dce2f2",
-    "homilia_audio_hash": "bfb6bc31f1dce2f2",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24.mp3?v=01c35d537487f3d3",
-        "hash": "01c35d537487f3d3",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 58.21,
-          "evangelho": 91.75
-        }
-      },
-      "pm_alex": {
-        "hash": "6bace67b81e88b33",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 58.15,
-          "evangelho": 91.32
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24-pm_alex.mp3?v=6bace67b81e88b33"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24-homilia.mp3?v=bfb6bc31f1dce2f2",
-        "hash": "bfb6bc31f1dce2f2"
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-24-homilia-pm_alex.mp3?v=15769091ceacdf9a",
-        "hash": "15769091ceacdf9a"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
