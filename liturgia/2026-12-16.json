@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-16",
+  "gerado_em": "2026-12-10T14:58:01-03:00",
+  "calendario": {
+    "data": "2026-12-16",
+    "dia_semana": "Quarta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 3,
+    "cor": "roxo",
+    "celebracao": "3ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 45,6b-8.18.21b-25",
+      "introducao": "Leitura do Livro do Profeta Isaías 45,6b-8.18.21b-25",
+      "aclamacao": null,
+      "texto": "\"Eu sou o Senhor, não há outro,\n\neu formei a luz e criei as trevas,\ncrio o bem-estar e as condições de mal-estar:\nsou o Senhor que faço todas estas coisas.\n\nCéus, deixai cair orvalho das alturas,\ne que as nuvens façam chover justiça;\nabra-se a terra e germine a salvação;\nbrote igualmente a justiça:\neu, o Senhor, a criei.\"\n\nIsto diz o Senhor\nque criou os céus, o próprio Deus\nque fez a terra, a conformou e consolidou;\nnão a criou para ficar vazia,\nformou-a para ser habitada:\n\"Sou eu o Senhor, e não há outro.\n\nAcaso não sou eu o Senhor?\nE não há deus além de mim.\nNão há um Deus justo, e que salve, a não ser eu.\n\nPovos de todos os confins da terra,\nvoltai-vos para mim e sereis salvos,\neu sou Deus e não há outro.\n\nJuro por mim mesmo:\nde minha boca sai o que é justo,\na palavra que não volta atrás;\ntodo joelho há de dobrar-se para mim,\npor mim há de jurar toda língua,\n\ndizendo: Somente no Senhor\nresidem justiça e força\".\nComparecerão perante ele, envergonhados,\ntodos os que lhe resistem;\n\nno Senhor será justificada e glorificada\ntoda a descendência de Israel.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 84(85),9ab-1",
+      "refrao": "Que os céus lá do alto derramem o orvalho,\nque chova das nuvens o Justo esperado!",
+      "estrofes": [
+        "Quero ouvir o que o Senhor irá falar:*\né a paz que ele vai anunciar;",
+        "a paz para o seu povo e seus amigos,*\npara os que voltam ao Senhor seu coração.",
+        "Está perto a salvação dos que o temem,*\ne a glória habitará em nossa terra.",
+        "A verdade e o amor se encontrarão,*\na justiça e a paz se abraçarão;",
+        "da terra brotará a fidelidade,*\ne a justiça olhará dos altos céus.",
+        "O Senhor nos dará tudo o que é bom,*\ne a nossa terra nos dará suas colheitas;",
+        "a justiça andará na sua frente*\ne a salvação há de seguir os passos seus."
+      ],
+      "texto": "Quero ouvir o que o Senhor irá falar:*\né a paz que ele vai anunciar;\n\na paz para o seu povo e seus amigos,*\npara os que voltam ao Senhor seu coração.\n\nEstá perto a salvação dos que o temem,*\ne a glória habitará em nossa terra.\n\nA verdade e o amor se encontrarão,*\na justiça e a paz se abraçarão;\n\nda terra brotará a fidelidade,*\ne a justiça olhará dos altos céus.\n\nO Senhor nos dará tudo o que é bom,*\ne a nossa terra nos dará suas colheitas;\n\na justiça andará na sua frente*\ne a salvação há de seguir os passos seus.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 7,19-23",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 7,19-23",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Tu que trazes boa-nova a Sião,\nlevanta tua voz e anuncia:\neis que vem o Senhor Deus com poderio!",
+      "texto": "Naquele tempo, João convocou dois de seus discípulos,\n\ne mandou-os perguntar ao Senhor:\n\"És tu aquele que há de vir,\nou devemos esperar outro?\"\n\nEles foram ter com Jesus, e disseram:\n\"João Batista nos mandou a ti para perguntar:\n'És tu aquele que há de vir,\nou devemos esperar outro?' ''\n\nNessa mesma hora, Jesus curou de doenças, enfermidades\ne espíritos malignos a muitas pessoas,\ne fez muitos cegos recuperarem a vista.\n\nEntão, Jesus lhes respondeu:\n\"Ide contar a João o que vistes e ouvistes:\nos cegos recuperam a vista,\nos paralíticos andam, os leprosos são purificados,\nos surdos ouvem, os mortos ressuscitam,\ne a Boa Nova é anunciada aos pobres.\n\nE feliz é aquele que não se escandaliza por causa de mim!\"",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "-aNdS9qapHk",
+    "salmo_video_titulo": "Salmo 84(85) Que os céus lá do alto derramem o orvalho,que chova das nuvens o Justo esperado!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16.mp3?v=a4a6a0cde1adf8c7",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=-aNdS9qapHk",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 65.96,
+      "evangelho": 129.23
+    },
+    "liturgia_audio_hash": "a4a6a0cde1adf8c7",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia.mp3?v=dc9bb790196efaf7",
+    "homilia_audio_hash": "dc9bb790196efaf7",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16.mp3?v=a4a6a0cde1adf8c7",
+        "hash": "a4a6a0cde1adf8c7",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 65.96,
+          "evangelho": 129.23
+        }
+      },
+      "pm_alex": {
+        "hash": "8af0096d35b24a4b",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 66.04,
+          "evangelho": 129.31
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-pm_alex.mp3?v=8af0096d35b24a4b"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia.mp3?v=dc9bb790196efaf7",
+        "hash": "dc9bb790196efaf7"
+      },
+      "pm_alex": {
+        "hash": "23a693dad8fd8654",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia-pm_alex.mp3?v=23a693dad8fd8654"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "João Batista ouve «falar das obras de Cristo» (...), que são diferentes das que ele esperava. Então, manda perguntar-lhe: «És Tu aquele que há de vir, ou devemos esperar outro?». Quem busca a verdade e a justiça, quem espera pela liberdade e pela paz, questiona Jesus. É mesmo Ele o Messias, ou seja, o Salvador prometido por Deus pela boca dos profetas?\n\nA resposta de Jesus orienta o olhar para aqueles que Ele amou e serviu. São eles – os últimos, os pobres, os doentes – que falam por Ele. Cristo anuncia quem Ele é através das suas ações. O que Ele faz é para todos nós um sinal de salvação. Com efeito, quando encontra Jesus, a vida sem luz, sem palavra e sem sabor reencontra sentido: os cegos veem, os mudos falam, os surdos ouvem. A imagem de Deus, desfigurada pela lepra, recupera integridade e saúde. Até os mortos, totalmente insensíveis, voltam à vida (cf. v. 5). Este é o Evangelho de Jesus, a boa nova anunciada aos pobres: quando Deus vem ao mundo, vê-se! (...) Portanto, como discípulos do Senhor, somos chamados neste tempo de Advento a unir a espera do Salvador à atenção ao que Deus faz no mundo. Poderemos, então, experimentar a alegria da liberdade que encontra o seu Salvador: « Gaudete in Domino semper – Alegrai-vos sempre no Senhor» (Fl 4, 4).\n\n( Papa Leão XIV, Angelus de 14 de dezembro de 2025 )",
+      "resumo": "João Batista ouve «falar das obras de Cristo» (...), que são diferentes das que ele esperava. Então, manda perguntar-lhe: «És Tu aquele que há de vir, ou devemos esperar outro?». Quem busca a verdade e a justiça, quem espera pela liberdade e pela paz, questiona Jesus. É mesmo…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/16.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "São João Crisóstomo",
+        "obra": "Homilias sobre o Evangelho de São Mateus, 19, 4 (o Pai-Nosso)",
+        "texto": "Ele nos ensina a fazer a oração em comum, também em favor dos irmãos. Pois não disse «Pai meu, que estás nos céus», mas «Pai nosso», para que a nossa súplica se estenda a todo o corpo e jamais busquemos apenas o nosso próprio interesse, mas o do próximo.",
+        "url": "https://www.newadvent.org/fathers/200119.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do grego, a partir da edição de domínio público, para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "O Sermão do Senhor na Montanha, I, 1, 1",
+        "texto": "Quem meditar com piedade e sobriedade o sermão que Nosso Senhor Jesus Cristo pronunciou no monte, tal como o lemos no Evangelho segundo Mateus, encontrará nele, quanto aos bons costumes, a norma perfeita da vida cristã.",
+        "url": "https://www.newadvent.org/fathers/16011.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (De Sermone Domini in Monte). Este trecho abre também a Catena Aurea de São Tomás de Aquino sobre Mt 5 em várias edições; curadoria aberta à comunidade."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Davi, rei e profeta",
+      "resumo": "Deus escolheu Davi como Rei de Israel (séc. X a.C.), enquanto apascentava as ovelhas, apesar de ser o menor dos filhos de Jessé: Deus não olha a aparência, mas o coração do homem. Guerreiro e poeta, foi um grande pecador. Porém, reconheceu seus erros e pediu perdão. Jesus nasceu da sua estirpe.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/16.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Adelaide, imperatriz",
+      "resumo": "Adelaide, filha do Rei de Borgonha, nasceu em 931. Casou-se com Otão o Grande, imperador alemão do Sacro Império Romano. Dirigiu o império, em nome do sobrinho, Otão III, ainda menor, dispensando grande atenção aos pobres. Construiu igrejas e mosteiros. Morreu em um mosteiro beneditino em 999.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/16.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

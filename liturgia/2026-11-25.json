@@ -52,7 +52,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "Bjj6q4GGtlI",
     "salmo_video_titulo": "Salmo 97(98) - 25/11/2026: Como são grandes e admiráveis vossas obras, ó Senhor e nosso Deus...",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25.mp3?v=8d3bedc947e1f717",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -60,59 +59,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=Bjj6q4GGtlI",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "8d3bedc947e1f717",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 50.27,
-      "evangelho": 110.87
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25-homilia.mp3?v=5663ba65c498f047",
-    "homilia_audio_hash": "5663ba65c498f047",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25.mp3?v=8d3bedc947e1f717",
-        "hash": "8d3bedc947e1f717",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 50.27,
-          "evangelho": 110.87
-        }
-      },
-      "pm_alex": {
-        "hash": "f8ff81aec084b0e1",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 50.27,
-          "evangelho": 111.21
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25-pm_alex.mp3?v=f8ff81aec084b0e1"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25-homilia.mp3?v=5663ba65c498f047",
-        "hash": "5663ba65c498f047"
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-25-homilia-pm_alex.mp3?v=648a447ada6dd7e2",
-        "hash": "648a447ada6dd7e2"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
