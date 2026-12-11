@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-11T16:19:28-03:00",
+  "calendario": {
+    "data": "2026-12-17",
+    "dia_semana": "Quinta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 3,
+    "cor": "roxo",
+    "celebracao": "3ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "luminosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Gn 49,2.8-10",
+      "introducao": "Leitura do Livro do Gênesis 49,2.8-10",
+      "aclamacao": null,
+      "texto": "Naqueles dias, Jacó chamou seus filhos e disse:\n\n\"Juntai-vos e ouvi, filhos de Jacó,\nouvi Israel, vosso pai!\n\nJudá, teus irmãos te louvarão;\npesará tua mão sobre a nuca de teus inimigos,\nse prostrarão diante de ti os filhos de teu pai.\n\nJudá, filhote de leão:\nsubiste, meu filho, da pilhagem;\nele se agacha e se deita como um leão,\ne como uma leoa; quem o despertará?\n\nO cetro não será tirado de Judá,\nnem o bastão de comando dentre seus pés,\naté que venha Aquele a quem pertencem,\ne a quem obedecerão os povos\".\nPalavra do Senhor. </div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 71(72),1-2.3-4ab.7-8.17",
+      "refrao": "Nos seus dias a justiça florirá\ne paz em abundância, para sempre.",
+      "estrofes": [
+        "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!",
+        "Com justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.",
+        "Das montanhas venha a paz a todo o povo, *\ne desça das colinas a justiça!",
+        "Este Rei defenderá os que são pobres, *\nos filhos dos humildes salvará",
+        "Nos seus dias a justiça florirá *\ne grande paz, até que a lua perca o brilho!",
+        "De mar a mar estenderá o seu domínio, *\ne desde o rio até os confins de toda a terra!",
+        "Seja bendito o seu nome para sempre! *\nE que dure como o sol sua memória!\nTodos os povos serão nele abençoados, *\ntodas as gentes cantarão o seu louvor! R"
+      ],
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!\n\nCom justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.\n\nDas montanhas venha a paz a todo o povo, *\ne desça das colinas a justiça!\n\nEste Rei defenderá os que são pobres, *\nos filhos dos humildes salvará\n\nNos seus dias a justiça florirá *\ne grande paz, até que a lua perca o brilho!\n\nDe mar a mar estenderá o seu domínio, *\ne desde o rio até os confins de toda a terra!\n\nSeja bendito o seu nome para sempre! *\nE que dure como o sol sua memória!\nTodos os povos serão nele abençoados, *\ntodas as gentes cantarão o seu louvor! R",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 1,1-17",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 1,1-17",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Sabedoria do Altíssimo,\nque tudo determina com doçura e com vigor:\noh, vem nos ensinar o caminho da prudência!",
+      "texto": "Livro da origem de Jesus Cristo,\nfilho de Davi, filho de Abraão.\n\nAbraão gerou Isaac; Isaac gerou Jacó;\nJacó gerou Judá e seus irmãos.\n\nJudá gerou Farés e Zara, cuja mãe era Tamar.\nFarés gerou Esrom; Esrom gerou Aram;\n\nAram gerou Aminadab; Aminadab gerou Naasson;\nNaasson gerou Salmon;\n\nSalmon gerou Booz, cuja mãe era Raab.\nBooz gerou Obed, cuja mãe era Rute.\nObed gerou Jessé.\n\nJessé gerou o rei Davi.\nDavi gerou Salomão,\ndaquela que tinha sido a mulher de Urias.\n\nSalomão gerou Roboão; Roboão gerou Abias;\nAbias gerou Asa;\n\nAsa gerou Josafá; Josafá gerou Jorão;\nJorão gerou Ozias;\n\nOzias gerou Joatão; Joatão gerou Acaz;\nAcaz gerou Ezequias;\n\nEzequias gerou Manassés; Manassés gerou Amon;\nAmon gerou Josias.\n\nJosias gerou Jeconias e seus irmãos,\nno tempo do exílio na Babilônia.\n\nDepois do exílio na Babilônia,\nJeconias gerou Salatiel; Salatiel gerou Zorobabel;\n\nZorobabel gerou Abiud; Abiud gerou Eliaquim;\nEliaquim gerou Azor;\n\nAzor gerou Sadoc; Sadoc gerou Aquim;\nAquim gerou Eliud;\n\nEliud gerou Eleazar; Eleazar gerou Matã;\nMatã gerou Jacó.\n\nJacó gerou José, o esposo de Maria,\nda qual nasceu Jesus, que é chamado o Cristo.\n\nAssim, as gerações desde Abraão até Davi são quatorze;\nde Davi até o exílio na Babilônia, quatorze;\ne do exílio na Babilônia até Cristo, quatorze.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "6hAnJQbLDIA",
+    "salmo_video_titulo": "Salmo 71(72)  (17/12/2026) Nos seus dias a justiça florirá    e paz em abundância, para sempre.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17.mp3?v=2410a4c77ba4190f",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=6hAnJQbLDIA",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 35.39,
+      "evangelho": 100.02
+    },
+    "liturgia_audio_hash": "2410a4c77ba4190f",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia.mp3?v=5c5641b7dc5c11af",
+    "homilia_audio_hash": "5c5641b7dc5c11af",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17.mp3?v=2410a4c77ba4190f",
+        "hash": "2410a4c77ba4190f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 35.39,
+          "evangelho": 100.02
+        }
+      },
+      "pm_alex": {
+        "hash": "030755848fe1c686",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 35.18,
+          "evangelho": 100.41
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-pm_alex.mp3?v=030755848fe1c686"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia.mp3?v=5c5641b7dc5c11af",
+        "hash": "5c5641b7dc5c11af"
+      },
+      "pm_alex": {
+        "hash": "90c1f1c8462c7a81",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia-pm_alex.mp3?v=90c1f1c8462c7a81"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "O Messias esperado, objeto da promessa, é verdadeiro Deus, mas também verdadeiro homem; Filho de Deus, mas inclusive Filho nascido da Virgem, Maria de Nazaré, carne santa de Abraão, em cuja semente serão abençoados todos os povos da terra. Nesta genealogia, além de Maria são recordadas quatro mulheres. Elas não são Sara, Rebeca, Lia nem Raquel, ou seja, as grandes figuras da história de Israel.\n\nAo contrário, paradoxalmente são quatro mulheres pagãs: Raab, Rute, Betsabeia e Tamar, que aparentemente \"mancham\" a pureza de uma genealogia. Mas nestas mulheres pagãs, que aparecem em pontos determinantes da história da salvação, transparece o mistério da igreja dos pagãos, a universalidade da salvação. São mulheres pagãs nas quais aparece o futuro, a universalidade da salvação. São também mulheres pecadoras e assim manifesta-se nelas também o mistério da graça: não são as nossas obras que redimem o mundo, mas é o Senhor que nos confere a vida verdadeira. Sim, são mulheres pecadoras, nas quais se manifesta a grandeza da graça da qual todos nós temos necessidade.\n\nNo entanto, estas mulheres revelam uma resposta exemplar à fidelidade de Deus, mostrando a fé no Deus de Israel. E assim vemos transparecer a igreja dos pagãos, mistério da graça, a fé como dádiva e como caminho rumo à comunhão com Deus. Por conseguinte, a genealogia de Mateus não é simplesmente o elenco das gerações: é a história realizada principalmente por Deus, mas com a resposta da humanidade.\n\n( Papa Bento XVI, Homilia de 17 de dezembro de 2009 )",
+      "resumo": "O Messias esperado, objeto da promessa, é verdadeiro Deus, mas também verdadeiro homem; Filho de Deus, mas inclusive Filho nascido da Virgem, Maria de Nazaré, carne santa de Abraão, em cuja semente serão abençoados todos os povos da terra. Nesta genealogia, além de Maria são…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/17.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Daniel, profeta",
+      "resumo": "Judeu, de família nobre, foi deportado para a Babilônia (séc. VII a.C.). Pela sua sabedoria e capacidade de interpretar sonhos, tornou-se funcionário de Nabucodonosor. Profetizou a decadência do Império babilônico. Fiel à tradição dos seus pais, foi dado como alimento aos leões, mas Deus o salvou.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "SS. Ananias, Azarias e Misael",
+      "resumo": "Os três jovens judeus, em exílio na Babilônia (séc. VII a.C.), foram funcionários de Nabucodonosor. Ao rejeitar adorar a estátua do Rei, foram jogados em uma fornalha ardente, onde, acompanhados por um anjo, caminhavam tranquilamente entre as chamas, louvando ao Senhor.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. João da Mata, sacerdote, fundator dos Trinitários",
+      "resumo": "Nascido na França, em 1154, foi professor de Teologia em Paris; aos 40 anos, deixou tudo e se tornou sacerdote. Com quatro eremitas, fundou a Ordem da Santíssima Trindade. Partiu para a África, com a missão de resgatar os escravos cristãos, os quais acolhia em seus abrigos. Morreu em Roma em 1213.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "B. Jacinto Cormier, presbítero dominicano",
+      "resumo": "Jacinto era um jovem noviço, um \"anjo\", mas de pouca saúde. Ao invés, teve uma vida longa. Entre os séculos XIX e XX, reformou a Ordem Dominicana. Natural de Orléans, o Papa Pio X o denominou \"Santo de Roma\" por sua fé cristalina e pela sua maravilhosa capacidade de comunicá-la aos outros.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

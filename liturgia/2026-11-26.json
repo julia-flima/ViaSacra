@@ -50,7 +50,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "5rRLJZVNcvs",
     "salmo_video_titulo": "Salmo 99(100)-São bem-aventurados os que foram convidados para a ceia nupcial das bodas do Cordeiro",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26.mp3?v=7b915cfe648b81bc",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -58,59 +57,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=5rRLJZVNcvs",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "7b915cfe648b81bc",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 87.74,
-      "evangelho": 135.06
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26-homilia.mp3?v=367e1144fe9ef364",
-    "homilia_audio_hash": "367e1144fe9ef364",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26.mp3?v=7b915cfe648b81bc",
-        "hash": "7b915cfe648b81bc",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 87.74,
-          "evangelho": 135.06
-        }
-      },
-      "pm_alex": {
-        "hash": "35df0b9be1e8fab6",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 87.89,
-          "evangelho": 135.08
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26-pm_alex.mp3?v=35df0b9be1e8fab6"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26-homilia.mp3?v=367e1144fe9ef364",
-        "hash": "367e1144fe9ef364"
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-26-homilia-pm_alex.mp3?v=3a2b4b2b1590a4f8",
-        "hash": "3a2b4b2b1590a4f8"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
