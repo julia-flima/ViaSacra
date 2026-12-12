@@ -50,7 +50,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "G2k3hPvMlSY",
     "salmo_video_titulo": "Salmo 83(84) - 27/11/2026: Eis a tenda de Deus no meio do povo!",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27.mp3?v=45f92b40f7583b01",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -58,59 +57,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=G2k3hPvMlSY",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "45f92b40f7583b01",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 106.05,
-      "evangelho": 144.46
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27-homilia.mp3?v=ac87af1ec02b9ea9",
-    "homilia_audio_hash": "ac87af1ec02b9ea9",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27.mp3?v=45f92b40f7583b01",
-        "hash": "45f92b40f7583b01",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 106.05,
-          "evangelho": 144.46
-        }
-      },
-      "pm_alex": {
-        "hash": "53af46d7807e9eb7",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 105.77,
-          "evangelho": 144.11
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27-pm_alex.mp3?v=53af46d7807e9eb7"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27-homilia.mp3?v=ac87af1ec02b9ea9",
-        "hash": "ac87af1ec02b9ea9"
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-27-homilia-pm_alex.mp3?v=edcabbbbcd26d376",
-        "hash": "edcabbbbcd26d376"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-12T14:58:34-03:00",
+  "calendario": {
+    "data": "2026-12-18",
+    "dia_semana": "Sexta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 3,
+    "cor": "roxo",
+    "celebracao": "3ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Jr 23,5-8",
+      "introducao": "Leitura do Livro do Profeta Jeremias 23,5-8",
+      "aclamacao": null,
+      "texto": "\"Eis que virão dias, diz o Senhor,\nem que farei nascer um descendente de Davi;\nreinará como rei e será sábio,\nfará valer a justiça e a retidão na terra.\n\nNaqueles dias, Judá será salvo\ne Israel viverá tranquilo;\neste é o nome com que o chamarão:\n'Senhor, nossa Justiça'.\n\nEis que virão dias, diz o Senhor,\nem que já não se usará jurar 'Pela vida do Senhor\nque tirou os filhos de Israel do Egito'\n\n— mas sim: 'Pela vida do Senhor\nque tirou e reconduziu os descendentes da casa de Israel\ndesde o país do norte e todos os outros países,\npara onde os expulsará;\neles então irão habitar em sua terra'\".\nPalavra do Senhor.\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 71(72),1-2.12-13.18-19",
+      "refrao": "Nos seus dias a justiça florirá\ne paz em abundância, para sempre.",
+      "estrofes": [
+        "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!",
+        "Com justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.",
+        "Libertará o indigente que suplica, *\ne o pobre ao qual ninguém quer ajudar.",
+        "Terá pena do indigente e do infeliz, *\ne a vida dos humildes salvará.",
+        "Bendito seja o Senhor Deus de Israel, *\nporque só ele realiza maravilhas!",
+        "Bendito seja o seu nome glorioso! *\nBendito seja eternamente! Amém, amém!"
+      ],
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!\n\nCom justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.\n\nLibertará o indigente que suplica, *\ne o pobre ao qual ninguém quer ajudar.\n\nTerá pena do indigente e do infeliz, *\ne a vida dos humildes salvará.\n\nBendito seja o Senhor Deus de Israel, *\nporque só ele realiza maravilhas!\n\nBendito seja o seu nome glorioso! *\nBendito seja eternamente! Amém, amém!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 1,18-24",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 1,18-24",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Guia de Israel, que no monte do Sinai orientastes a Moisés,\noh, vinde redimir-nos, com braço estendido!",
+      "texto": "A origem de Jesus Cristo foi assim:\nMaria, sua mãe, estava prometida em casamento\na José, e, antes de viverem juntos,\nela ficou grávida pela ação do Espírito Santo.\n\nJosé, seu marido, era justo\ne, não querendo denunciá-la,\nresolveu abandonar Maria, em segredo.\n\nEnquanto José pensava nisso,\neis que o anjo do Senhor apareceu-lhe, em sonho,\ne lhe disse:\n\"José, Filho de Davi,\nnão tenhas medo de receber Maria como tua esposa,\nporque ela concebeu pela ação do Espírito Santo.\n\nEla dará à luz um filho,\ne tu lhe darás o nome de Jesus,\npois ele vai salvar o seu povo dos seus pecados\".\n\nTudo isso aconteceu para se cumprir\no que o Senhor havia dito pelo profeta:\n\n\"Eis que a virgem conceberá\ne dará à luz um filho.\nEle será chamado pelo nome de Emanuel,\nque significa: Deus está conosco\".\n\nQuando acordou,\nJosé fez conforme o anjo do Senhor havia mandado,\ne aceitou sua esposa.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "8oFipYmfCF0",
+    "salmo_video_titulo": "Salmo 71(72)    (18/12/2026) Nos seus dias a justiça floriráe paz em abundância, para sempre.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18.mp3?v=3de88254cd146937",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=8oFipYmfCF0",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 40.52,
+      "evangelho": 92.51
+    },
+    "liturgia_audio_hash": "3de88254cd146937",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18-homilia.mp3?v=08a6f0c78f530d65",
+    "homilia_audio_hash": "08a6f0c78f530d65",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18.mp3?v=3de88254cd146937",
+        "hash": "3de88254cd146937",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 40.52,
+          "evangelho": 92.51
+        }
+      },
+      "pm_alex": {
+        "hash": "a9093998e1a7f9af",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 40.75,
+          "evangelho": 93.13
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18-pm_alex.mp3?v=a9093998e1a7f9af"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18-homilia.mp3?v=08a6f0c78f530d65",
+        "hash": "08a6f0c78f530d65"
+      },
+      "pm_alex": {
+        "hash": "e8741ad849bd94e7",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18-homilia-pm_alex.mp3?v=e8741ad849bd94e7"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "A Liturgia convida-nos a meditar sobre a figura de São José. (...) Verificamo-lo quando, diante de uma situação difícil de compreender e aceitar em relação à sua futura esposa, antes mesmo de o Anjo lhe revelar o mistério que se está a realizar em Maria, ele não opta pelo escândalo e pela condenação pública, mas escolhe o caminho discreto e benevolente do repúdio secreto (cf. Mt 1, 19). Mostra, deste modo, compreender o sentido mais profundo da sua própria observância religiosa: o da misericórdia.\n\nTodavia, a pureza e a nobreza dos seus sentimentos tornam-se ainda mais evidentes quando o Senhor, num sonho, lhe revela o seu plano de salvação, indicando o papel inesperado que deverá assumir: ser o esposo da Virgem Mãe do Messias. Aqui, com um grande ato de fé, José abandona também a última margem das suas certezas e faz-se ao largo rumo a um futuro que está agora totalmente nas mãos de Deus. (...)\n\nPiedade e caridade, misericórdia e abandono: eis as virtudes do homem de Nazaré que a Liturgia hoje nos propõe. (...) São atitudes importantes, que educam o coração para o encontro com Cristo e com os irmãos, e que podem ajudar-nos a ser, uns para os outros, presépio acolhedor, casa hospitaleira, sinal da presença de Deus. Neste tempo de graça, não percamos a oportunidade de as praticar: perdoando, encorajando, dando um pouco de esperança às pessoas com quem vivemos e àquelas que encontramos; e renovando na oração o nosso abandono filial ao Senhor e à sua Providência, entregando-lhe tudo com confiança.\n\n( Papa Leão XIV, Angelus de 21 de dezembro de 2025 )",
+      "resumo": "A Liturgia convida-nos a meditar sobre a figura de São José. (...) Verificamo-lo quando, diante de uma situação difícil de compreender e aceitar em relação à sua futura esposa, antes mesmo de o Anjo lhe revelar o mistério que se está a realizar em Maria, ele não opta pelo…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/18.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Malaquias, profeta",
+      "resumo": "Viveu entre os séculos VI e V a.C. Ao voltar do exílio babilônico, denunciou a religiosidade exterior dos seus conterrâneos, que nada tinha a ver com Deus e a justiça. Exortava ao encontro com o Senhor e profetizava a vinda do mensageiro de Deus, João Batista.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/18.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Gaciano, bispo de Tours",
+      "resumo": "Enviado, junto com outros seis missionários, para evangelizar a Gália, foi o primeiro Bispo da cidade de Tours. Inicialmente, foi acolhido com grande hostilidade, a ponto de ter que celebrar Missa nas Catacumbas. Naquela região, anunciou o Evangelho, por 50 anos, com coragem e perseverança.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/18.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
