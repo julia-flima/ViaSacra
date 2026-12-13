@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-18",
-  "gerado_em": "2026-12-12T14:58:34-03:00",
+  "gerado_em": "2026-12-13T14:24:14-03:00",
   "calendario": {
     "data": "2026-12-18",
     "dia_semana": "Sexta-feira",
@@ -50,17 +50,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "8oFipYmfCF0",
-    "salmo_video_titulo": "Salmo 71(72)    (18/12/2026) Nos seus dias a justiça floriráe paz em abundância, para sempre.",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18.mp3?v=3de88254cd146937",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=8oFipYmfCF0",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",
@@ -75,12 +68,12 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "3de88254cd146937",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 40.52,
       "evangelho": 92.51
     },
-    "liturgia_audio_hash": "3de88254cd146937",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18-homilia.mp3?v=08a6f0c78f530d65",
     "homilia_audio_hash": "08a6f0c78f530d65",
     "liturgia_vozes": {
