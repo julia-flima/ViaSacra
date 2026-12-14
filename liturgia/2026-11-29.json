@@ -39,7 +39,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "xohXnMqrfY4",
     "salmo_video_titulo": "Salmo 79(80) - 29/11/2026: Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29.mp3?v=bafd6f62f045051c",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -47,56 +46,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=xohXnMqrfY4",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "bafd6f62f045051c",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "evangelho": 105.7
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29-homilia.mp3?v=9124d483df11134b",
-    "homilia_audio_hash": "9124d483df11134b",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29.mp3?v=bafd6f62f045051c",
-        "hash": "bafd6f62f045051c",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "evangelho": 105.7
-        }
-      },
-      "pm_alex": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29-pm_alex.mp3?v=8176bdb26f4b75b8",
-        "hash": "8176bdb26f4b75b8",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "evangelho": 106.06
-        }
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29-homilia.mp3?v=9124d483df11134b",
-        "hash": "9124d483df11134b"
-      },
-      "pm_alex": {
-        "hash": "f3fd5d614160323f",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-11-29-homilia-pm_alex.mp3?v=f3fd5d614160323f"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

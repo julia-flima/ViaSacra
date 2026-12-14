@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-20",
+  "gerado_em": "2026-12-14T15:58:09-03:00",
+  "calendario": {
+    "data": "2026-12-20",
+    "dia_semana": "Domingo",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 4,
+    "cor": "roxo",
+    "celebracao": "4º Domingo do Advento",
+    "grau": "domingo",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "2Sm 7,1-5.8b-12.14a.16",
+      "introducao": "Leitura do Segundo Livro de Samuel 7,1-5.8b-12.14a.16",
+      "aclamacao": null,
+      "texto": "Tendo-se o rei Davi instalado já em sua casa\ne tendo-lhe o Senhor dado a paz,\nlivrando-o de todos os seus inimigos,\n\nele disse ao profeta Natã:\n\"Vê: eu resido num palácio de cedro,\ne a arca de Deus está alojada numa tenda!\"\n\nNatã respondeu ao rei:\n\"Vai e faze tudo o que diz o teu coração,\npois o Senhor está contigo\".\n\nMas, nessa mesma noite,\na palavra do Senhor foi dirigida a Natã nestes termos:\n\n\"Vai dizer ao meu servo Davi:\n'Assim fala o Senhor:\nPorventura és tu que me construirás uma casa\npara eu habitar?\n\nFui eu que te tirei do pastoreio, do meio das\novelhas, para que fosses o chefe do meu povo, Israel.\n\nEstive contigo em toda a parte por onde andaste,\ne exterminei diante de ti todos os teus inimigos,\nfazendo o teu nome tão célebre\ncomo o dos homens mais famosos da terra.\n\nVou preparar um lugar para o meu povo, Israel:\neu o implantarei, de modo que possa morar lá\nsem jamais ser inquietado.\nOs homens violentos não tornarão a oprimi-lo\ncomo outrora,\n\nno tempo em que eu estabelecia juízes\nsobre o meu povo, Israel.\nConcedo-te uma vida tranquila,\nlivrando-te de todos os teus inimigos.\nE o Senhor te anuncia que te fará uma casa.\n\nQuando chegar o fim dos teus dias\ne repousares com teus pais,\nentão, suscitarei, depois de ti, um filho teu,\ne confirmarei a sua realeza.\n\nEu serei para ele um pai\ne ele será para mim um filho.\n\nTua casa e teu reino\nserão estáveis para sempre diante de mim,\ne teu trono será firme para sempre\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 88(89),2-3.4-5.27.29",
+      "refrao": "Ó Senhor, eu cantarei eternamente o vosso amor!",
+      "estrofes": [
+        "Ó Senhor, eu cantarei eternamente o vosso amor, *\nde geração em geração eu cantarei vossa verdade!",
+        "Porque dissestes: \"O amor é garantido para sempre!\" *\nE a vossa lealdade é tão firme como os céus.",
+        "\"Eu firmei uma Aliança com meu servo, meu eleito, *\ne eu fiz um juramento a Davi, meu servidor.",
+        "Para sempre, no teu trono, firmarei tua linhagem, *\nde geração em geração garantirei o teu reinado!",
+        "Ele, então, me invocará: †\n'Ó Senhor, vós sois meu Pai, sois meu Deus, *\nsois meu Rochedo onde encontro a salvação!'",
+        "Guardarei eternamente para ele a minha graça *\ne com ele firmarei minha Aliança indissolúvel\"."
+      ],
+      "texto": "Ó Senhor, eu cantarei eternamente o vosso amor, *\nde geração em geração eu cantarei vossa verdade!\n\nPorque dissestes: \"O amor é garantido para sempre!\" *\nE a vossa lealdade é tão firme como os céus.\n\n\"Eu firmei uma Aliança com meu servo, meu eleito, *\ne eu fiz um juramento a Davi, meu servidor.\n\nPara sempre, no teu trono, firmarei tua linhagem, *\nde geração em geração garantirei o teu reinado!\n\nEle, então, me invocará: †\n'Ó Senhor, vós sois meu Pai, sois meu Deus, *\nsois meu Rochedo onde encontro a salvação!'\n\nGuardarei eternamente para ele a minha graça *\ne com ele firmarei minha Aliança indissolúvel\".",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "Rm 16,25-27",
+      "introducao": "Leitura da Carta de São Paulo aos Romanos 16,25-27",
+      "aclamacao": null,
+      "texto": "Irmãos:\n\nGlória seja dada\nàquele que tem o poder de vos confirmar\nna fidelidade ao meu evangelho\ne à pregação de Jesus Cristo,\nde acordo com a revelação do mistério\nmantido em sigilo desde sempre.\n\nAgora este mistério foi manifestado\ne, mediante as Escrituras proféticas,\nconforme determinação do Deus eterno,\nfoi levado ao conhecimento de todas as nações,\npara trazê-las à obediência da fé.\n\nA ele, o único Deus, o sábio,\npor meio de Jesus Cristo,\na glória, pelos séculos dos séculos. Amém!",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Lc 1,26-38",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,26-38",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Eis a serva do Senhor; cumpra-se em mim a tua palavra!",
+      "texto": "Naquele tempo,\n\no anjo Gabriel foi enviado por Deus\na uma cidade da Galileia, chamada Nazaré,\n\na uma virgem, prometida em casamento\na um homem chamado José.\nEle era descendente de Davi\ne o nome da virgem era Maria\n\nO anjo entrou onde ela estava e disse:\n\"Alegra-te, cheia de graça, o Senhor está contigo!\"\n\nMaria ficou perturbada com essas palavras\ne começou a pensar qual seria o significado da saudação.\n\nO anjo, então, disse-lhe:\n\"Não tenhas medo, Maria,\nporque encontraste graça diante de Deus.\n\nEis que conceberás e darás à luz um filho,\na quem porás o nome de Jesus.\n\nEle será grande, será chamado Filho do Altíssimo,\ne o Senhor Deus lhe dará o trono de seu pai Davi.\n\nEle reinará para sempre sobre os descendentes de Jacó,\ne o seu reino não terá fim\".\n\nMaria perguntou ao anjo:\n\"Como acontecerá isso,\nse eu não conheço homem algum?\"\n\nO anjo respondeu:\n\"O Espírito virá sobre ti,\ne o poder do Altíssimo te cobrirá com sua sombra.\nPor isso, o menino que vai nascer\nserá chamado Santo, Filho de Deus.\n\nTambém Isabel, tua parenta,\nconcebeu um filho na velhice.\nEste já é o sexto mês\ndaquela que era considerada estéril,\n\nporque para Deus nada é impossível\".\n\nMaria, então, disse:\n\"Eis aqui a serva do Senhor;\nfaça-se em mim segundo a tua palavra!\"\nE o anjo retirou-se.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "iEOk07ZrYUs",
+    "salmo_video_titulo": "Salmo 88(89)   (20/12/2026) Ó Senhor, eu cantarei eternamente o vosso amor!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20.mp3?v=7654bbdff8364b8b",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=iEOk07ZrYUs",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 85.06,
+      "segunda_leitura": 136.01,
+      "evangelho": 169.71
+    },
+    "liturgia_audio_hash": "7654bbdff8364b8b",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20-homilia.mp3?v=9f6bc12644e4ece7",
+    "homilia_audio_hash": "9f6bc12644e4ece7",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20.mp3?v=7654bbdff8364b8b",
+        "hash": "7654bbdff8364b8b",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 85.06,
+          "segunda_leitura": 136.01,
+          "evangelho": 169.71
+        }
+      },
+      "pm_alex": {
+        "hash": "41bdd2604d78dafc",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 85.23,
+          "segunda_leitura": 136.37,
+          "evangelho": 170.16
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20-pm_alex.mp3?v=41bdd2604d78dafc"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20-homilia.mp3?v=9f6bc12644e4ece7",
+        "hash": "9f6bc12644e4ece7"
+      },
+      "pm_alex": {
+        "hash": "d6f2b3e35ca1d4f9",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20-homilia-pm_alex.mp3?v=d6f2b3e35ca1d4f9"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "O próprio Deus é Aquele que toma a iniciativa e escolhe inserir-se, como fez com Maria, nas nossas casas, nas nossas lutas do dia a dia, repletas de ansiedades e, ao mesmo tempo, de desejos. E é precisamente dentro das nossas cidades, das nossas escolas e universidades, das praças e dos hospitais que se cumpre o anúncio mais bonito que podemos ouvir: «Alegra-te, o Senhor está contigo!». Uma alegria que gera vida, que gera esperança, que se faz carne no modo em que olhamos para o porvir, na atitude com que olhamos para os outros. Uma alegria que se torna solidariedade, hospitalidade, misericórdia para com todos. (...)\n\nFar-nos-á bem questionar-nos: como é possível viver a alegria do Evangelho hoje nas nossas cidades? É possível a esperança cristã nesta situação, aqui e agora? Estas duas perguntas referem-se à nossa identidade, à vida das nossas famílias, dos nossos países e das nossas cidades. Mexem com a vida dos nossos filhos, dos nossos jovens e exigem da nossa parte um novo modo de nos situar na história. Se a alegria e a esperança cristã continuam a ser possíveis, não podemos, não queremos permanecer diante de tantas situações dolorosas como meros espectadores que olham para o céu esperando que «deixe de chover”. Tudo o que acontece exige que olhemos para o presente com audácia, com a audácia de quem sabe que a alegria da salvação adquire forma na vida quotidiana da casa de uma jovem de Nazaré.\n\n( Papa Francisco, Homilia de 25 de março de 2017 )",
+      "resumo": "O próprio Deus é Aquele que toma a iniciativa e escolhe inserir-se, como fez com Maria, nas nossas casas, nas nossas lutas do dia a dia, repletas de ansiedades e, ao mesmo tempo, de desejos. E é precisamente dentro das nossas cidades, das nossas escolas e universidades, das…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/20.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Filogônio, bispo de Antioquia",
+      "resumo": "Era um advogado sírio e grande orador, muito estimado pela sua sabedoria e equidade. Era casado mas, por inspiração divina, foi eleito Bispo de Antioquia, em 314. Lutou contra o arianismo, uma heresia que negava a divindade de Jesus. Morreu na prisão, dando corajoso testemunho da fé, no ano 324.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/20.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
