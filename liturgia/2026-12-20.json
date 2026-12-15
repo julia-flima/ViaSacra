@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-20",
-  "gerado_em": "2026-12-14T15:58:09-03:00",
+  "gerado_em": "2026-12-15T19:54:55-03:00",
   "calendario": {
     "data": "2026-12-20",
     "dia_semana": "Domingo",
@@ -56,15 +56,15 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "iEOk07ZrYUs",
-    "salmo_video_titulo": "Salmo 88(89)   (20/12/2026) Ó Senhor, eu cantarei eternamente o vosso amor!",
+    "salmo_video_id": "p03rdA62dWw",
+    "salmo_video_titulo": "Salmo 88(89) - 20/12/2026: Ó Senhor, eu cantarei eternamente o vosso amor!",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20.mp3?v=7654bbdff8364b8b",
     "creditos": [
       {
         "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=iEOk07ZrYUs",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=p03rdA62dWw",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
       },
       {
@@ -81,13 +81,13 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "7654bbdff8364b8b",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 85.06,
       "segunda_leitura": 136.01,
       "evangelho": 169.71
     },
-    "liturgia_audio_hash": "7654bbdff8364b8b",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-20-homilia.mp3?v=9f6bc12644e4ece7",
     "homilia_audio_hash": "9f6bc12644e4ece7",
     "liturgia_vozes": {

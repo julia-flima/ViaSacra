@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-16",
-  "gerado_em": "2026-12-14T15:57:53-03:00",
+  "gerado_em": "2026-12-15T19:54:39-03:00",
   "calendario": {
     "data": "2026-12-16",
     "dia_semana": "Quarta-feira",
@@ -51,10 +51,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "I230MnuxHMA",
+    "salmo_video_titulo": "Salmo 84(85) - 16/12/2026: Que os céus lá do alto derramem o orvalho, que chova das nuvens...",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16.mp3?v=a4a6a0cde1adf8c7",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=I230MnuxHMA",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

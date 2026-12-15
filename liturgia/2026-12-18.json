@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-18",
-  "gerado_em": "2026-12-14T15:58:01-03:00",
+  "gerado_em": "2026-12-15T19:54:47-03:00",
   "calendario": {
     "data": "2026-12-18",
     "dia_semana": "Sexta-feira",
@@ -50,10 +50,17 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": null,
-    "salmo_video_titulo": null,
+    "salmo_video_id": "Za_HKlOdA_w",
+    "salmo_video_titulo": "Salmo 71(72) - 18/12/2026: Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-18.mp3?v=3de88254cd146937",
     "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=Za_HKlOdA_w",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

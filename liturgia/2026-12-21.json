@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-21",
+  "gerado_em": "2026-12-15T19:55:01-03:00",
+  "calendario": {
+    "data": "2026-12-21",
+    "dia_semana": "Segunda-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 4,
+    "cor": "roxo",
+    "celebracao": "4ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Ct 2,8-14",
+      "introducao": "Leitura do Cântico dos Cânticos 2,8-14",
+      "aclamacao": null,
+      "texto": "É a voz do meu amado!\nEis que ele vem\nsaltando pelos montes,\npulando sobre as colinas.\n\nO meu amado parece uma gazela,\nou um cervo ainda novo.\nEis que ele está de pé atrás de nossa parede,\nespiando pelas janelas,\nobservando através das grades.\n\nO meu amado me fala dizendo:\n\"Levanta-te, minha amada,\nminha rola, formosa minha, e vem!\n\nO inverno já passou,\nas chuvas pararam e já se foram.\n\nNo campo aparecem as flores,\nchegou o tempo das canções,\na rola já faz ouvir\nseu canto em nossa terra.\n\nDa figueira brotam os primeiros frutos,\nsoltam perfume as vinhas em flor.\nLevanta-te, minha amada,\nformosa minha, e vem!\n\nMinha rola, que moras nas fendas da rocha,\nno esconderijo escarpado,\nmostra-me teu rosto,\ndeixa-me ouvir tua voz!\nPois a tua voz é tão doce,\ne gracioso o teu semblante\".\nPalavra do Senhor.\nOu:\nLeitura da Profecia de Sofonias 3,14-18a\n\nCanta de alegria, cidade de Sião;\nrejubila, povo de Israel!\nAlegra-te e exulta de todo o coração,\ncidade de Jerusalém!\n\nO Senhor revogou a sentença contra ti,\nafastou teus inimigos;\no rei de Israel é o Senhor,\nele está no meio de ti,\nnunca mais temerás o mal.\n\nNaquele dia, se dirá a Jerusalém:\n\"Não temas, Sião,\nnão te deixes levar pelo desânimo!\n\nO Senhor, teu Deus, está no meio de ti,\no valente guerreiro que te salva;\nele exultará de alegria por ti,\nmovido por amor;\nexultará por ti, entre louvores\n\ncomo nos dias de festa\".\nPalavra do Senhor.\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 32(33),2-3.11-12.20-21",
+      "refrao": "Ó justos, alegrai-vos no Senhor!",
+      "estrofes": [
+        "Cantai para o Senhor um canto novo!",
+        "Dai graças ao Senhor ao som da harpa, *\nna lira de dez cordas celebrai-o!",
+        "Cantai para o Senhor um canto novo, *\ncom arte sustentai a louvação!",
+        "Mas os desígnios do Senhor são para sempre, †\ne os pensamentos que ele traz no coração, *\nde geração em geração, vão perdurar.",
+        "Feliz o povo cujo Deus é o Senhor, *\ne a nação que escolheu por sua herança!",
+        "No Senhor nós esperamos confiantes, *\nporque ele é nosso auxílio e proteção!",
+        "Por isso o nosso coração se alegra nele, *\nseu santo nome é nossa única esperança."
+      ],
+      "texto": "Cantai para o Senhor um canto novo!\n\nDai graças ao Senhor ao som da harpa, *\nna lira de dez cordas celebrai-o!\n\nCantai para o Senhor um canto novo, *\ncom arte sustentai a louvação!\n\nMas os desígnios do Senhor são para sempre, †\ne os pensamentos que ele traz no coração, *\nde geração em geração, vão perdurar.\n\nFeliz o povo cujo Deus é o Senhor, *\ne a nação que escolheu por sua herança!\n\nNo Senhor nós esperamos confiantes, *\nporque ele é nosso auxílio e proteção!\n\nPor isso o nosso coração se alegra nele, *\nseu santo nome é nossa única esperança.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 1,39-45",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,39-45",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Emanuel, sois nosso rei e orientador:\nvinde salvar-nos, ó Senhor e nosso Deus!",
+      "texto": "Naqueles dias, Maria partiu para a região montanhosa,\ndirigindo-se, apressadamente, a uma cidade da Judeia.\n\nEntrou na casa de Zacarias e cumprimentou Isabel.\n\nQuando Isabel ouviu a saudação de Maria,\na criança pulou no seu ventre\ne Isabel ficou cheia do Espírito Santo.\n\nCom um grande grito, exclamou:\n\"Bendita és tu entre as mulheres\ne bendito é o fruto do teu ventre!\n\nComo posso merecer\nque a mãe do meu Senhor me venha visitar?\n\nLogo que a tua saudação chegou aos meus ouvidos,\na criança pulou de alegria no meu ventre.\n\nBem-aventurada aquela que acreditou,\nporque será cumprido, o que o Senhor lhe prometeu\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "HZz9IepvFf4",
+    "salmo_video_titulo": "Salmo 32(33)    (21/12/2026) Ó justos, alegrai-vos no Senhor!Cantai para o Senhor um canto novo!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21.mp3?v=c444963f85e34e38",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=HZz9IepvFf4",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 83.78,
+      "evangelho": 128.44
+    },
+    "liturgia_audio_hash": "c444963f85e34e38",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21-homilia.mp3?v=aabf0ab871702b67",
+    "homilia_audio_hash": "aabf0ab871702b67",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21.mp3?v=c444963f85e34e38",
+        "hash": "c444963f85e34e38",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 83.78,
+          "evangelho": 128.44
+        }
+      },
+      "pm_alex": {
+        "hash": "4cfddce4d14ea38b",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 83.4,
+          "evangelho": 128.1
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21-pm_alex.mp3?v=4cfddce4d14ea38b"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21-homilia.mp3?v=aabf0ab871702b67",
+        "hash": "aabf0ab871702b67"
+      },
+      "pm_alex": {
+        "hash": "18545ccf62795a7b",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-21-homilia-pm_alex.mp3?v=18545ccf62795a7b"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "É evidente o contraste entre Maria, que teve fé, e Zacarias, o marido de Isabel, o qual duvidara, e não acreditara na promessa do anjo e por isso permanece mudo até ao nascimento de João. (...) Maria é bem-aventurada porque acreditou: o encontro com Deus é fruto da fé. Ao contrário, Zacarias, o qual duvidou e não acreditou, permaneceu surdo e mudo. Para crescer na fé durante o longo silêncio: sem fé permanece-se inevitavelmente surdos à voz confortadora de Deus; e também incapazes de pronunciar palavras de consolação e de esperança para os nossos irmãos. (...) A fé, por sua vez, alimenta-se na caridade. O evangelista narra que «Maria pôs-se a caminho e dirigiu-se à pressa» para a casa de Isabel: à pressa, não com ansiedade, não ansiosa, mas à pressa, em paz. “Pôs-se a caminho”: um gesto cheio de solicitude. Teria podido ficar em casa para preparar o nascimento do seu filho, mas ao contrário, preocupa-se primeiro pelos outros e não por si, demonstrando com os factos que já é discípula daquele Senhor que leva no seio. O evento do nascimento de Jesus começou assim, com um simples gesto de caridade: de resto, a caridade autêntica é sempre fruto do amor de Deus.\n\nO Evangelho da visita de Maria a Isabel, (...), prepara-nos para viver bem o Natal, comunicando-nos o dinamismo da fé e da caridade. (...) A Virgem Maria nos obtenha a graça de viver um Natal extrovertido , mas não dispersivo. Extrovertido: que no centro não esteja o nosso “eu”, mas o Tu de Jesus e o tu dos irmãos, sobretudo daqueles que têm necessidade de uma ajuda. Então daremos espaço ao Amor que, também hoje, se quer fazer carne e vir habitar entre nós.\n\n( Papa Francisco, Angelus de 23 de dezembro de 2018 )",
+      "resumo": "É evidente o contraste entre Maria, que teve fé, e Zacarias, o marido de Isabel, o qual duvidara, e não acreditara na promessa do anjo e por isso permanece mudo até ao nascimento de João. (...) Maria é bem-aventurada porque acreditou: o encontro com Deus é fruto da fé. Ao…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/21.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Pedro Canisio, presbítero jesuíta e doutor da Igreja",
+      "resumo": "Pedro Canísio, primeiro jesuíta holandês, que viveu no século XVI, é venerado como segundo Apóstolo da Alemanha, depois de São Bonifácio. Este fecundo escritor foi um dos artífices da renovação espiritual da Igreja católica, promovida pelo Concílio de Trento.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/21/s--pedro-canisio--presbitero-jesuita-e-doutor-da-igreja.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Miqueias, profeta",
+      "resumo": "Nasceu no século VIII, perto de Jerusalém; era camponês, mas Deus o chamou para ser profeta. Denunciou a exploração dos pobres e as injustiças, perpetradas pelos poderosos corruptos, e condenou a idolatria. Anunciou a grande alegria ao Povo de Israel: o nascimento do Messias em Belém.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/21.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
