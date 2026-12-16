@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-16T11:10:55-03:00",
+  "calendario": {
+    "data": "2026-12-22",
+    "dia_semana": "Terça-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 4,
+    "cor": "roxo",
+    "celebracao": "4ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Sm 1,24-28",
+      "introducao": "Leitura do Primeiro Livro de Samuel 1,24-28",
+      "aclamacao": null,
+      "texto": "Naqueles dias,\n\nAna, logo que o desmamou,\nlevou consigo Samuel à casa do Senhor em Silo,\ne mais um novilho de três anos,\ntrês arrobas de farinha\ne um odre de vinho.\nO menino, porém, era ainda uma criança.\n\nDepois de sacrificarem o novilho,\napresentaram o menino a Eli.\n\nE Ana disse-lhe:\n\"Ouve, meu senhor, por tua vida,\neu sou a mulher que esteve aqui\norando ao Senhor, na tua presença.\n\nEis o menino por quem eu pedi,\ne o Senhor ouviu a minha súplica.\n\nPortanto, eu também o ofereço ao Senhor,\na fim de que só a ele sirva\nem todos os dias da sua vida\".\nE adoraram o Senhor.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "1Sm 2,1.4-5.6-7.8ab",
+      "refrao": "Meu coração exultou no meu Senhor, Salvador.",
+      "estrofes": [
+        "Exulta no Senhor meu coração, *\ne se eleva a minha fronte no meu Deus;\nMinha boca desafia os meus rivais *\nporque me alegro com a vossa salvação.",
+        "O arco dos fortes foi dobrado, foi quebrado, *\nmas os fracos se vestiram de vigor.",
+        "Os saciados se empregaram por um pão, *\nmas os pobres e os famintos se fartaram.\nMuitas vezes deu à luz a que era estéril, *\nmas a mãe de muitos filhos definhou.",
+        "É o Senhor quem dá a morte e dá a vida, *\nfaz descer à sepultura e faz voltar;",
+        "é o Senhor quem faz o pobre e faz o rico, *\né o Senhor quem nos humilha e nos exalta.",
+        "O Senhor ergue do pó o homem fraco, *\ne do lixo ele retira o indigente,",
+        "para fazê-los assentar-se com os nobres *\nnum lugar de muita honra e distinção."
+      ],
+      "texto": "Exulta no Senhor meu coração, *\ne se eleva a minha fronte no meu Deus;\nMinha boca desafia os meus rivais *\nporque me alegro com a vossa salvação.\n\nO arco dos fortes foi dobrado, foi quebrado, *\nmas os fracos se vestiram de vigor.\n\nOs saciados se empregaram por um pão, *\nmas os pobres e os famintos se fartaram.\nMuitas vezes deu à luz a que era estéril, *\nmas a mãe de muitos filhos definhou.\n\nÉ o Senhor quem dá a morte e dá a vida, *\nfaz descer à sepultura e faz voltar;\n\né o Senhor quem faz o pobre e faz o rico, *\né o Senhor quem nos humilha e nos exalta.\n\nO Senhor ergue do pó o homem fraco, *\ne do lixo ele retira o indigente,\n\npara fazê-los assentar-se com os nobres *\nnum lugar de muita honra e distinção.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 1,46-56",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,46-56",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Rei e Senhor das nações,\ne pedra angular da Igreja,\nvinde salvar a mulher e o homem,\nque, um dia, formastes do barro.",
+      "texto": "Naquele tempo,\n\nMaria disse:\n\"A minha alma engrandece o Senhor,\n\ne o meu espírito se alegra em Deus, meu Salvador,\n\nporque olhou para a humildade de sua serva.\nDoravante todas as gerações me chamarão bem-aventurada,\n\nporque o Todo-poderoso\nfez grandes coisas em meu favor.\nO seu nome é santo,\n\ne sua misericórdia se estende, de geração em geração,\na todos os que o temem.\n\nEle mostrou a força de seu braço:\ndispersou os soberbos de coração.\n\nDerrubou do trono os poderosos\ne elevou os humildes.\n\nEncheu de bens os famintos,\ne despediu os ricos de mãos vazias.\n\nSocorreu Israel, seu servo,\nlembrando-se de sua misericórdia,\n\nconforme prometera aos nossos pais,\nem favor de Abraão e de sua descendência, para sempre\".\n\nMaria ficou três meses com Isabel;\ndepois voltou para casa.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "bOyHJIMIIjw",
+    "salmo_video_titulo": "Salmo  Sm 2,1. 4-5.6-7. 8abcd (R. 1a)  (22/12/2026) Meu coração exultou no meu Senhor, Salvador.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22.mp3?v=e05b46bcca06ae7f",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=bOyHJIMIIjw",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 36.9,
+      "evangelho": 95.18
+    },
+    "liturgia_audio_hash": "e05b46bcca06ae7f",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22-homilia.mp3?v=4ae9657970bbf4ad",
+    "homilia_audio_hash": "4ae9657970bbf4ad",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22.mp3?v=e05b46bcca06ae7f",
+        "hash": "e05b46bcca06ae7f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 36.9,
+          "evangelho": 95.18
+        }
+      },
+      "pm_alex": {
+        "hash": "ceb92fb9e7c445d4",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 37.12,
+          "evangelho": 95.25
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22-pm_alex.mp3?v=ceb92fb9e7c445d4"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22-homilia.mp3?v=4ae9657970bbf4ad",
+        "hash": "4ae9657970bbf4ad"
+      },
+      "pm_alex": {
+        "hash": "3cc0a218a1da28d9",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22-homilia-pm_alex.mp3?v=3cc0a218a1da28d9"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Maria surpreende-nos mais uma vez; o seu coração é límpido, totalmente aberto à luz de Deus; a sua alma está sem pecado, não se encontra sobrecarregada pelo orgulho nem pelo egoísmo. As palavras de Isabel fazem brotar no seu espírito um cântico de louvor, que é uma autêntica e profunda leitura \"teológica\" da história: uma leitura que nós temos que aprender continuamente dela, cuja fé está desprovida de sombras e sem manchas. \"A minha alma proclama a grandeza do Senhor\".\n\nMaria reconhece a grandeza de Deus. Este é o primeiro sentimento indispensável da fé; o sentimento que oferece segurança à criatura humana e que a liberta do medo, mesmo no meio das tempestades da história. (...) Tenhamos em nós os mesmos sentimentos de louvor e de ação de graças de Maria em relação ao Senhor, a sua fé e a sua esperança, o seu dócil abandono nas mãos da Providência divina. Imitemos o seu exemplo de disponibilidade e de generosidade no serviço aos irmãos. Com efeito, somente acolhendo o amor de Deus e fazendo da nossa existência um serviço abnegado e generoso ao próximo poderemos elevar com júbilo um cântico de louvor ao Senhor.\n\n( Papa Bento XVI, Discurso na conclusão do mês mariano de 31 de maio de 2008 )",
+      "resumo": "Maria surpreende-nos mais uma vez; o seu coração é límpido, totalmente aberto à luz de Deus; a sua alma está sem pecado, não se encontra sobrecarregada pelo orgulho nem pelo egoísmo. As palavras de Isabel fazem brotar no seu espírito um cântico de louvor, que é uma autêntica e…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/22.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Francisca Xavier Cabrini, virgem, fundadora do Instituto das Missionárias do Sagrado Coração de Jesus",
+      "resumo": "“Francisca havia entendido que a era moderna seria marcada por enormes fluxos migratórios e por pessoas em fuga por um futuro melhor, às quais dedicou sua vida”. Esta é Francisca Xavier Cabrini nas palavras do Papa Francisco. A Igreja recorda a Padroeira dos Migrantes no dia 22 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/22/s--francisca-xavier-cabrini--virgem--fundadora-do-instituto-das-.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
