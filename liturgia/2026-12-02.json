@@ -52,60 +52,8 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": null,
     "salmo_video_titulo": null,
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02.mp3?v=5e11ed6dd7706605",
-    "creditos": [
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      }
-    ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "5e11ed6dd7706605",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 44.79,
-      "evangelho": 101.4
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02-homilia.mp3?v=7ccb04a5904e4e5c",
-    "homilia_audio_hash": "7ccb04a5904e4e5c",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02.mp3?v=5e11ed6dd7706605",
-        "hash": "5e11ed6dd7706605",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 44.79,
-          "evangelho": 101.4
-        }
-      },
-      "pm_alex": {
-        "hash": "c41c866da1b18166",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 44.98,
-          "evangelho": 101.38
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02-pm_alex.mp3?v=c41c866da1b18166"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02-homilia.mp3?v=7ccb04a5904e4e5c",
-        "hash": "7ccb04a5904e4e5c"
-      },
-      "pm_alex": {
-        "hash": "7341ac77db763bd5",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-02-homilia-pm_alex.mp3?v=7341ac77db763bd5"
-      }
-    }
+    "creditos": [],
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

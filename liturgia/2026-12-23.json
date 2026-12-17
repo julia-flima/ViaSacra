@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-23",
+  "gerado_em": "2026-12-17T06:35:52-03:00",
+  "calendario": {
+    "data": "2026-12-23",
+    "dia_semana": "Quarta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 4,
+    "cor": "roxo",
+    "celebracao": "4ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Ml 3,1-4.23-24",
+      "introducao": "Leitura da Profecia de Malaquias 3,1-4.23-24",
+      "aclamacao": null,
+      "texto": "Assim fala o Senhor Deus:\n\n\"Eis que envio meu anjo,\ne ele há de preparar o caminho para mim;\nlogo chegará ao seu templo o Dominador,\nque tentais encontrar,\ne o anjo da aliança, que desejais.\nEi-lo que vem, diz o Senhor dos exércitos;\n\ne quem poderá fazer-lhe frente,\nno dia de sua chegada?\nE quem poderá resistir-lhe, quando ele aparecer?\nEle é como o fogo da forja\ne como a barrela dos lavadeiros;\n\ne estará a postos,\ncomo para fazer derreter e purificar a prata:\nassim ele purificará os filhos de Levi\ne os refinará como ouro e como prata,\ne eles poderão assim\nfazer oferendas justas ao Senhor.\n\nSerá então aceitável ao Senhor\na oblação de Judá e de Jerusalém,\ncomo nos primeiros tempos e nos anos antigos.\n\nEis que eu vos enviarei\no profeta Elias,\nantes que venha o dia do Senhor,\ndia grande e terrível;\n\no coração dos pais há de voltar-se para os filhos,\ne o coração dos filhos para seus pais,\npara que eu não intervenha,\nferindo de maldição a vossa terra\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 24(25),4-5ab.8-9.10 e 14",
+      "refrao": "Levantai vossa cabeça e olhai,\npois, a vossa redenção se aproxima!",
+      "estrofes": [
+        "Mostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!",
+        "Vossa verdade me oriente e me conduza, *\nporque sois o Deus da minha salvação!",
+        "O Senhor é piedade e retidão, *\ne reconduz ao bom caminho os pecadores.",
+        "Ele dirige os humildes na justiça, *\ne aos pobres ele ensina o seu caminho.",
+        "Verdade e amor são os caminhos do Senhor *\npara quem guarda sua Aliança e seus preceitos.",
+        "O Senhor se torna íntimo aos que o temem *\ne lhes dá a conhecer sua Aliança."
+      ],
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!\n\nVossa verdade me oriente e me conduza, *\nporque sois o Deus da minha salvação!\n\nO Senhor é piedade e retidão, *\ne reconduz ao bom caminho os pecadores.\n\nEle dirige os humildes na justiça, *\ne aos pobres ele ensina o seu caminho.\n\nVerdade e amor são os caminhos do Senhor *\npara quem guarda sua Aliança e seus preceitos.\n\nO Senhor se torna íntimo aos que o temem *\ne lhes dá a conhecer sua Aliança.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 1,57-66",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,57-66",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Rei e Senhor das nações\ne Pedra angular da Igreja,\nvinde salvar a mulher e o homem,\nque, um dia, formastes do barro.",
+      "texto": "Completou-se o tempo da gravidez de Isabel,\ne ela deu à luz um filho.\n\nOs vizinhos e parentes ouviram dizer\ncomo o Senhor tinha sido misericordioso\npara com Isabel, e alegraram-se com ela.\n\nNo oitavo dia, foram circuncidar o menino,\ne queriam dar-lhe o nome de seu pai, Zacarias.\n\nA mãe porém disse:\n\"Não! Ele vai chamar-se João.\"\n\nOs outros disseram:\n\"Não existe nenhum parente teu com esse nome!\"\n\nEntão fizeram sinais ao pai,\nperguntando como ele queria que o menino se chamasse.\n\nZacarias pediu uma tabuinha, e escreveu:\n\"João é o seu nome.\"\n\nNo mesmo instante, a boca de Zacarias se abriu,\nsua língua se soltou, e ele começou a louvar a Deus.\n\nTodos os vizinhos ficaram com medo,\ne a notícia espalhou-se\npor toda a região montanhosa da Judeia.\n\nE todos os que ouviam a notícia, ficavam pensando:\n\"O que virá a ser este menino?\"\nDe fato, a mão do Senhor estava com ele.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "mC4t0-6TfVU",
+    "salmo_video_titulo": "Salmo 24(25) (23/12/2026) Levantai vossa cabeça e olhai,pois, a vossa redenção se aproxima!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23.mp3?v=2ded1b18732add7f",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=mC4t0-6TfVU",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 59.11,
+      "evangelho": 112.13
+    },
+    "liturgia_audio_hash": "2ded1b18732add7f",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23-homilia.mp3?v=41c26e4de7f9f6bf",
+    "homilia_audio_hash": "41c26e4de7f9f6bf",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23.mp3?v=2ded1b18732add7f",
+        "hash": "2ded1b18732add7f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.11,
+          "evangelho": 112.13
+        }
+      },
+      "pm_alex": {
+        "hash": "6fd1dccadbf431e8",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 58.83,
+          "evangelho": 111.89
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23-pm_alex.mp3?v=6fd1dccadbf431e8"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23-homilia.mp3?v=41c26e4de7f9f6bf",
+        "hash": "41c26e4de7f9f6bf"
+      },
+      "pm_alex": {
+        "hash": "56e133ebbd764ae9",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23-homilia-pm_alex.mp3?v=56e133ebbd764ae9"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "A página evangélica de hoje anuncia o nascimento e depois detém-se no momento da imposição do nome ao menino. Isabel escolhe um nome incomum na tradição familiar e diz: «Chamar-se-á João», dom gratuito e já inesperado, pois João significa «Deus concedeu uma graça». E esta criança será arauta, testemunha da graça de Deus aos pobres que esperam com fé humilde a sua salvação. Inesperadamente Zacarias confirma a escolha daquele nome, escrevendo-o numa pequena tábua — pois era mudo — e «naquele momento abriu-se-lhe a boca, a sua língua soltou-se, e ele começou a falar, louvando a Deus». (...)\n\nO povo fiel intuiu que aconteceu algo grandioso, mesmo se humilde e escondido, e pergunta-se: «O que virá a ser este menino?». O povo fiel de Deus é capaz de viver a fé com alegria, com sentido de admiração, de surpresa e de gratidão. (...) E pensando nisso perguntemo-nos: como é a minha fé? É uma fé jubilosa, ou é uma fé sempre igual, uma fé “tíbia”? Tenho o sentido da admiração, quando vejo as obras do Senhor, quando ouço falar da evangelização ou da vida de um santo, ou quando vejo tantas pessoas boas: sinto a graça, dentro, ou nada se move no meu coração? Sei sentir as consolações do Espírito ou sou fechado? (...) A Virgem Santa nos ajude a compreender que em cada pessoa humana há a marca de Deus, nascente da vida. Ela, Mãe de Deus e nossa Mãe, nos torne cada vez mais conscientes de que na geração de um filho os pais agem como colaboradores de Deus. Uma missão deveras sublime que faz de cada família um santuário da vida e desperta — o nascimento de cada filho — a alegria, a admiração, a gratidão.\n\n( Papa Francisco, Angelus de 24 de junho de 2018 )",
+      "resumo": "A página evangélica de hoje anuncia o nascimento e depois detém-se no momento da imposição do nome ao menino. Isabel escolhe um nome incomum na tradição familiar e diz: «Chamar-se-á João», dom gratuito e já inesperado, pois João significa «Deus concedeu uma graça». E esta…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/23.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. João de Kenty, sacerdote",
+      "resumo": "Nascido em Kęty, em 1390, foi sacerdote e docente de filosofia na Universidade de Cracóvia. Era preceptor dos princípios poloneses e empregava seu salário para matar a fome dos pobres. Foi sempre muito estimado por todos pela sua caridade. Morreu durante a Missa, às vésperas de Natal, em 1473.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/23.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
