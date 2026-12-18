@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-24",
+  "gerado_em": "2026-12-18T06:24:38-03:00",
+  "calendario": {
+    "data": "2026-12-24",
+    "dia_semana": "Quinta-feira",
+    "tempo": "advento",
+    "tempo_nome": "Tempo do Advento",
+    "semana": 4,
+    "cor": "roxo",
+    "celebracao": "4ª Semana do Advento",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "luminosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "2Sm 7,1-5.8b-12.14a.16",
+      "introducao": "Leitura do Livro do Profeta Isaías 62,1-5",
+      "aclamacao": null,
+      "texto": "Por amor de Sião não me calarei,\npor amor de Jerusalém não descansarei,\nenquanto não surgir nela, como um luzeiro, a justiça\ne não se acender nela, como uma tacha, a salvação.\n\nAs nações verão a tua justiça,\ntodos os reis verão a tua glória;\nserás chamada com um nome novo,\nque a boca do Senhor há de designar.\n\nE serás uma coroa de glória na mão do Senhor,\num diadema real nas mãos de teu Deus.\n\nNão mais te chamarão Abandonada,\ne tua terra não mais será chamada Deserta;\nteu nome será Minha Predileta\ne tua terra será a Bem-Casada,\npois o Senhor agradou-se de ti\ne tua terra será desposada.\n\nAssim como o jovem desposa a donzela,\nassim teus filhos te desposam;\ne como a noiva é a alegria do noivo,\nassim também tu és a alegria de teu Deus.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 88(89),2-3.4-5.27 e 29",
+      "refrao": "Ó Senhor, eu cantarei eternamente o vosso amor!",
+      "estrofes": [
+        "Ó Senhor, eu cantarei eternamente o vosso amor, *\nde geração em geração eu cantarei vossa verdade!",
+        "Porque dissestes: \"O amor é garantido para sempre!\" *\nE a vossa lealdade é tão firme como os céus.",
+        "\"Eu firmei uma Aliança com meu servo, meu eleito, *\ne eu fiz um juramento a Davi, meu servidor.",
+        "Para sempre, no teu trono, firmarei tua linhagem, *\nde geração em geração garantirei o teu reinado!\"",
+        "Ele, então, me invocará: 'Ó Senhor, vós sois meu Pai, *\nsois meu Deus, sois meu Rochedo onde encontro a salvação!'",
+        "Guardarei eternamente para ele a minha graça *\ne com ele firmarei minha Aliança indissolúvel."
+      ],
+      "texto": "Ó Senhor, eu cantarei eternamente o vosso amor, *\nde geração em geração eu cantarei vossa verdade!\n\nPorque dissestes: \"O amor é garantido para sempre!\" *\nE a vossa lealdade é tão firme como os céus.\n\n\"Eu firmei uma Aliança com meu servo, meu eleito, *\ne eu fiz um juramento a Davi, meu servidor.\n\nPara sempre, no teu trono, firmarei tua linhagem, *\nde geração em geração garantirei o teu reinado!\"\n\nEle, então, me invocará: 'Ó Senhor, vós sois meu Pai, *\nsois meu Deus, sois meu Rochedo onde encontro a salvação!'\n\nGuardarei eternamente para ele a minha graça *\ne com ele firmarei minha Aliança indissolúvel.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": null,
+      "introducao": "Leitura dos Atos dos Apóstolos 13,16-17.22-25",
+      "aclamacao": null,
+      "texto": "Tendo chegado a Antioquia da Pisídia,\n\nPaulo levantou-se, na sinagoga,\nfez um sinal com a mão e disse:\n\"Israelitas e vós que temeis a Deus, escutai!\n\nO Deus deste povo de Israel\nescolheu os nossos antepassados\ne fez deles um grande povo\nquando moravam como estrangeiros no Egito;\ne de lá os tirou com braço poderoso.\n\nEm seguida, Deus fez surgir Davi como rei\ne assim testemunhou a seu respeito:\n'Encontrei Davi, filho de Jessé,\nhomem segundo o meu coração,\nque vai fazer em tudo a minha vontade'.\n\nConforme prometera, da descendência de Davi\nDeus fez surgir para Israel um Salvador,\nque é Jesus.\n\nAntes que ele chegasse,\nJoão pregou um batismo de conversão\npara todo o povo de Israel.\n\nEstando para terminar sua missão,\nJoão declarou:\n'Eu não sou aquele que pensais que eu seja!\nMas vede: depois de mim vem aquele,\ndo qual nem mereço desamarrar as sandálias'\".",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Lc 1,67-79",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 1,67-79",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Ó Sol da manhã,\nó Sol de justiça, da eterna luz esplendor:\noh, vinde brilhar para o povo sentado,\nna sombra da morte.",
+      "texto": "Naquele tempo,\n\nZacarias, o pai de João, repleto do Espírito Santo,\nprofetizou, dizendo:\n\n\"Bendito seja o Senhor, Deus de Israel,\nporque a seu povo visitou e libertou.\n\nFez aparecer para nós uma força de salvação\nna casa de seu servo Davi,\n\ncomo tinha prometido desde outrora,\npela boca de seus santos profetas,\n\npara nos salvar dos nossos inimigos\ne da mão de todos os que nos odeiam.\n\nEle usou de misericórdia para com nossos pais,\nrecordando-se de sua santa aliança\n\ne do juramento que fez a nosso pai Abraão,\npara conceder-nos,\n\nque, sem temor e libertos das mãos dos inimigos,\nnós o sirvamos,\n\ncom santidade e justiça, em sua presença,\ntodos os nossos dias.\n\nE tu, Menino, serás chamado profeta do Altíssimo,\npois irás adiante do Senhor\npara preparar-lhe os caminhos,\n\nanunciando ao seu povo a salvação,\npelo perdão dos seus pecados.\n\nGraças à misericordiosa compaixão do nosso Deus,\no sol que nasce do alto nos visitará,\n\npara iluminar os que jazem nas trevas\ne nas sombras da morte,\ne dirigir nossos passos no caminho da paz.\"\nPalavra da Salvação.\n\nMissa da Vigília\n\n(para as missas vespertinas do dia 24, antes ou depois das I Vésperas do Natal do Senhor)",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "p03rdA62dWw",
+    "salmo_video_titulo": "Salmo 88(89) - 20/12/2026: Ó Senhor, eu cantarei eternamente o vosso amor!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24.mp3?v=08b9c8f29e9327a3",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Salmos para rezar...",
+        "canal": "Salmos para rezar...",
+        "url_fonte": "https://www.youtube.com/watch?v=p03rdA62dWw",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 48.31,
+      "segunda_leitura": 99.38,
+      "evangelho": 151.89
+    },
+    "liturgia_audio_hash": "08b9c8f29e9327a3",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24-homilia.mp3?v=c549aa0614cbc826",
+    "homilia_audio_hash": "c549aa0614cbc826",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24.mp3?v=08b9c8f29e9327a3",
+        "hash": "08b9c8f29e9327a3",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 48.31,
+          "segunda_leitura": 99.38,
+          "evangelho": 151.89
+        }
+      },
+      "pm_alex": {
+        "hash": "1720ccc4f96edcbe",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 48.43,
+          "segunda_leitura": 99.64,
+          "evangelho": 152.53
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24-pm_alex.mp3?v=1720ccc4f96edcbe"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24-homilia.mp3?v=c549aa0614cbc826",
+        "hash": "c549aa0614cbc826"
+      },
+      "pm_alex": {
+        "hash": "ce3672b8e2367775",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-24-homilia-pm_alex.mp3?v=ce3672b8e2367775"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Quanto se tinha prenunciado no antigo Templo é realizado pelo poder do Espírito Santo na Igreja: a Igreja é a «casa de Deus», o lugar da sua presença, onde podemos encontrar o Senhor (...) É aqui que encontraremos Jesus, o Espírito Santo e o Pai.O antigo Templo foi edificado pelas mãos dos homens: desejava-se «dar uma casa» a Deus, para ter um sinal visível da sua presença no meio do povo. Mediante a Encarnação do Filho de Deus cumpre-se a profecia de Natã ao rei David (cf.2 Sm7, 1-29): não é o rei, não somos nós que «damos uma casa a Deus», mas é o próprio Deus que «constrói a sua casa» para vir habitar no meio de nós (...)\n\nCristo é o Templo vivo do Pai, e é o próprio Cristo que edifica a sua «casa espiritual», a Igreja, feita não de pedras materiais, mas de «pedras vivas», que somos nós mesmos. (...) Isto é bonito! Nós somos as pedras vivas do edifício de Deus, profundamente unidas a Cristo, que é a pedra fundamental, e também de apoio entre nós. (...) O Senhor conceda a todos nós a sua graça e a sua força, a fim de podermos estar profundamente unidos a Cristo, que é a pedra angular, o pilar, a pedra fundamental da nossa existência e de toda a vida da Igreja. Oremos a fim de que, animados pelo seu Espírito, sejamos sempre pedras vivas da sua Igreja.\n\n( Papa Francisco, Audiência Geral de 26 de junho de 2013 )",
+      "resumo": "Quanto se tinha prenunciado no antigo Templo é realizado pelo poder do Espírito Santo na Igreja: a Igreja é a «casa de Deus», o lugar da sua presença, onde podemos encontrar o Senhor (...) É aqui que encontraremos Jesus, o Espírito Santo e o Pai.O antigo Templo foi edificado…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/24.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "Santo Ambrósio",
+        "obra": "Comentário ao Evangelho de São Lucas, II, 26",
+        "texto": "Esteja em cada um a alma de Maria para engrandecer o Senhor; esteja em cada um o espírito de Maria para exultar em Deus. Segundo a carne, há uma só Mãe de Cristo; segundo a fé, Cristo é fruto de todos nós.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Expositio Evangelii secundum Lucam) — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Tarsila, virgem romana, tia de S. Gregório Magno",
+      "resumo": "Monja romana e tia paterna de Gregório Magno I, Papa de 590 a 604, Tarsila foi muito elogiada pelo sobrinho pela sua fé e caridade. Dedicou a sua vida à oração e à ajuda ao próximo necessitado. Não se fechou no mosteiro, mas saía sempre pelas ruas para dar assistência aos pobres e enfermos.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/24.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Irmina, abadessa",
+      "resumo": "Irma, abadessa beneditina do Mosteiro de Tréveris, hoje na Alemanha, viveu entre os séculos VII e VIII. Segundo a tradição, era filha de São Dagoberto, Rei da Austrásia, a parte oriental da Gália merovíngia. Ajudou São Wilibrordo, monge inglês, a evangelizar a Frísia.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/24.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
