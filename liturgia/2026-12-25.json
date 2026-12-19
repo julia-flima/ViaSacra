@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-19T06:02:33-03:00",
+  "calendario": {
+    "data": "2026-12-25",
+    "dia_semana": "Sexta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
+    "grau": "solenidade",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Is 52,7-10",
+      "introducao": "Leitura do Livro do Profeta Isaías 62,11-12",
+      "aclamacao": null,
+      "texto": "Eis que o Senhor fez-se ouvir\naté as extremidades da terra:\n\"Dizei à cidade de Sião:\nEis que está chegando o teu salvador,\ncom a recompensa já em suas mãos\ne o prêmio à sua disposição.\n\nO povo será chamado Povo santo,\nos Resgatados do Senhor;\ne tu terás por nome Desejada,\nCidade-não-abandonada\",",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 97(98),1.2-3ab.3cd-4.5-6",
+      "refrao": "Brilha hoje uma luz sobre nós,\npois nasceu para nós o Senhor.",
+      "estrofes": [
+        "SI 96(97),1.6.11-12",
+        "Deus é Rei! Exulte a terra de alegria, *\ne as ilhas numerosas rejubilem!",
+        "E proclama o céu sua justiça, *\ntodos os povos podem ver a sua glória.",
+        "Uma luz já se levanta para os justos, *\ne a alegria para os retos corações.",
+        "Homens justos, alegrai-vos no Senhor, *\ncelebrai e bendizei seu santo nome!"
+      ],
+      "texto": "SI 96(97),1.6.11-12\n\nDeus é Rei! Exulte a terra de alegria, *\ne as ilhas numerosas rejubilem!\n\nE proclama o céu sua justiça, *\ntodos os povos podem ver a sua glória.\n\nUma luz já se levanta para os justos, *\ne a alegria para os retos corações.\n\nHomens justos, alegrai-vos no Senhor, *\ncelebrai e bendizei seu santo nome!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "Hb 1,1-6",
+      "introducao": "Leitura da Carta de São Paulo a Tito 3,4-7",
+      "aclamacao": null,
+      "texto": "Caríssimo:\n\nManifestou-se a bondade de Deus, nosso Salvador,\ne o seu amor pelos homens:\n\nEle salvou-nos, não por causa dos atos de justiça\nque tivéssemos praticado, mas por sua misericórdia,\nquando renascemos e fomos renovados no batismo\npelo Espírito Santo,\n\nque ele derramou abundantemente sobre nós\npor meio de nosso Salvador Jesus Cristo.\n\nJustificados assim pela sua graça,\nnos tornamos na esperança herdeiros da vida eterna.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Jo 1,1-18",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 2,15-20",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Glória a Deus nos altos céus,\ne paz na terra entre os homens,\nque ele ama. Aleluia.",
+      "texto": "Quando os anjos se afastaram, voltando para o céu,\nos pastores disseram entre si:\n\"Vamos a Belém ver este acontecimento\nque o Senhor nos revelou\".\n\nOs pastores foram às pressas a Belém\ne encontraram Maria e José,\ne o recém-nascido deitado na manjedoura.\n\nTendo-o visto,\ncontaram o que lhes fora dito sobre o menino.\n\nE todos os que ouviram os pastores ficaram maravilhados\ncom aquilo que contavam.\n\nQuanto a Maria, guardava todos esses fatos\ne meditava sobre eles em seu coração.\n\nOs pastores voltaram, glorificando e louvando a Deus\npor tudo o que tinham visto e ouvido,\nconforme lhes tinha sido dito.\nPalavra da Salvação.\n\nMissa do dia",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "flF_LI-24NQ",
+    "salmo_video_titulo": "Salmo 96(97) (25/12/2026)Brilha hoje uma luz sobre nós,    pois nasceu para nós o Senhor.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25.mp3?v=6bc2addda3b4ae24",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=flF_LI-24NQ",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 25.87,
+      "segunda_leitura": 65.95,
+      "evangelho": 95.41
+    },
+    "liturgia_audio_hash": "6bc2addda3b4ae24",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25-homilia.mp3?v=577cfb57a8fd932b",
+    "homilia_audio_hash": "577cfb57a8fd932b",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25.mp3?v=6bc2addda3b4ae24",
+        "hash": "6bc2addda3b4ae24",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 25.87,
+          "segunda_leitura": 65.95,
+          "evangelho": 95.41
+        }
+      },
+      "pm_alex": {
+        "hash": "20072099a0fae05c",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 26.07,
+          "segunda_leitura": 66.44,
+          "evangelho": 95.97
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25-pm_alex.mp3?v=20072099a0fae05c"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25-homilia.mp3?v=577cfb57a8fd932b",
+        "hash": "577cfb57a8fd932b"
+      },
+      "pm_alex": {
+        "hash": "95e92c1e109b5a6c",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-25-homilia-pm_alex.mp3?v=95e92c1e109b5a6c"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Caríssimos, admiremos a sabedoria do Natal. No Menino Jesus, Deus dá ao mundo uma vida nova: a sua, para todos. Não uma ideia que resolve todos os problemas, mas uma história de amor que nos envolve. Perante as expectativas dos povos, Ele envia um bebé, para que seja palavra de esperança; perante a dor dos miseráveis, Ele envia um indefeso, para que seja força para se levantarem; perante a violência e a opressão, Ele acende uma luz suave que ilumina com a salvação todos os filhos deste mundo. (...) Enquanto o homem quer tornar-se Deus para dominar o próximo, Deus quer tornar-se homem para nos libertar de toda a escravidão. Será este amor suficiente para mudar a nossa história?\n\nA resposta surge logo que, como os pastores, despertamos da noite de morte para a luz da vida nascente, contemplando o Menino Jesus. Sobre o estábulo de Belém, onde Maria e José, cheios de admiração, velam o Recém-nascido, o céu estrelado torna-se «uma multidão do exército celeste» (Lc 2, 13). São hostes desarmadas e desarmantes, porque cantam a glória de Deus, cuja manifestação na terra é a paz (cf. v. 14): efetivamente, no coração de Cristo palpita o vínculo que une no amor céu e terra, Criador e criaturas. (...) Irmãs e irmãos, a contemplação do Verbo feito carne suscita em toda a Igreja uma palavra nova e verdadeira: proclamemos, então, a alegria do Natal, que é festa da fé, da caridade e da esperança. É festa da fé, porque Deus se faz homem, nascendo de uma Virgem. É festa da caridade, porque o dom do Filho redentor se realiza na dedicação fraterna. É festa da esperança, porque o Menino Jesus a acende em nós, tornando-nos mensageiros da paz. Com estas virtudes no coração, sem temer a noite, podemos ir ao encontro do amanhecer do novo dia.\n\n( Papa Leão XIV, Homilia de 24 de dezembro de 2025)",
+      "resumo": "Caríssimos, admiremos a sabedoria do Natal. No Menino Jesus, Deus dá ao mundo uma vida nova: a sua, para todos. Não uma ideia que resolve todos os problemas, mas uma história de amor que nos envolve. Perante as expectativas dos povos, Ele envia um bebé, para que seja palavra de…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/25.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Anastásia, mártir de Sírmium",
+      "resumo": "Anastácia viveu no templo de Diocleciano e ajudou os cristãos de Roma, perseguidos pelo imperador. Foi presa em Sirmio, na Ilíria, por não renegar à sua fé; foi colocada em uma barca furada, mas se salvou. Presa novamente, foi queimada viva, por continuar a não querer abandonar a fé cristã.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/25.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "B. Maria dos Apóstolos, virgem, fundadora das Irmãs Salvatorianas",
+      "resumo": "Madre Teresa, filha de um barão alemão, faleceu em 25 de dezembro de 1907, aos 74 anos de idade. Apaixonada pelas missões, decidiu ser monja, mas passou por diversos Institutos. O encontro com o Padre Jordan mudou a sua vida e fundou as Irmãs do Divino Salvador em Tivoli, no Lácio.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/25.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
