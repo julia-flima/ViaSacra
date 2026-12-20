@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-26",
+  "gerado_em": "2026-12-20T06:14:40-03:00",
+  "calendario": {
+    "data": "2026-12-26",
+    "dia_semana": "Sábado",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "vermelho",
+    "celebracao": "Santo Estêvão, protomártir, Festa",
+    "grau": "festa",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "At 6,8-10.7,54-59",
+      "introducao": "Leitura dos Atos dos Apóstolos 6,8-10.7,54-59",
+      "aclamacao": null,
+      "texto": "Naqueles dias,\n\nEstêvão, cheio de graça e poder,\nfazia prodígios e grandes sinais entre o povo.\n\nMas alguns membros da chamada Sinagoga dos Libertos,\njunto com cirenenses e alexandrinos,\ne alguns da Cilícia e da Âsia,\ncomeçaram a discutir com Estêvão.\n\nPorém, não conseguiam\nresistir à sabedoria\ne ao Espírito com que ele falava.\n\n7,54\n\nAo ouvir essas palavras,\neles ficaram enfurecidos\ne rangeram os dentes contra Estêvão.\n\nEstêvão, cheio do Espírito Santo,\nolhou para o céu e viu a glória de Deus\ne Jesus, de pé, à direita de Deus.\n\nE disse: \"Estou vendo o céu aberto,\ne o Filho do Homem, de pé, à direita de Deus\".\n\nMas eles, dando grandes gritos\ne, tapando os ouvidos,\navançaram todos juntos contra Estêvão;\n\narrastaram-no para fora da cidade\ne começaram a apedrejá-lo.\nAs testemunhas deixaram suas vestes\naos pés de um jovem, chamado Saulo.\n\nEnquanto o apedrejavam, Estêvão clamou dizendo:\n\"Senhor Jesus, acolhe o meu espírito\".\nPalavra do Senhor.</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 30(31),3cd-4.6 e 8ab.16bc e 17",
+      "refrao": "Em vossas mãos, Senhor, entrego o meu espírito.",
+      "estrofes": [
+        "Sede uma rocha protetora para mim, *\num abrigo bem seguro que me salve!",
+        "Sim, sois vós a minha rocha e fortaleza; *\npor vossa honra orientai-me e conduzi-me!",
+        "Em vossas mãos, Senhor, entrego o meu espírito, *\nporque vós me salvareis, ó Deus fiel!",
+        "Vosso amor me faz saltar de alegria, *\npois olhastes para as minhas aflições.",
+        "Eu entrego em vossas mãos o meu destino; *\nlibertai-me do inimigo e do opressor!",
+        "Mostrai serena a vossa face ao vosso servo, *\ne salvai-me pela vossa compaixão!"
+      ],
+      "texto": "Sede uma rocha protetora para mim, *\num abrigo bem seguro que me salve!\n\nSim, sois vós a minha rocha e fortaleza; *\npor vossa honra orientai-me e conduzi-me!\n\nEm vossas mãos, Senhor, entrego o meu espírito, *\nporque vós me salvareis, ó Deus fiel!\n\nVosso amor me faz saltar de alegria, *\npois olhastes para as minhas aflições.\n\nEu entrego em vossas mãos o meu destino; *\nlibertai-me do inimigo e do opressor!\n\nMostrai serena a vossa face ao vosso servo, *\ne salvai-me pela vossa compaixão!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 10,17-22",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 10,17-22",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Bendito o que vem em nome do Senhor.\nNosso Deus é o Senhor, ele é a nossa luz.",
+      "texto": "Naquele tempo,\ndisse Jesus aos seus apóstolos:\n\n\"Cuidado com os homens,\nporque eles vos entregarão aos tribunais\ne vos açoitarão nas suas sinagogas.\n\nVós sereis levados\ndiante de governadores e reis,\npor minha causa,\npara dar testemunho diante deles e das nações.\n\nQuando vos entregarem,\nnão fiqueis preocupados como falar\nou o que dizer.\nEntão naquele momento\nvos será indicado o que deveis dizer.\n\nCom efeito,\nnão sereis vós que havereis de falar,\nmas sim o Espírito do vosso Pai\né que falará através de vós.\n\nO irmão entregará à morte o próprio irmão;\no pai entregará o filho;\nos filhos se levantarão contra seus pais,\ne os matarão.\n\nVós sereis odiados por todos,\npor causa do meu nome.\nMas quem perseverar até o fim,\nesse será salvo\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "cf_C1rY2m04",
+    "salmo_video_titulo": "Salmo 30(31)   (26/12/2026) Em vossas mãos, Senhor, entrego o meu espírito.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26.mp3?v=aae967995316753d",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=cf_C1rY2m04",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 63.76,
+      "evangelho": 108.35
+    },
+    "liturgia_audio_hash": "aae967995316753d",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26-homilia.mp3?v=5c43460383a894ab",
+    "homilia_audio_hash": "5c43460383a894ab",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26.mp3?v=aae967995316753d",
+        "hash": "aae967995316753d",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.76,
+          "evangelho": 108.35
+        }
+      },
+      "pm_alex": {
+        "hash": "01df7623598d2a4c",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.78,
+          "evangelho": 108.55
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26-pm_alex.mp3?v=01df7623598d2a4c"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26-homilia.mp3?v=5c43460383a894ab",
+        "hash": "5c43460383a894ab"
+      },
+      "pm_alex": {
+        "hash": "15887d0c1752fab1",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-26-homilia-pm_alex.mp3?v=15887d0c1752fab1"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Hoje é o “natal” de Santo Estêvão, como costumavam dizer as primeiras gerações cristãs, certas de que não se nasce apenas uma vez. O martírio é o nascimento para o céu: efetivamente, um olhar de fé, mesmo na morte, não vê apenas escuridão. Viemos ao mundo sem decidir, mas passamos depois por muitas experiências nas quais nos é pedido, cada vez mais conscientemente, que “venhamos à luz”, que escolhamos a luz. O relato dos Atos dos Apóstolos testemunha que quem viu Estêvão caminhar para o martírio ficou surpreendido com a luz do seu rosto e das suas palavras. Está assim escrito: «Todos os membros do Sinédrio tinham os olhos fixos nele e viram que o seu rosto era como o rosto de um Anjo» (Act 6, 15). É o rosto de quem não passa indiferente pela história, mas a enfrenta com amor. Tudo o que Estêvão faz e diz representa o amor divino que se manifestou em Jesus, a Luz que brilhou nas nossas trevas.\n\nCaríssimos, o nascimento do Filho de Deus no meio de nós convida-nos a viver como filhos de Deus, tornando-o possível graças a um movimento de atração experimentado, desde a noite de Belém, por pessoas humildes como Maria, José e os pastores. Porém, aquela beleza de Jesus e de quem vive como Ele é também uma beleza rejeitada: desde o início, a sua força magnética suscitou precisamente a reação de quem teme pela sobrevivência do seu poder, de quem é desmascarado na sua injustiça por uma bondade que revela os pensamentos dos corações (cf. Lc 2, 35). Contudo, até hoje, poder algum prevalece sobre a obra de Deus. Em todo o mundo há quem escolha a justiça, mesmo que isso tenha um custo, quem anteponha a paz aos próprios medos, quem sirva os pobres em vez de se servir a si mesmo. Então, apesar de tudo, brota a esperança e faz sentido estar em festa.\n\n( Papa Leão XIV, Angelus de 26 de dezembro de 2025 )",
+      "resumo": "Hoje é o “natal” de Santo Estêvão, como costumavam dizer as primeiras gerações cristãs, certas de que não se nasce apenas uma vez. O martírio é o nascimento para o céu: efetivamente, um olhar de fé, mesmo na morte, não vê apenas escuridão. Viemos ao mundo sem decidir, mas…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/26.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Comentário à Primeira Carta de São João, 7, 8",
+        "texto": "Ama, e faze o que quiseres. Se calas, cala por amor; se falas, fala por amor; se corriges, corrige por amor; se perdoas, perdoa por amor. Esteja em ti a raiz do amor: dessa raiz não pode brotar senão o bem.",
+        "url": "https://www.newadvent.org/fathers/170207.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (In Epistolam Ioannis ad Parthos) para fins devocionais."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 103 (sobre Marta e Maria)",
+        "texto": "Marta estava ocupada em como alimentar o Senhor; Maria, em como ser alimentada pelo Senhor. O trabalho de Marta é bom, mas passa; a parte de Maria é melhor, porque não lhe será tirada. Na terra servimos como Marta; no céu, como Maria, apenas contemplaremos e amaremos.",
+        "url": "https://www.newadvent.org/fathers/160303.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre e condensada do latim (Sermo 103) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Estêvão, primeiro mártir",
+      "resumo": "Santo Estêvão, Protomártir, enquanto foi o primeiro a derramar seu sangue por Cristo. Eleito, junto com outros 6 diáconos, como colaborador dos Apóstolos, morreu lapidado. A Igreja o festeja no dia 26 de dezembro. Estêvão é padroeiro dos quebra-pedras e pedreiros.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/26/s--estevao--primeiro-martir.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Dionísio, papa",
+      "resumo": "Sacerdote da Igreja romana e Papa, de 259 a 268, ajudou os cristãos, durante a perseguição do imperador Valeriano: acolheu os pobres, resgatou os prisioneiros, enviou dinheiro às comunidades distantes de Roma. Diante das controvérsias teológicas do tempo, defendeu a Unidade e Trindade de Deus.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/26.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-22",
-  "gerado_em": "2026-12-19T06:02:21-03:00",
+  "gerado_em": "2026-12-20T06:14:24-03:00",
   "calendario": {
     "data": "2026-12-22",
     "dia_semana": "Terça-feira",
@@ -51,17 +51,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "bOyHJIMIIjw",
-    "salmo_video_titulo": "Salmo  Sm 2,1. 4-5.6-7. 8abcd (R. 1a)  (22/12/2026) Meu coração exultou no meu Senhor, Salvador.",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-22.mp3?v=e05b46bcca06ae7f",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=bOyHJIMIIjw",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",
