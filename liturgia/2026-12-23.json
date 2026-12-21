@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-23",
-  "gerado_em": "2026-12-20T06:14:28-03:00",
+  "gerado_em": "2026-12-21T07:22:57-03:00",
   "calendario": {
     "data": "2026-12-23",
     "dia_semana": "Quarta-feira",
@@ -50,17 +50,10 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "mC4t0-6TfVU",
-    "salmo_video_titulo": "Salmo 24(25) (23/12/2026) Levantai vossa cabeça e olhai,pois, a vossa redenção se aproxima!",
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-23.mp3?v=2ded1b18732add7f",
     "creditos": [
-      {
-        "campo": "salmo_video_id",
-        "interprete": "Edgar Borges (Salmos responsoriais)",
-        "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=mC4t0-6TfVU",
-        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
       {
         "campo": "liturgia_audio_url",
         "interprete": "Voz Dora (pf_dora)",

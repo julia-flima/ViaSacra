@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-27",
+  "gerado_em": "2026-12-21T07:23:13-03:00",
+  "calendario": {
+    "data": "2026-12-27",
+    "dia_semana": "Domingo",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Sagrada Família de Jesus, Maria e José, Festa",
+    "grau": "festa",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Eclo 3,3-7.14-17a",
+      "introducao": "Leitura do Livro do Eclesiástico 3,3-7.14-17a (gr. 2-6.12-14)",
+      "aclamacao": null,
+      "texto": "Deus honra o pai nos filhos\ne confirma, sobre eles, a autoridade da mãe.\n\nQuem honra o seu pai,\nalcança o perdão dos pecados; evita cometê-los\ne será ouvido na oração cotidiana.\n\nQuem respeita a sua mãe\né como alguém que ajunta tesouros.\n\nQuem honra o seu pai,\nterá alegria com seus próprios filhos;\ne, no dia em que orar, será atendido.\n\nQuem respeita o seu pai, terá vida longa,\ne quem obedece ao pai\né o consolo da sua mãe.\n\nMeu filho, ampara o teu pai na velhice\ne não lhe causes desgosto enquanto ele vive.\n\nMesmo que ele esteja perdendo a lucidez,\nprocura ser compreensivo para com ele;\nnão o humilhes, em nenhum dos dias de sua vida:\na caridade feita a teu pai não será esquecida,\n\nmas servirá para reparar os teus pecados\n\ne, na justiça, será para tua edificação.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 127(128),1-2.3.4-5",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "estrofes": [
+        "Feliz és tu se temes o Senhor *\ne trilhas seus caminhos!",
+        "Do trabalho de tuas mãos hás de viver, *\nserás feliz, tudo irá bem!",
+        "A tua esposa é uma videira bem fecunda *\nno coração da tua casa;\nos teus filhos são rebentos de oliveira *\nao redor de tua mesa.",
+        "Será assim abençoado todo homem *\nque teme o Senhor.",
+        "O Senhor te abençoe de Sião, *\ncada dia de tua vida."
+      ],
+      "texto": "Feliz és tu se temes o Senhor *\ne trilhas seus caminhos!\n\nDo trabalho de tuas mãos hás de viver, *\nserás feliz, tudo irá bem!\n\nA tua esposa é uma videira bem fecunda *\nno coração da tua casa;\nos teus filhos são rebentos de oliveira *\nao redor de tua mesa.\n\nSerá assim abençoado todo homem *\nque teme o Senhor.\n\nO Senhor te abençoe de Sião, *\ncada dia de tua vida.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "Cl 3,12-21",
+      "introducao": "Leitura da Carta de São Paulo aos Colossenses 3,12-21",
+      "aclamacao": null,
+      "texto": "Irmãos:\n\nVós sois amados por Deus,\nsois os seus santos eleitos.\nPor isso, revesti-vos de sincera misericórdia,\nbondade, humildade, mansidão e paciência,\n\nsuportando-vos uns aos outros\ne perdoando-vos mutuamente,\nse um tiver queixa contra o outro.\nComo o Senhor vos perdoou,\nassim perdoai vós também.\n\nMas, sobretudo, amai-vos uns aos outros,\npois o amor é o vínculo da perfeição.\n\nQue a paz de Cristo reine em vossos corações,\nà qual fostes chamados como membros de um só corpo.\nE sede agradecidos.\n\nQue a palavra de Cristo, com toda a sua riqueza,\nhabite em vós.\nEnsinai e admoestai-vos uns aos outros\ncom toda a sabedoria.\nDo fundo dos vossos corações, cantai a Deus\nsalmos, hinos e cânticos espirituais,\nem ação de graças.\n\nTudo o que fizerdes, em palavras ou obras,\nseja feito em nome do Senhor Jesus Cristo.\nPor meio dele dai graças a Deus, o Pai.\n\nEsposas, sede solícitas para com vossos maridos,\ncomo convém, no Senhor.\n\nMaridos, amai vossas esposas\ne não sejais grosseiros com elas.\n\nFilhos, obedecei em tudo aos vossos pais,\npois isso é bom e correto no Senhor.\n\nPais, não intimideis os vossos filhos,\npara que eles não desanimem.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Lc 2,22-40",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 2,22-40",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Que a paz de Cristo reine em vossos corações\ne ricamente habite em vós sua palavra!",
+      "texto": "Quando se completaram os dias\npara a purificação da mãe e do filho,\nconforme a Lei de Moisés,\nMaria e José levaram Jesus a Jerusalém,\na fim de apresentá-lo ao Senhor.\n\nConforme está escrito na Lei do Senhor:\n\"Todo primogênito do sexo masculino\ndeve ser consagrado ao Senhor\".\n\nForam também oferecer o sacrifício\n— um par de rolas ou dois pombinhos —\ncomo está ordenado na Lei do Senhor.\n\nEm Jerusalém, havia um homem chamado Simeão,\no qual era justo e piedoso,\ne esperava a consolação do povo de Israel.\nO Espírito Santo estava com ele\n\ne lhe havia anunciado que não morreria\nantes de ver o Messias que vem do Senhor.\n\nMovido pelo Espírito, Simeão veio ao Templo.\nQuando os pais trouxeram o menino Jesus\npara cumprir o que a Lei ordenava,\n\nSimeão tomou o menino nos braços\ne bendisse a Deus:\n\n\"Agora, Senhor, conforme a tua promessa,\npodes deixar teu servo partir em paz;\n\nporque meus olhos viram a tua salvação,\n\nque preparaste diante de todos os povos:\n\nluz para iluminar as nações\ne glória do teu povo Israel\".\n\nO pai e a mãe de Jesus estavam admirados\ncom o que diziam a respeito dele.\n\nSimeão os abençoou e disse a Maria, a mãe de Jesus:\n\"Este menino vai ser causa\ntanto de queda como de reerguimento\npara muitos em Israel.\nEle será um sinal de contradição.\n\nAssim serão revelados\nos pensamentos de muitos corações.\nQuanto a ti, uma espada te traspassará a alma\".\n\nHavia também uma profetisa, chamada Ana,\nfilha de Fanuel, da tribo de Aser.\nEra de idade muito avançada;\nquando jovem, tinha sido casada\ne vivera sete anos com o marido.\n\nDepois ficara viúva,\ne agora já estava com oitenta e quatro anos.\nNão saía do Templo, dia e noite servindo a Deus\ncom jejuns e orações.\n\nAna chegou nesse momento\ne pôs-se a louvar a Deus e a falar do menino\na todos os que esperavam a libertação de Jerusalém.\n\nDepois de cumprirem tudo, conforme a Lei do Senhor,\nvoltaram à Galileia, para Nazaré, sua cidade.\n\nO menino crescia e tornava-se forte,\ncheio de sabedoria;\ne a graça de Deus estava com ele.\nPalavra da Salvação.\n\nOu:",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "SpQMJWeCD_Q",
+    "salmo_video_titulo": "Salmo 127    (27/12/2026) Felizes os que temem o Senhor e trilham seus caminhos!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27.mp3?v=acca945d2b70ba0c",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=SpQMJWeCD_Q",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 53.32,
+      "segunda_leitura": 91.21,
+      "evangelho": 159.75
+    },
+    "liturgia_audio_hash": "acca945d2b70ba0c",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27-homilia.mp3?v=3e425250408ca9a4",
+    "homilia_audio_hash": "3e425250408ca9a4",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27.mp3?v=acca945d2b70ba0c",
+        "hash": "acca945d2b70ba0c",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 53.32,
+          "segunda_leitura": 91.21,
+          "evangelho": 159.75
+        }
+      },
+      "pm_alex": {
+        "hash": "15183dca981e8bdf",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 53.34,
+          "segunda_leitura": 91.7,
+          "evangelho": 159.97
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27-pm_alex.mp3?v=15183dca981e8bdf"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27-homilia.mp3?v=3e425250408ca9a4",
+        "hash": "3e425250408ca9a4"
+      },
+      "pm_alex": {
+        "hash": "9970049e1717e617",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-27-homilia-pm_alex.mp3?v=9970049e1717e617"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Hoje celebramos a festa da Sagrada Família de Jesus, Maria e José. O Evangelho no-la mostra no templo de Jerusalém, para a apresentação do Menino ao Senhor (cf. Lc 2, 22-40). (...) José e Maria «estavam admirados com as coisas que se diziam de Jesus» (cf. Lc 2, 33), porque não pensavam que o velho Simeão e a profetisa Ana estivessem ali para dizer estas coisas. Ficaram maravilhados.\n\nE hoje quero deter-me sobre isto: sobre a capacidade de admiração. A capacidade de admiração é um segredo para nos darmos bem na família. Não nos habituarmos à normalidade das coisas. Saber, antes de mais, maravilhar-se com Deus, que nos acompanha. E depois, maravilharmo-nos em família. Penso que é bom, no casal, saber maravilhar-se com o cônjuge, por exemplo, pegando-lhe na mão e olhando-o nos olhos, à noite, durante alguns momentos, com ternura: a maravilha leva-nos à ternura, sempre. A ternura no casamento é bela. E depois, maravilhar-se com o milagre da vida, dos filhos, encontrar tempo para brincar com eles e para os ouvir. (...)\n\nE no final admirar-se com a sua própria história de amor - cada um de nós tem a sua: o Senhor fez-nos caminhar no amor, maravilhar-se com isso. A nossa vida tem certamente os seus aspetos negativos, mas admirar-se também com a bondade de Deus que caminha conosco, mesmo sendo nós tão inexperientes. Que Maria, Rainha da família, nos ajude a admirar-nos: peçamos hoje a graça da admiração. Que Nossa Senhora nos ajude a maravilhar-nos todos os dias com a bondade e a sabermos ensinar aos outros a beleza do assombro.\n\n( Papa Francisco, Angelus de 31 de dezembro de 2023 )",
+      "resumo": "Hoje celebramos a festa da Sagrada Família de Jesus, Maria e José. O Evangelho no-la mostra no templo de Jerusalém, para a apresentação do Menino ao Senhor (cf. Lc 2, 22-40). (...) José e Maria «estavam admirados com as coisas que se diziam de Jesus» (cf. Lc 2, 33), porque não…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/27.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. João, apóstolo e evangelista",
+      "resumo": "João, \"o apóstolo predileto\", autor do quarto Evangelho, de três Cartas e do Apocalipse foi o mais longevo dos Doze e o único a não ser martirizado. Passou o resto da sua vida em Éfeso, na atual Turquia, junto com a Virgem Maria, que lhe foi confiada por Jesus.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/27/s--joao--apostolo-e-evangelista.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Fabíola, viúva romana, discípula de S. Jerónimo",
+      "resumo": "Romana, de família nobre dos Fabi (século IV), casou-se duas vezes. Permanecendo viúva, converteu-se ao cristianismo; vendeu seus bens para construir um asilo para doentes necessitados. Tornou-se discípula de São Jerônimo, na Palestina. Ao voltar a Roma, viveu como eremita e ajudou os mais pobres.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/27.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
