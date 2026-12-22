@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-28",
+  "gerado_em": "2026-12-22T07:00:50-03:00",
+  "calendario": {
+    "data": "2026-12-28",
+    "dia_semana": "Segunda-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "vermelho",
+    "celebracao": "Os Santos Inocentes, mártires, Festa",
+    "grau": "festa",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 1,5-2,2",
+      "introducao": "Leitura da Primeira Carta de São João 1,5-2,2",
+      "aclamacao": null,
+      "texto": "Caríssimos,\n\na mensagem, que ouvimos de Jesus Cristo\ne vos anunciamos,\né esta:\nDeus é luz e nele não há trevas.\n\nSe dissermos que estamos em comunhão com ele,\nmas andamos nas trevas,\nestamos mentindo e não nos guiamos pela verdade.\n\nMas, se andamos na luz,\ncomo ele está na luz,\nentão estamos em comunhão uns com os outros,\ne o sangue de seu Filho Jesus\nnos purifica de todo pecado.\n\nSe dissermos que não temos pecado,\nestamo-nos enganando a nós mesmos,\ne a verdade não está dentro de nós.\n\nSe reconhecermos nossos pecados,\nentão Deus se mostra fiel e justo,\npara nos perdoar os pecados\ne nos purificar de toda culpa.\n\nSe dissermos que nunca pecamos,\nfazemos dele um mentiroso\ne sua palavra não está dentro de nós.\n\n2,1\n\nMeus filhinhos,\nescrevo isto para que não pequeis.\nNo entanto, se alguém pecar,\ntemos junto do Pai um Defensor:\nJesus Cristo, o Justo.\n\nEle é a vítima de expiação pelos nossos pecados,\ne não só pelos nossos,\nmas também pelos pecados do mundo inteiro.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 123(124),2-3.4-5.7b-8",
+      "refrao": "Nossa alma como um pássaro escapou\ndo laço que lhe armara o caçador.",
+      "estrofes": [
+        "Se o Senhor não estivesse ao nosso lado, *\nquando os homens investiram contra nós,",
+        "com certeza nos teriam devorado *\nno furor de sua ira contra nós.",
+        "Então as águas nos teriam submergido, *\na correnteza nos teria arrastado,",
+        "e então, por sobre nós teriam passado *\nessas águas sempre mais impetuosas.",
+        "O laço arrebentou-se de repente, *\ne assim nós conseguimos libertar-nos.",
+        "O nosso auxílio está no nome do Senhor, *\ndo Senhor que fez o céu e fez a terra!"
+      ],
+      "texto": "Se o Senhor não estivesse ao nosso lado, *\nquando os homens investiram contra nós,\n\ncom certeza nos teriam devorado *\nno furor de sua ira contra nós.\n\nEntão as águas nos teriam submergido, *\na correnteza nos teria arrastado,\n\ne então, por sobre nós teriam passado *\nessas águas sempre mais impetuosas.\n\nO laço arrebentou-se de repente, *\ne assim nós conseguimos libertar-nos.\n\nO nosso auxílio está no nome do Senhor, *\ndo Senhor que fez o céu e fez a terra!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mt 2,13-18",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Mateus 2,13-18",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. A vós, ó Deus, louvamos, a vós, Senhor, cantamos;\nvos louva o exército dos vossos santos mártires!",
+      "texto": "Depois que os magos partiram,\no Anjo do Senhor apareceu em sonho a José\ne lhe disse:\n\"Levanta-te, pega o menino e sua mãe e foge para o Egito!\nFica lá até que eu te avise!\nPorque Herodes vai procurar o menino\npara matá-lo\".\n\nJosé levantou-se de noite,\npegou o menino e sua mãe,\ne partiu para o Egito.\n\nAli ficou até à morte de Herodes,\npara se cumprir\no que o Senhor havia dito pelo profeta:\n\"Do Egito chamei o meu Filho\".\n\nQuando Herodes percebeu\nque os magos o haviam enganado,\nficou muito furioso.\nMandou matar todos os meninos de Belém\ne de todo o território vizinho,\nde dois anos para baixo,\nexatamente conforme o tempo indicado pelos magos.\n\nEntão se cumpriu\no que foi dito pelo profeta Jeremias:\n\n\"Ouviu-se um grito em Ramá,\nchoro e grande lamento:\né Raquel que chora seus filhos,\ne não quer ser consolada,\nporque eles não existem mais\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "9V_Z5BWII0c",
+    "salmo_video_titulo": "Salmo 123(124) (28/12/2026) Nossa alma como um pássaro escapou do laço que lhe armara o caçador.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28.mp3?v=62d5b9ae68175c60",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=9V_Z5BWII0c",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 63.31,
+      "evangelho": 114.61
+    },
+    "liturgia_audio_hash": "62d5b9ae68175c60",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28-homilia.mp3?v=371394b323874858",
+    "homilia_audio_hash": "371394b323874858",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28.mp3?v=62d5b9ae68175c60",
+        "hash": "62d5b9ae68175c60",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.31,
+          "evangelho": 114.61
+        }
+      },
+      "pm_alex": {
+        "hash": "c900831c5da5b85f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 63.44,
+          "evangelho": 114.91
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28-pm_alex.mp3?v=c900831c5da5b85f"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28-homilia.mp3?v=371394b323874858",
+        "hash": "371394b323874858"
+      },
+      "pm_alex": {
+        "hash": "cac3711372aced15",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-28-homilia-pm_alex.mp3?v=cac3711372aced15"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "É um momento de provação para Jesus, Maria e José. Com efeito, no contexto luminoso do Natal, projeta-se, quase inesperadamente, a sombra inquietante de uma ameaça mortal, que tem a sua origem na vida atormentada de Herodes, um homem cruel e sanguinário, temido pela sua brutalidade e, precisamente por isso, profundamente só e obcecado pelo medo de ser destronado. (...) Deus está a realizar, no seu reino, o maior milagre da história, no qual se cumprem todas as antigas promessas de salvação; porém, cego pelo medo de perder o trono, as suas riquezas e os seus privilégios, ele não consegue ver isso. (...)\n\nPrecisamente esta dureza de coração evidencia ainda mais o valor da presença e da missão da Sagrada Família que, no mundo despótico e ganancioso que o tirano representa, é o ninho e o berço da única resposta de salvação possível: a de Deus que, em total gratuidade, se doa aos homens sem reservas nem pretensões. E o gesto de José que, obediente à voz do Senhor, põe a salvo a Esposa e o Menino, manifesta-se aqui em todo o seu significado redentor. Com efeito, no Egito, a chama do amor doméstico a que o Senhor confiou a sua presença no mundo cresce e ganha vigor para levar luz ao mundo inteiro.\n\n( Papa Leão XIV, Angelus de 28 de dezembro de 2025 )",
+      "resumo": "É um momento de provação para Jesus, Maria e José. Com efeito, no contexto luminoso do Natal, projeta-se, quase inesperadamente, a sombra inquietante de uma ameaça mortal, que tem a sua origem na vida atormentada de Herodes, um homem cruel e sanguinário, temido pela sua…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/28.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "SS. Inocentes, mártires",
+      "resumo": "Esses são os filhos de Belém, até dois anos, que o Rei Herodes mandou matar, para eliminar o Menino Jesus, que as profecias anunciavam como o Messias e novo Rei de Israel. Essas crianças são homenageadas, desde os primeiros séculos, e celebradas como Santos Mártires Inocentes em 28 de dezembro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/28/ss--inocentes--martires.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
