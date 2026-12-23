@@ -57,7 +57,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "INaYfDGwo7A",
     "salmo_video_titulo": "Salmo 97(98) - 08/12/2026: Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08.mp3?v=81455c33a9d0673d",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -65,62 +64,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=INaYfDGwo7A",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "81455c33a9d0673d",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 56.42,
-      "segunda_leitura": 98.26,
-      "evangelho": 143.28
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia.mp3?v=71745e015864a9fa",
-    "homilia_audio_hash": "71745e015864a9fa",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08.mp3?v=81455c33a9d0673d",
-        "hash": "81455c33a9d0673d",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 56.42,
-          "segunda_leitura": 98.26,
-          "evangelho": 143.28
-        }
-      },
-      "pm_alex": {
-        "hash": "14420582ad137111",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 56.34,
-          "segunda_leitura": 98.35,
-          "evangelho": 143.37
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-pm_alex.mp3?v=14420582ad137111"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia.mp3?v=71745e015864a9fa",
-        "hash": "71745e015864a9fa"
-      },
-      "pm_alex": {
-        "hash": "af9225685058e340",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-08-homilia-pm_alex.mp3?v=af9225685058e340"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

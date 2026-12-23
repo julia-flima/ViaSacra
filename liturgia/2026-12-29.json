@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-29",
+  "gerado_em": "2026-12-23T06:47:49-03:00",
+  "calendario": {
+    "data": "2026-12-29",
+    "dia_semana": "Terça-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "5º Dia na Oitava de Natal",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 2,3-11",
+      "introducao": "Leitura da Primeira Carta de São João 2,3-11",
+      "aclamacao": null,
+      "texto": "Caríssimos,\n\npara saber que conhecemos Jesus,\nvejamos se guardamos os seus mandamentos.\n\nQuem diz: \"Eu conheço a Deus\",\nmas não guarda os seus mandamentos,\né mentiroso, e a verdade não está nele.\n\nNaquele, porém, que guarda a sua palavra,\no amor de Deus é plenamente realizado.\nO critério para saber se estamos com Jesus é este:\n\nquem diz que permanece nele,\ndeve também proceder como ele procedeu.\n\nCaríssimos,\nnão vos comunico um mandamento novo,\nmas um mandamento antigo,\nque recebestes desde o início;\neste mandamento antigo é a palavra que ouvistes.\n\nNo entanto, o que vos escrevo é um mandamento novo\n- que é verdadeiro nele e em vós -,\npois que as trevas passam\ne já brilha a luz verdadeira.\n\nAquele que diz estar na luz,\nmas odeia o seu irmão,\nainda está nas trevas.\n\nO que ama o seu irmão permanece na luz\ne não corre perigo de tropeçar.\n\nMas o que odeia o seu irmão está nas trevas,\ncaminha nas trevas,\ne não sabe aonde vai,\nporque as trevas ofuscaram os seus olhos.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 95(96),1-2a.2b-3.5b-6",
+      "refrao": "O céu se rejubile e exulte a terra!",
+      "estrofes": [
+        "Cantai ao Senhor Deus um canto novo, †\ncantai ao Senhor Deus, ó terra inteira! *\nCantai e bendizei seu santo nome!",
+        "Dia após dia anunciai sua salvação, †\nmanifestai a sua glória entre as nações, *\ne entre os povos do universo seus prodígios!",
+        "Foi o Senhor e nosso Deus quem fez os céus: †\ndiante dele vão a glória e a majestade, *\ne o seu templo, que beleza e esplendor!"
+      ],
+      "texto": "Cantai ao Senhor Deus um canto novo, †\ncantai ao Senhor Deus, ó terra inteira! *\nCantai e bendizei seu santo nome!\n\nDia após dia anunciai sua salvação, †\nmanifestai a sua glória entre as nações, *\ne entre os povos do universo seus prodígios!\n\nFoi o Senhor e nosso Deus quem fez os céus: †\ndiante dele vão a glória e a majestade, *\ne o seu templo, que beleza e esplendor!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 2,22-35",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 2,22-35",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Sois a luz que brilhará para os gentios e para a glória de Israel, o vosso povo.",
+      "texto": "Quando se completaram os dias\npara a purificação da mãe e do filho,\nconforme a Lei de Moisés,\nMaria e José levaram Jesus a Jerusalém,\na fim de apresentá-lo ao Senhor.\n\nConforme está escrito na Lei do Senhor:\n\"Todo primogênito do sexo masculino\ndeve ser consagrado ao Senhor\".\n\nForam também oferecer o sacrifício\n- um par de rolas ou dois pombinhos -\ncomo está ordenado na Lei do Senhor.\n\nEm Jerusalém, havia um homem chamado Simeão,\no qual era justo e piedoso,\ne esperava a consolação do povo de Israel.\nO Espírito Santo estava com ele\n\ne lhe havia anunciado que não morreria\nantes de ver o Messias que vem do Senhor.\n\nMovido pelo Espírito, Simeão veio ao Templo.\nQuando os pais trouxeram o menino Jesus\npara cumprir o que a Lei ordenava,\n\nSimeão tomou o menino nos braços\ne bendisse a Deus:\n\n\"Agora, Senhor, conforme a tua promessa,\npodes deixar teu servo partir em paz;\n\nporque meus olhos viram a tua salvação,\n\nque preparaste diante de todos os povos:\n\nluz para iluminar as nações\ne glória do teu povo Israel\".\n\nO pai e a mãe de Jesus estavam admirados\ncom o que diziam a respeito dele.\n\nSimeão os abençoou e disse a Maria, a mãe de Jesus:\n\"Este menino vai ser causa\ntanto de queda como de reerguimento\npara muitos em Israel.\nEle será um sinal de contradição.\n\nAssim serão revelados os pensamentos de muitos corações.\nQuanto a ti, uma espada te traspassará a alma\".",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "q_hJ_fJ5pgs",
+    "salmo_video_titulo": "Salmo 95(96) (29/12/2026) O céu se rejubile e exulte a terra!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29.mp3?v=ac09d734d6848744",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=q_hJ_fJ5pgs",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 59.3,
+      "evangelho": 88.85
+    },
+    "liturgia_audio_hash": "ac09d734d6848744",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29-homilia.mp3?v=1e86cc0b62dd0215",
+    "homilia_audio_hash": "1e86cc0b62dd0215",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29.mp3?v=ac09d734d6848744",
+        "hash": "ac09d734d6848744",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.3,
+          "evangelho": 88.85
+        }
+      },
+      "pm_alex": {
+        "hash": "8f4b63a7ecd7ac2f",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.73,
+          "evangelho": 89.34
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29-pm_alex.mp3?v=8f4b63a7ecd7ac2f"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29-homilia.mp3?v=1e86cc0b62dd0215",
+        "hash": "1e86cc0b62dd0215"
+      },
+      "pm_alex": {
+        "hash": "2ec284e5f4e64bc2",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-29-homilia-pm_alex.mp3?v=2ec284e5f4e64bc2"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Maria recebe uma profecia: «Uma espada trespassará a tua alma» (v. 35). Chegam na pobreza e partem com uma carga de sofrimento. Isto é surpreendente: como é que a Família de Jesus, a única família da história que se pode orgulhar da presença de Deus na carne, em vez de ser rica é pobre! Em vez de ser facilitada, parece ser dificultada! Em vez de estar livre de trabalhos, está mergulhada em grandes dores!\n\nO que diz isto às nossas famílias, este modo de viver, a história da Sagrada Família, pobre, impedida, com grandes dores? Diz-nos uma coisa muito bonita: Deus, que muitas vezes imaginamos estar para além dos problemas, veio habitar a nossa vida com os seus problemas. Salvou-nos desta forma: não veio como adulto, mas como uma criança muito pequena; viveu numa família, filho de uma mãe e de um pai; passou a maior parte do seu tempo nela, crescendo, aprendendo, numa vida feita de quotidianidade, de escondimento e de silêncio. E não evitou as dificuldades, pelo contrário, escolheu uma família, uma família “perita em sofrimento”, e diz às nossas famílias: “Se estais em dificuldade, eu sei o que sentis, também passei por isso: a minha mãe, o meu pai e eu passámos por isso, dizei-o também à vossa família: não estais sós!”.\n\n( Papa Francisco, Angelus de 31 de dezembro de 2023 )",
+      "resumo": "Maria recebe uma profecia: «Uma espada trespassará a tua alma» (v. 35). Chegam na pobreza e partem com uma carga de sofrimento. Isto é surpreendente: como é que a Família de Jesus, a única família da história que se pode orgulhar da presença de Deus na carne, em vez de ser rica…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/29.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Tomás Becket, bispo de Cantuária, mártir",
+      "resumo": "Tomás foi estadista e mártir por amor a Cristo e à Igreja; foi Chanceler do rei inglês, Henrique II, e Arcebispo de Cantuária; opôs-se ao seu amigo rei na defesa da verdade e da liberdade. Foi assassinado na Catedral da cidade em 29 de dezembro de 1170, dia em que se celebra a sua festa litúrgica.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/29/s--tomas-becket--bispo-de-cantuaria--martir.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
