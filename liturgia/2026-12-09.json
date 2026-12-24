@@ -52,7 +52,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "JmSSMQqNQvE",
     "salmo_video_titulo": "Salmo 102(103) - 09/12/2026: Bendize, ó minha alma, ao Senhor.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09.mp3?v=5387b5be76d9fe08",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -60,59 +59,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=JmSSMQqNQvE",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "5387b5be76d9fe08",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 51.59,
-      "evangelho": 88.97
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia.mp3?v=df94587820dc624d",
-    "homilia_audio_hash": "df94587820dc624d",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09.mp3?v=5387b5be76d9fe08",
-        "hash": "5387b5be76d9fe08",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 51.59,
-          "evangelho": 88.97
-        }
-      },
-      "pm_alex": {
-        "hash": "401d51a937737f7f",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 51.44,
-          "evangelho": 88.72
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-pm_alex.mp3?v=401d51a937737f7f"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia.mp3?v=df94587820dc624d",
-        "hash": "df94587820dc624d"
-      },
-      "pm_alex": {
-        "hash": "ea58b35cb8b76f09",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-09-homilia-pm_alex.mp3?v=ea58b35cb8b76f09"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

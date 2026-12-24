@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-30",
+  "gerado_em": "2026-12-24T07:05:27-03:00",
+  "calendario": {
+    "data": "2026-12-30",
+    "dia_semana": "Quarta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "6º Dia na Oitava de Natal",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 2,12-17",
+      "introducao": "Leitura da Primeira Carta de São João 2,12-17",
+      "aclamacao": null,
+      "texto": "Eu vos escrevo, filhinhos:\nos vossos pecados foram perdoados\npor meio do seu nome.\n\nEu vos escrevo, pais:\nvós conheceis aquele que é desde o princípio.\nEu vos escrevo, jovens:\nvós vencestes o Maligno.\n\nJá vos escrevi, filhinhos:\nvós conheceis o Pai.\nJá vos escrevi, jovens:\nvós sois fortes,\na Palavra de Deus permanece em vós,\ne vencestes o Maligno.\n\nNão ameis o mundo, nem o que há no mundo.\nSe alguém ama o mundo, não está nele o amor do Pai.\n\nPorque tudo o que há no mundo\n— as paixões da natureza,\na concupiscência dos olhos\ne a ostentação da riqueza —\nnão vem do Pai, mas do mundo.\n\nOra, o mundo passa,\ne também a sua concupiscência;\nmas aquele que faz a vontade de Deus\npermanece para sempre.\nPalavra do Senhor.\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 95(96),7-8a.8b-9.10",
+      "refrao": "O céu se rejubile e exulte a terra!",
+      "estrofes": [
+        "Ó família das nações, dai ao Senhor, †\nó nações, dai ao Senhor poder e glória, *\ndai-lhe a glória que é devida ao seu nome!",
+        "Oferecei um sacrifício nos seus átrios, †\nadorai-o no esplendor da santidade, *\nterra inteira, estremecei diante dele!",
+        "Publicai entre as nações: \"Reina o Senhor!\" †\nEle firmou o universo inabalável, *\ne os povos ele julga com justiça."
+      ],
+      "texto": "Ó família das nações, dai ao Senhor, †\nó nações, dai ao Senhor poder e glória, *\ndai-lhe a glória que é devida ao seu nome!\n\nOferecei um sacrifício nos seus átrios, †\nadorai-o no esplendor da santidade, *\nterra inteira, estremecei diante dele!\n\nPublicai entre as nações: \"Reina o Senhor!\" †\nEle firmou o universo inabalável, *\ne os povos ele julga com justiça.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 2,36-40",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 2,36-40",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Um dia sagrado brilhou para nós:\nNações, vinde todas adorar o Senhor:\npois hoje desceu grande luz sobre a terra!",
+      "texto": "Naquele tempo,\n\nhavia também uma profetisa, chamada Ana,\nfilha de Fanuel, da tribo de Aser.\nEra de idade muito avançada;\nquando jovem, tinha sido casada\ne vivera sete anos com o marido.\n\nDepois ficara viúva,\ne agora já estava com oitenta e quatro anos.\nNão saía do Templo, dia e noite servindo a Deus\ncom jejuns e orações.\n\nAna chegou nesse momento\ne pôs-se a louvar a Deus e a falar do menino\na todos os que esperavam a libertação de Jerusalém.\n\nDepois de cumprirem tudo, conforme a Lei do Senhor,\nvoltaram à Galileia, para Nazaré, sua cidade.\n\nO menino crescia e tornava-se forte,\ncheio de sabedoria;\ne a graça de Deus estava com ele.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "-tk0ltjCkiY",
+    "salmo_video_titulo": "Salmo  95(96)    (30/12/2026) O céu se rejubile e exulte a terra!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30.mp3?v=c9c3526aaafaaf14",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=-tk0ltjCkiY",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 46.53,
+      "evangelho": 75.4
+    },
+    "liturgia_audio_hash": "c9c3526aaafaaf14",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30-homilia.mp3?v=b6dc251842585e95",
+    "homilia_audio_hash": "b6dc251842585e95",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30.mp3?v=c9c3526aaafaaf14",
+        "hash": "c9c3526aaafaaf14",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 46.53,
+          "evangelho": 75.4
+        }
+      },
+      "pm_alex": {
+        "hash": "8cbfa482274ec3ef",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 46.66,
+          "evangelho": 75.4
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30-pm_alex.mp3?v=8cbfa482274ec3ef"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30-homilia.mp3?v=b6dc251842585e95",
+        "hash": "b6dc251842585e95"
+      },
+      "pm_alex": {
+        "hash": "2409737b0dacc7f4",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-30-homilia-pm_alex.mp3?v=2409737b0dacc7f4"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "O Evangelho fala-nos de Jesus que, no Templo, é reconhecido e anunciado como o Messias por Simeão e Ana (...). Apresenta-nos o encontro entre dois movimentos de amor: Deus que vem salvar o homem e o homem que, com fé vigilante, espera a sua vinda. Da parte de Deus, ter sido Jesus apresentado no grande cenário de Jerusalém como filho de uma família pobre mostra-nos como Ele se oferece a nós, respeitando plenamente a nossa liberdade e partilhando totalmente a nossa pobreza.\n\nCom efeito, não há nada de coercitivo nas suas ações, mas apenas o poder desarmante da sua gratuidade desarmada. Por outro lado, da parte do homem, nos dois anciãos, Simeão e Ana, a expectativa do povo de Israel é representada no seu auge, como o ponto culminante de uma longa história de salvação, que se desenrola desde o jardim do Éden até aos pátios do Templo; uma história marcada por luzes e sombras, quedas e ressurgimentos, mas sempre percorrida por um único desejo vital: restabelecer a plena comunhão da criatura com o seu Criador. Assim, a poucos passos do “Santo dos Santos”, a Fonte da luz oferece-se como lâmpada para o mundo e o Infinito entrega-se ao finito, de uma forma tão humilde que quase passa despercebida.\n\n( Papa Leão XIV, Homilia de 2 de fevereiro de 2026 )",
+      "resumo": "O Evangelho fala-nos de Jesus que, no Templo, é reconhecido e anunciado como o Messias por Simeão e Ana (...). Apresenta-nos o encontro entre dois movimentos de amor: Deus que vem salvar o homem e o homem que, com fé vigilante, espera a sua vinda. Da parte de Deus, ter sido…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/30.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Félix I, papa",
+      "resumo": "Félix, sacerdote romano e Papa, de 269 a 274, mandou celebrar Missas diante dos túmulos, que continham relíquias dos mártires cristãos. Defendeu com força a doutrina sobre a Trindade divina e a Encarnação do Verbo.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/30.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
