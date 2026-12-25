@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "data": "2026-12-31",
+  "gerado_em": "2026-12-25T07:11:39-03:00",
+  "calendario": {
+    "data": "2026-12-31",
+    "dia_semana": "Quinta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "7º Dia na Oitava de Natal",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "luminosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 2,18-21",
+      "introducao": "Leitura da Primeira Carta de São João 2,18-21",
+      "aclamacao": null,
+      "texto": "Filhinhos, esta é a última hora.\nOuvistes dizer que o Anticristo virá.\nCom efeito, muitos anticristos já apareceram.\nPor isso, sabemos que chegou a última hora.\n\nEles saíram do nosso meio,\nmas não eram dos nossos,\npois se fossem realmente dos nossos,\nteriam permanecido conosco.\nMas era necessário ficar claro\nque nem todos são dos nossos.\n\nVós já recebestes a unção do Santo,\ne todos tendes conhecimento.\n\nSe eu vos escrevi,\nnão é porque ignorais a verdade,\nmas porque a conheceis,\ne porque nenhuma mentira provém da verdade.\nPalavra do Senhor. </div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 95(96),1-2.11-12.13",
+      "refrao": "O céu se rejubile e exulte a terra!",
+      "estrofes": [
+        "Cantai ao Senhor Deus um canto novo,*\ncantai ao Senhor Deus, ó terra inteira!",
+        "Cantai e bendizei seu santo nome!*\nDia após dia anunciai sua salvação.",
+        "O céu se rejubile e exulte a terra, *\naplauda o mar com o que vive em suas águas;",
+        "os campos com seus frutos rejubilem *\ne exultem as florestas e as matas",
+        "na presença do Senhor, pois ele vem, *\nporque vem para julgar a terra inteira.\nGovernará o mundo todo com justiça, *\ne os povos julgará com lealdade."
+      ],
+      "texto": "Cantai ao Senhor Deus um canto novo,*\ncantai ao Senhor Deus, ó terra inteira!\n\nCantai e bendizei seu santo nome!*\nDia após dia anunciai sua salvação.\n\nO céu se rejubile e exulte a terra, *\naplauda o mar com o que vive em suas águas;\n\nos campos com seus frutos rejubilem *\ne exultem as florestas e as matas\n\nna presença do Senhor, pois ele vem, *\nporque vem para julgar a terra inteira.\nGovernará o mundo todo com justiça, *\ne os povos julgará com lealdade.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Jo 1,1-18",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo João 1,1-18",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. A palavra se fez carne, entre nós ela habitou;\ne todos os que a acolheram, de Deus filhos se tornaram.",
+      "texto": "No princípio era a Palavra,\ne a Palavra estava com Deus;\ne a Palavra era Deus.\n\nNo princípio estava ela com Deus.\n\nTudo foi feito por ela\ne sem ela nada se fez de tudo que foi feito.\n\nNela estava a vida,\ne a vida era a luz dos homens.\n\nE a luz brilha nas trevas,\ne as trevas não conseguiram dominá-la.\n\nSurgiu um homem enviado por Deus;\nSeu nome era João.\n\nEle veio como testemunha,\npara dar testemunho da luz,\npara que todos chegassem à fé por meio dele.\n\nEle não era a luz,\nmas veio para dar testemunho da luz:\n\ndaquele que era a luz de verdade,\nque, vindo ao mundo,\nilumina todo ser humano.\n\nA Palavra estava no mundo\n- e o mundo foi feito por meio dela -\nmas o mundo não quis conhecê-la.\n\nVeio para o que era seu,\ne os seus não a acolheram.\n\nMas, a todos que a receberam,\ndeu-lhes capacidade de se tornarem filhos de Deus\nisto é, aos que acreditam em seu nome,\n\npois estes não nasceram do sangue\nnem da vontade da carne\nnem da vontade do varão,\nmas de Deus mesmo.\n\nE a Palavra se fez carne\ne habitou entre nós.\nE nós contemplamos a sua glória,\nglória que recebe do Pai como filho unigênito,\ncheio de graça e de verdade.\n\nDele, João dá testemunho, clamando:\n\"Este é aquele de quem eu disse:\n'O que vem depois de mim\npassou à minha frente,\nporque ele existia antes de mim' \".\n\nDe sua plenitude\ntodos nós recebemos graça por graça.\n\nPois por meio de Moisés foi dada a Lei,\nmas a graça e a verdade\nnos chegaram através de Jesus Cristo.\n\nA Deus, ninguém jamais viu.\nMas o Unigênito de Deus,\nque está na intimidade do Pai,\nele no-lo deu a conhecer.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "BHJSKQW0AnA",
+    "salmo_video_titulo": "Salmo 95(96). (31/12/2026) O céu se rejubile e exulte a terra!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31.mp3?v=4af72e0641297d57",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=BHJSKQW0AnA",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 38.58,
+      "evangelho": 77.39
+    },
+    "liturgia_audio_hash": "4af72e0641297d57",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31-homilia.mp3?v=5ca3bf6ae175f1e3",
+    "homilia_audio_hash": "5ca3bf6ae175f1e3",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31.mp3?v=4af72e0641297d57",
+        "hash": "4af72e0641297d57",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 38.58,
+          "evangelho": 77.39
+        }
+      },
+      "pm_alex": {
+        "hash": "fcd2ecf2a5125556",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 38.56,
+          "evangelho": 77.41
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31-pm_alex.mp3?v=fcd2ecf2a5125556"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31-homilia.mp3?v=5ca3bf6ae175f1e3",
+        "hash": "5ca3bf6ae175f1e3"
+      },
+      "pm_alex": {
+        "hash": "c75648c1b498cb88",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31-homilia-pm_alex.mp3?v=c75648c1b498cb88"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "(...) O prólogo do quarto Evangelho também é um hino e tem como protagonista o Verbo de Deus. O “verbo” é uma palavra que age. Esta é uma caraterística da Palavra de Deus: nunca é ineficaz. Olhando bem, muitas das nossas palavras também produzem efeitos, por vezes indesejados. Sim, as palavras agem. Mas eis a surpresa que a liturgia do Natal coloca diante de nós: o Verbo de Deus aparece e não sabe falar, vem até nós como um recém-nascido que apenas chora e dá vagidos. «Fez-se carne» (cf. Jo 1, 14) e, embora crescerá e um dia aprenderá a língua do seu povo, agora fala apenas a sua presença simples e frágil. (...) «Veio para o que era seu, e os seus não o receberam. Mas, a quantos o receberam, aos que nele creem, deu-lhes o poder de se tornarem filhos de Deus» (Jo 1, 11-12).\n\nEis a forma paradoxal segundo a qual a paz já está entre nós: o dom de Deus envolve-nos, procura acolhimento e mobiliza a dedicação. Surpreende-nos porque se expõe à rejeição, encanta-nos porque nos arranca da indiferença. (...) Quando a fraqueza dos outros penetra o nosso coração, quando a dor alheia despedaça as nossas certezas graníticas, então já começa a paz. A paz de Deus nasce de um choro de criança acolhido, de um pranto ouvido: nasce entre ruínas que invocam solidariedades renovadas, nasce de sonhos e visões que, como profecias, invertem o curso da história. Sim, tudo isso existe, porque Jesus é o Logos, o sentido a partir do qual tudo tomou forma. «Por Ele é que tudo começou a existir; e sem Ele nada veio à existência» (Jo 1, 3).\n\n( Papa Leão XIV, Homilia de 25 de dezembro de 2025 )",
+      "resumo": "(...) O prólogo do quarto Evangelho também é um hino e tem como protagonista o Verbo de Deus. O “verbo” é uma palavra que age. Esta é uma caraterística da Palavra de Deus: nunca é ineficaz. Olhando bem, muitas das nossas palavras também produzem efeitos, por vezes indesejados.…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/31.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Silvestre I, papa",
+      "resumo": "O Papa Silvestre I governou a Igreja com sabedoria, por vinte anos, no tempo em que o imperador Constantino construía as primeiras Basílicas romanas e o Concílio de Niceia aclamava Cristo, Filho de Deus. Faleceu em 31 de dezembro de 335 e foi sepultado no cemitério de Santa Priscila, em Roma.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/31/s--silvestre-i--papa.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Melânia, matrona romana",
+      "resumo": "Melânia, a Jovem, para não confundir com o nome da sua avó, pertencia à nobre “gens Valéria”. Com o marido, Piniano, mudou-se para Jerusalém e fundou uma espécie de comunidade monacal segundo o estilo das orientais do século V. Faleceu na Cidade Santa, em 440, após ter dado tudo aos pobres.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/12/31.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

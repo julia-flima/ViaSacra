@@ -53,7 +53,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "NXGEthxw40g",
     "salmo_video_titulo": "Salmo 144(145) - 10/12/2026: Misericórdia e piedade é o Senhor! Ele é amor, é paciência, é compaixão",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10.mp3?v=bf696f3469c61088",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -61,59 +60,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=NXGEthxw40g",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "bf696f3469c61088",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 65.38,
-      "evangelho": 111.34
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia.mp3?v=8673799c0b2e1957",
-    "homilia_audio_hash": "8673799c0b2e1957",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10.mp3?v=bf696f3469c61088",
-        "hash": "bf696f3469c61088",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 65.38,
-          "evangelho": 111.34
-        }
-      },
-      "pm_alex": {
-        "hash": "f6d531cb13a6e8d1",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 65.4,
-          "evangelho": 111.49
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-pm_alex.mp3?v=f6d531cb13a6e8d1"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia.mp3?v=8673799c0b2e1957",
-        "hash": "8673799c0b2e1957"
-      },
-      "pm_alex": {
-        "hash": "65ca6235f15945ae",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-10-homilia-pm_alex.mp3?v=65ca6235f15945ae"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
