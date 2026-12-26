@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2026-12-31",
-  "gerado_em": "2026-12-25T07:11:39-03:00",
+  "gerado_em": "2026-12-26T06:42:07-03:00",
   "calendario": {
     "data": "2026-12-31",
     "dia_semana": "Quinta-feira",
@@ -74,12 +74,12 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "4af72e0641297d57",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 38.58,
       "evangelho": 77.39
     },
-    "liturgia_audio_hash": "4af72e0641297d57",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-31-homilia.mp3?v=5ca3bf6ae175f1e3",
     "homilia_audio_hash": "5ca3bf6ae175f1e3",
     "liturgia_vozes": {

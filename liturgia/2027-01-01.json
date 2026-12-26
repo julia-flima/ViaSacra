@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "data": "2027-01-01",
+  "gerado_em": "2026-12-26T06:42:11-03:00",
+  "calendario": {
+    "data": "2027-01-01",
+    "dia_semana": "Sexta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Santa Maria, Mãe de Deus, Solenidade",
+    "grau": "solenidade",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "Nm 6,22-27",
+      "introducao": "Leitura do Livro dos Números 6,22-27",
+      "aclamacao": null,
+      "texto": "O Senhor falou a Moisés, dizendo:\n\n\"Fala a Aarão e a seus filhos:\nAo abençoar os filhos de Israel, dizei-lhes:\n\nO Senhor te abençoe e te guarde!\n\n'O Senhor faça brilhar sobre ti a sua face,\ne se compadeça de ti!\n\nO Senhor volte para ti o seu rosto\ne te dê a paz!'\n\nAssim invocarão o meu nome sobre os filhos de Israel,\ne eu os abençoarei\".",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 66(67),2-3.5.6.8",
+      "refrao": "Que Deus nos dê a sua graça e sua bênção.",
+      "estrofes": [
+        "Que Deus nos dê a sua graça e sua bênção, *\ne sua face resplandeça sobre nós!",
+        "Que na terra se conheça o seu caminho *\ne a sua salvação por entre os povos.",
+        "Exulte de alegria a terra inteira, *\npois julgais o universo com justiça;\nos povos governais com retidão, *\ne guiais, em toda a terra, as nações.",
+        "Que as nações vos glorifiquem, ó Senhor, *\nque todas as nações vos glorifiquem!",
+        "Que o Senhor e nosso Deus nos abençoe, *\ne o respeitem os confins de toda a terra!"
+      ],
+      "texto": "Que Deus nos dê a sua graça e sua bênção, *\ne sua face resplandeça sobre nós!\n\nQue na terra se conheça o seu caminho *\ne a sua salvação por entre os povos.\n\nExulte de alegria a terra inteira, *\npois julgais o universo com justiça;\nos povos governais com retidão, *\ne guiais, em toda a terra, as nações.\n\nQue as nações vos glorifiquem, ó Senhor, *\nque todas as nações vos glorifiquem!\n\nQue o Senhor e nosso Deus nos abençoe, *\ne o respeitem os confins de toda a terra!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": {
+      "referencia": "Gl 4,4-7",
+      "introducao": "Leitura da Carta de São Paulo aos Gálatas 4,4-7",
+      "aclamacao": null,
+      "texto": "Irmãos:\n\nQuando se completou o tempo previsto,\nDeus enviou o seu Filho, nascido de uma mulher,\nnascido sujeito à Lei,\n\na fim de resgatar os que eram sujeitos à Lei\ne para que todos recebêssemos a filiação adotiva.\n\nE porque sois filhos,\nDeus enviou aos nossos corações o Espírito do seu Filho,\nque clama: Abá - ó Pai!\n\nAssim já não és mais escravo, mas filho;\ne se és filho, és também herdeiro:\ntudo isso, por graça de Deus.",
+      "fonte": "CNBB"
+    },
+    "evangelho": {
+      "referencia": "Lc 2,16-21",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 2,16-21",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. De muitos modos, Deus outrora\nnos falou pelos profetas;\nnestes tempos derradeiros, nos falou pelo seu Filho.",
+      "texto": "Naquele tempo,\n\nos pastores foram às pressas a Belém\ne encontraram Maria e José,\ne o recém-nascido, deitado na manjedoura.\n\nTendo-o visto, contaram o que lhes fora dito\nsobre o menino.\n\nE todos os que ouviram os pastores\nficaram maravilhados com aquilo que contavam.\n\nQuanto a Maria, guardava todos estes fatos\ne meditava sobre eles em seu coração.\n\nOs pastores voltaram, glorificando e louvando a Deus\npor tudo que tinham visto e ouvido,\nconforme lhes tinha sido dito.\n\nQuando se completaram os oito dias\npara a circuncisão do menino,\nderam-lhe o nome de Jesus,\ncomo fora chamado pelo anjo antes de ser concebido.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "vOWrTrvG0NE",
+    "salmo_video_titulo": "(01/01/2027) Salmo 66(67) Que Deus nos dê a sua graça e sua bênção.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01.mp3?v=5b35185ff26b0538",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=vOWrTrvG0NE",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 26.43,
+      "segunda_leitura": 67.05,
+      "evangelho": 95.3
+    },
+    "liturgia_audio_hash": "5b35185ff26b0538",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01-homilia.mp3?v=6f30d05d41f8c10d",
+    "homilia_audio_hash": "6f30d05d41f8c10d",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01.mp3?v=5b35185ff26b0538",
+        "hash": "5b35185ff26b0538",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 26.43,
+          "segunda_leitura": 67.05,
+          "evangelho": 95.3
+        }
+      },
+      "pm_alex": {
+        "hash": "a65d04213a84744e",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 26.39,
+          "segunda_leitura": 67.1,
+          "evangelho": 95.6
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01-pm_alex.mp3?v=a65d04213a84744e"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01-homilia.mp3?v=6f30d05d41f8c10d",
+        "hash": "6f30d05d41f8c10d"
+      },
+      "pm_alex": {
+        "hash": "d3f0d6a299180c86",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-01-homilia-pm_alex.mp3?v=d3f0d6a299180c86"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "A festa do Natal dirige hoje o nosso olhar para Maria, que foi a primeira a sentir bater o coração de Cristo. No silêncio do seu ventre virginal, o Verbo da vida anuncia-se como um pulsar de graça. Desde sempre, Deus, criador bondoso, conhece o coração de Maria e o nosso coração. Fazendo-se homem, Ele revela-nos o seu. Por isso, o coração de Jesus bate por cada homem e cada mulher: por quem está preparado para o acolher, como os pastores, e por quem não o deseja, como Herodes. O seu coração não é indiferente àqueles que não têm coração para o próximo: pulsa pelos justos, para que perseverem na sua dedicação, e pelos injustos, para que mudem de vida e encontrem paz.\n\nO Salvador vem ao mundo nascendo de uma mulher: paremos para adorar este acontecimento, que resplandece em Maria Santíssima e se reflete em cada nascituro, revelando a imagem divina impressa no nosso corpo. Neste Dia, rezemos todos juntos pela paz. Em primeiro lugar, pela paz entre as nações ensanguentadas por conflitos e miséria, mas também pela paz nos nossos lares, nas famílias feridas pela violência e pela dor. Certos de que Cristo, nossa esperança, é o sol da justiça que jamais se põe, peçamos com confiança a intercessão de Maria, Mãe de Deus e Mãe da Igreja.\n\n( Papa Leão XIV, Angelus de 1º de janeiro de 2026 )",
+      "resumo": "A festa do Natal dirige hoje o nosso olhar para Maria, que foi a primeira a sentir bater o coração de Cristo. No silêncio do seu ventre virginal, o Verbo da vida anuncia-se como um pulsar de graça. Desde sempre, Deus, criador bondoso, conhece o coração de Maria e o nosso…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/01.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Vicente Maria Strámbi, bispo passionista",
+      "resumo": "Natural de Civitavecchia (1745-1824), Vicente tornou-se sacerdote, contra a vontade do pai. Este grande pregador foi nomeado Bispo de Macerata, onde cuidou da formação dos seminaristas e ajudou os pobres. Renunciando a jurar fidelidade a Napoleão, o Papa o convocou a Roma como seu Conselheiro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/01.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "Santa Maria, Mãe de Deus",
+      "resumo": "O Concílio de Éfeso, em 431, ratificou uma verdade tão querida pelo povo cristão: Maria é a verdadeira Mãe de Cristo; Cristo é verdadeiro Deus e verdadeiro Homem, uma só Pessoa, com duas naturezas, sem nenhuma confusão, mudança e divisão. Assim, foi confirmada também a maternidade divina de Maria.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/01.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
