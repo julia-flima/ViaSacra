@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "data": "2027-01-02",
+  "gerado_em": "2026-12-27T07:01:53-03:00",
+  "calendario": {
+    "data": "2027-01-02",
+    "dia_semana": "Sábado",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gozosos",
+    "cor_origem": "cnbb"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 2,22-28",
+      "introducao": "Leitura da Primeira Carta de São João 2,22-28",
+      "aclamacao": null,
+      "texto": "Caríssimos,\n\nquem é mentiroso,\nsenão aquele que nega que Jesus é o Cristo?\nO Anticristo é aquele que nega o Pai e o Filho.\n\nTodo aquele que nega o Filho,\ntambém não possui o Pai.\nQuem confessa o Filho,\npossui também o Pai.\n\nPermaneça dentro de vós\naquilo que ouvistes desde o princípio.\nSe o que ouvistes desde o princípio permanecer em vós,\npermanecereis com o Filho e com o Pai.\n\nE esta é a promessa que ele nos fez:\na vida eterna.\n\nEscrevo isto\na respeito dos que procuram desencaminhar-vos.\n\nQuanto a vós mesmos,\na unção que recebestes da parte de Jesus\npermanece convosco,\ne não tendes necessidade de que alguém vos ensine.\nA sua unção vos ensina tudo,\ne ela é verdadeira e não mentirosa.\nPor isso, conforme a unção de Jesus vos ensinou,\npermanecei nele.\n\nEntão, agora, filhinhos, permanecei nele.\nAssim poderemos ter plena confiança,\nquando ele se manifestar,\ne não seremos vergonhosamente afastados dele,\nquando da sua vinda.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 97(98),1.2-3ab.3cd-4",
+      "refrao": "Os confins do universo contemplaram\na salvação do nosso Deus.",
+      "estrofes": [
+        "Cantai ao Senhor Deus um canto novo,*\nporque ele fez prodígios!\nSua mão e o seu braço forte e santo*\nalcançaram-lhe a vitória.",
+        "O Senhor fez conhecer a salvação,*\ne às nações, sua justiça;",
+        "recordou o seu amor sempre fiel*\npela casa de Israel.",
+        "Os confins do universo contemplaram*\na salvação do nosso Deus.",
+        "Aclamai o Senhor Deus, ó terra inteira,*\nalegrai-vos e exultai!"
+      ],
+      "texto": "Cantai ao Senhor Deus um canto novo,*\nporque ele fez prodígios!\nSua mão e o seu braço forte e santo*\nalcançaram-lhe a vitória.\n\nO Senhor fez conhecer a salvação,*\ne às nações, sua justiça;\n\nrecordou o seu amor sempre fiel*\npela casa de Israel.\n\nOs confins do universo contemplaram*\na salvação do nosso Deus.\n\nAclamai o Senhor Deus, ó terra inteira,*\nalegrai-vos e exultai!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Jo 1,19-28",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo João 1,19-28",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Depois de ter falado, no passado,\naos nossos pais pelos profetas muitas vezes,\nem nossos dias Deus falou-nos por seu Filho.",
+      "texto": "Este foi o testemunho de João,\nquando os judeus enviaram de Jerusalém\nsacerdotes e levitas para perguntar:\n\"Quem és tu?\"\n\nJoão confessou e não negou.\nConfessou: \"Eu não sou o Messias\".\n\nEles perguntaram:\n\"Quem és, então? És tu Elias?\"\nJoão respondeu: \"Não sou\".\nEles perguntaram: \"És o Profeta?\"\nEle respondeu: \"Não\".\n\nPerguntaram então: \"Quem és, afinal?\nTemos que levar uma resposta\npara aqueles que nos enviaram.\nO que dizes de ti mesmo?\"\n\nJoão declarou:\n\"Eu sou a voz que grita no deserto:\n'Aplainai o caminho do Senhor'\n- conforme disse o profeta Isaías\".\n\nOra, os que tinham sido enviados\npertenciam aos fariseus\n\ne perguntaram:\n\"Por que então andas batizando,\nse não és o Messias, nem Elias, nem o Profeta?\"\n\nJoão respondeu:\n\"Eu batizo com água;\nmas no meio de vós está aquele que vós não conheceis,\n\ne que vem depois de mim.\nEu não mereço desamarrar a correia de suas sandálias\".\n\nIsso aconteceu em Betânia além do Jordão,\nonde João estava batizando.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "nbpUel4vwQw",
+    "salmo_video_titulo": "(02/01/2027) Salmo 97(98) Os confins do universo contemplarama salvação do nosso Deus.",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02.mp3?v=e96cb64e7b0cb9db",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=nbpUel4vwQw",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 61.09,
+      "evangelho": 104.24
+    },
+    "liturgia_audio_hash": "e96cb64e7b0cb9db",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02-homilia.mp3?v=2e145bdf0828e0be",
+    "homilia_audio_hash": "2e145bdf0828e0be",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02.mp3?v=e96cb64e7b0cb9db",
+        "hash": "e96cb64e7b0cb9db",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 61.09,
+          "evangelho": 104.24
+        }
+      },
+      "pm_alex": {
+        "hash": "445ea4553bb57134",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 61.35,
+          "evangelho": 104.66
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02-pm_alex.mp3?v=445ea4553bb57134"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02-homilia.mp3?v=2e145bdf0828e0be",
+        "hash": "2e145bdf0828e0be"
+      },
+      "pm_alex": {
+        "hash": "916ad69f35f15258",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-02-homilia-pm_alex.mp3?v=916ad69f35f15258"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "O Batista é certamente um homem extraordinário. (...) Pessoas como ele, íntegras, livres e corajosas, são figuras luminosas e fascinantes: inspiram-nos a sair da mediocridade e a ser, por nossa vez, modelos de vida boa para os outros. O Senhor envia homens e mulheres assim em todas as épocas. Sabemos reconhecê-los? Procuramos aprender com o seu testemunho, pondo-nos até em questão? Ou deixamo-nos encantar por personagens da moda? E assumimos atitudes superficiais. João, pelo contrário, é luminoso na medida em que dá testemunho da luz. Mas qual é a sua luz? Ele próprio nos responde, quando diz claramente às multidões, que se aglomeravam para o ouvir, que ele não é a luz, que não é o Messias (cf. vv. 19-20).\n\nA luz é Jesus, o Cordeiro de Deus, “Deus que salva”. Só ele redime, liberta, cura e ilumina. Por isso, João é uma “voz” que acompanha os irmãos à Palavra; ele serve, sem procurar honras nem protagonismo: é uma lâmpada, enquanto a luz é Cristo vivo (cf. vv. 26-27; Jo 5, 35). Irmãos e irmãs, o exemplo de João Batista ensina-nos pelo menos duas coisas. Primeiro, que não nos podemos salvar sozinhos: só em Deus encontramos a luz da vida. E, em segundo lugar, que cada um de nós, com o serviço, a coerência, a humildade, com o testemunho de vida - e sempre com a graça de Deus - pode ser uma lâmpada que brilha e ajuda os outros a encontrar o caminho do encontro com Jesus.\n\n( Papa Francisco, Angelus de 17 de dezembro de 2023 )",
+      "resumo": "O Batista é certamente um homem extraordinário. (...) Pessoas como ele, íntegras, livres e corajosas, são figuras luminosas e fascinantes: inspiram-nos a sair da mediocridade e a ser, por nossa vez, modelos de vida boa para os outros. O Senhor envia homens e mulheres assim em…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/02.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      },
+      {
+        "autor": "São Leão Magno",
+        "obra": "Sermão 21 (no Natal do Senhor), 3",
+        "texto": "Reconhece, ó cristão, a tua dignidade. Tornado participante da natureza divina, não voltes à antiga vileza por uma conduta indigna. Lembra-te de que Cabeça e de que Corpo és membro.",
+        "url": "https://www.newadvent.org/fathers/360321.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 21) para fins devocionais — domínio público."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "SS. Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja",
+      "resumo": "São Basílio Magno e São Gregório de Nazianzeno viveram interligados por uma profunda amizade, tanto que são festejados pela Igreja no mesmo dia 2 de janeiro.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/02/ss--basilio-magno-e-gregorio-nazianzeno--bispos-e-doutores-da-ig.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
