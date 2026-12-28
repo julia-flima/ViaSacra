@@ -58,7 +58,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "DvmtNwJqKME",
     "salmo_video_titulo": "Salmo (Lc 1) - 13/12/2026: A minha alma se alegra no meu Deus.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13.mp3?v=1a8b4b62a8ca829f",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -66,62 +65,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=DvmtNwJqKME",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "1a8b4b62a8ca829f",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 42.52,
-      "segunda_leitura": 77.88,
-      "evangelho": 113.33
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia.mp3?v=c4fef68a6838c455",
-    "homilia_audio_hash": "c4fef68a6838c455",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13.mp3?v=1a8b4b62a8ca829f",
-        "hash": "1a8b4b62a8ca829f",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 42.52,
-          "segunda_leitura": 77.88,
-          "evangelho": 113.33
-        }
-      },
-      "pm_alex": {
-        "hash": "547c121dd99ada14",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 42.8,
-          "segunda_leitura": 78.29,
-          "evangelho": 114.02
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-pm_alex.mp3?v=547c121dd99ada14"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia.mp3?v=c4fef68a6838c455",
-        "hash": "c4fef68a6838c455"
-      },
-      "pm_alex": {
-        "hash": "a1907158eb02c5c8",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-13-homilia-pm_alex.mp3?v=a1907158eb02c5c8"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
