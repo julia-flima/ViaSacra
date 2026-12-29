@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2027-01-03",
-  "gerado_em": "2026-12-28T08:09:51-03:00",
+  "gerado_em": "2026-12-29T07:44:12-03:00",
   "calendario": {
     "data": "2027-01-03",
     "dia_semana": "Domingo",
@@ -83,13 +83,13 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "a968dcd3fb108732",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 50.42,
       "segunda_leitura": 115.78,
       "evangelho": 147.71
     },
-    "liturgia_audio_hash": "a968dcd3fb108732",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-03-homilia.mp3?v=f6429a73f1abca6c",
     "homilia_audio_hash": "f6429a73f1abca6c",
     "liturgia_vozes": {
