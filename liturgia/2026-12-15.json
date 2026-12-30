@@ -54,7 +54,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "OkMopjKI3U8",
     "salmo_video_titulo": "Salmo 33(34) - 15/12/2026: Este infeliz gritou a Deus e foi ouvido.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15.mp3?v=751082fd3720d079",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -62,59 +61,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=OkMopjKI3U8",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "751082fd3720d079",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 59.9,
-      "evangelho": 115.96
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15-homilia.mp3?v=40b9973cfdbf52f0",
-    "homilia_audio_hash": "40b9973cfdbf52f0",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15.mp3?v=751082fd3720d079",
-        "hash": "751082fd3720d079",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 59.9,
-          "evangelho": 115.96
-        }
-      },
-      "pm_alex": {
-        "hash": "bda395e54e12a906",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 59.81,
-          "evangelho": 116.53
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15-pm_alex.mp3?v=bda395e54e12a906"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15-homilia.mp3?v=40b9973cfdbf52f0",
-        "hash": "40b9973cfdbf52f0"
-      },
-      "pm_alex": {
-        "hash": "832190a13df4adeb",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-15-homilia-pm_alex.mp3?v=832190a13df4adeb"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {
