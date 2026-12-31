@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "data": "2027-01-06",
+  "gerado_em": "2026-12-31T07:32:08-03:00",
+  "calendario": {
+    "data": "2027-01-06",
+    "dia_semana": "Quarta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Tempo do Natal depois da Epifania",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "gloriosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 4,11-18",
+      "introducao": "Leitura da Primeira Carta de São João 4,11-18",
+      "aclamacao": null,
+      "texto": "Caríssimos, se Deus nos amou assim,\nnós também devemos amar-nos uns aos outros.\n\nNinguém jamais viu a Deus.\nSe nos amamos uns aos outros,\nDeus permanece conosco\ne seu amor é plenamente realizado entre nós.\n\nA prova de que permanecemos com ele,\ne ele conosco,\né que ele nos deu o seu Espírito.\n\nE nós vimos, e damos testemunho,\nque o Pai enviou o seu Filho\ncomo Salvador do mundo.\nTodo aquele que proclama\n\nque Jesus é o Filho de Deus,\nDeus permanece com ele,\ne ele com Deus.\n\nE nós conhecemos o amor que Deus tem para conosco,\ne acreditamos nele.\nDeus é amor:\nquem permanece no amor,\npermanece com Deus,\ne Deus permanece com ele.\n\nNisto se realiza plenamente o seu amor para conosco:\nem nós termos plena confiança no dia do julgamento,\nporque, tal como Jesus, nós somos neste mundo.\n\nNo amor não há temor.\nAo contrário, o perfeito amor lança fora o temor,\npois o temor implica castigo,\ne aquele que teme não chegou à perfeição do amor.\nPalavra do Senhor.\n\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 71(72),1-2.10-11.12-13",
+      "refrao": "As nações de toda a terra, hão de adorar-vos, ó Senhor!",
+      "estrofes": [
+        "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!",
+        "Com justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.",
+        "Os reis de Társis e das ilhas hão de vir *\ne oferecer-lhes seus presentes e seus dons;\ne também os reis de Seba e de Sabá *\nhão de trazer-lhe oferendas e tributos.",
+        "Os reis de toda a terra hão de adorá-lo, *\ne todas as nações hão de servi-lo.",
+        "Libertará o indigente que suplica, *\ne o pobre ao qual ninguém quer ajudar.",
+        "Terá pena do indigente e do infeliz, *\ne a vida dos humildes salvará."
+      ],
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!\n\nCom justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.\n\nOs reis de Társis e das ilhas hão de vir *\ne oferecer-lhes seus presentes e seus dons;\ne também os reis de Seba e de Sabá *\nhão de trazer-lhe oferendas e tributos.\n\nOs reis de toda a terra hão de adorá-lo, *\ne todas as nações hão de servi-lo.\n\nLibertará o indigente que suplica, *\ne o pobre ao qual ninguém quer ajudar.\n\nTerá pena do indigente e do infeliz, *\ne a vida dos humildes salvará.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Mc 6,45-52",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Marcos 6,45-52",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Louvai o Senhor Jesus, todos os povos, aceito pela fé no mundo inteiro!",
+      "texto": "Depois de saciar os cinco mil homens,\n\nJesus obrigou os discípulos a entrarem na barca\ne irem na frente para Betsaida, na outra margem,\nenquanto ele despedia a multidão.\n\nLogo depois de se despedir deles,\nsubiu ao monte para rezar.\n\nAo anoitecer, a barca estava no meio do mar\ne Jesus sozinho em terra.\n\nEle viu os discípulos cansados de remar,\nporque o vento era contrário.\nEntão, pelas três da madrugada,\nJesus foi até eles andando sobre as águas,\ne queria passar na frente deles.\n\nQuando os discípulos o viram andando sobre o mar,\npensaram que era um fantasma\ne começaram a gritar.\n\nCom efeito, todos o tinham visto\ne ficaram assustados.\nMas Jesus logo falou:\n\"Coragem, sou eu! Não tenhais medo!\"\n\nEntão subiu com eles na barca.\nE o vento cessou.\nMas os discípulos ficaram ainda mais espantados,\n\nporque não tinham compreendido nada\na respeito dos pães.\nO coração deles estava endurecido.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "a-oUkTyszPk",
+    "salmo_video_titulo": "(05/01/2027) Salmo 71(72) Os reis de toda a terra, hão de adorar-vos, ó Senhor!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06.mp3?v=d76eeef9dbc42b4c",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=a-oUkTyszPk",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 59.94,
+      "evangelho": 110.93
+    },
+    "liturgia_audio_hash": "d76eeef9dbc42b4c",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06-homilia.mp3?v=bd503d4e5867786b",
+    "homilia_audio_hash": "bd503d4e5867786b",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06.mp3?v=d76eeef9dbc42b4c",
+        "hash": "d76eeef9dbc42b4c",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.94,
+          "evangelho": 110.93
+        }
+      },
+      "pm_alex": {
+        "hash": "c657a8e2122bf991",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 60.09,
+          "evangelho": 111.51
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06-pm_alex.mp3?v=c657a8e2122bf991"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06-homilia.mp3?v=bd503d4e5867786b",
+        "hash": "bd503d4e5867786b"
+      },
+      "pm_alex": {
+        "hash": "fd64f65f940b130a",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-06-homilia-pm_alex.mp3?v=fd64f65f940b130a"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "A solenidade da Epifania, já no seu nome, sugere-nos o que torna possível a alegria, mesmo em tempos difíceis. Na verdade, como é sabido, a palavra “epifania” significa “manifestação”, e a nossa alegria nasce de um Mistério que já não está oculto. A vida de Deus revelou-se: muitas vezes e de muitos modos, mas com clareza definitiva em Jesus; por isso agora sabemos que, mesmo entre muitas tribulações, podemos ter esperança. “Deus salva”: não tem outras intenções, nem tem um outro nome. Provém de Deus e é epifania de Deus apenas aquilo que liberta e salva. Ajoelhar-se como os Magos diante do Menino de Belém significa, também para nós, confessar que encontrámos a verdadeira humanidade, na qual resplandece a glória de Deus.\n\nEm Jesus apareceu a verdadeira vida, o homem vivente, ou seja, aquele não existir só para si mesmos, mas abertos e em comunhão (...) Nos presentes dos Magos vemos, então, o que cada um de nós pode pôr em comum, o que já não pode guardar para si, mas partilhar, para que Jesus cresça no meio de nós. Que o seu Reino cresça, que as suas palavras se realizem em nós, que os desconhecidos e os adversários se tornem irmãos e irmãs, que em vez das desigualdades haja equidade, que em vez da indústria da guerra se afirme o artesanato da paz. Como tecelões de esperança, caminhemos rumo ao futuro por outro caminho (cf. Mt 2, 12).\n\n( Papa Leão XIV, Angelus de 6 de janeiro de 2026 )",
+      "resumo": "A solenidade da Epifania, já no seu nome, sugere-nos o que torna possível a alegria, mesmo em tempos difíceis. Na verdade, como é sabido, a palavra “epifania” significa “manifestação”, e a nossa alegria nasce de um Mistério que já não está oculto. A vida de Deus revelou-se:…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/06.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "São João Crisóstomo",
+        "obra": "Homilias sobre o Evangelho de São Mateus, 50, 3-4",
+        "texto": "Queres honrar o Corpo de Cristo? Não o desprezes quando está nu. Não o honres aqui no templo com vestes de seda, enquanto lá fora o abandonas ao frio e à nudez. Aquele que disse «Isto é o meu corpo» disse também «Tive fome e não me destes de comer». De que serve a mesa de Cristo carregada de taças de ouro, se Ele mesmo morre de fome? Sacia primeiro o faminto, e depois, com o que sobrar, adorna também o seu altar.",
+        "url": "https://www.newadvent.org/fathers/200150.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do grego, a partir da edição de domínio público, para fins devocionais."
+      },
+      {
+        "autor": "São João Crisóstomo",
+        "obra": "Homilias sobre o Evangelho de São Mateus, 19, 4 (o Pai-Nosso)",
+        "texto": "Ele nos ensina a fazer a oração em comum, também em favor dos irmãos. Pois não disse «Pai meu, que estás nos céus», mas «Pai nosso», para que a nossa súplica se estenda a todo o corpo e jamais busquemos apenas o nosso próprio interesse, mas o do próximo.",
+        "url": "https://www.newadvent.org/fathers/200119.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do grego, a partir da edição de domínio público, para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Carlos de Sezze, religioso franciscano",
+      "resumo": "Carlos nasceu em Sezze (Latina), em 1613, filho de camponeses. Entrou para a Ordem dos Frades Menores, onde foi cozinheiro, porteiro, esmoleiro. Apesar de pouco estudo, recebeu o dom da ciência. Foi convocado por Papas como Conselheiro. Foi sempre humilde, contemplativo e caridoso.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/06.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Rafaela do Sagrado Coração, virgem, fundadora das Escravas do S. Coração de Jesus",
+      "resumo": "Rafaela, espanhola (1850-1925), fundou uma Congregação dedicada à adoração Eucarística perpétua e ao apostolado. Incompreendida pelas coirmãs, demitiu-se de Superiora desempenhando, com grande mansidão, os serviços mais humildes como simples Irmã, aceitando tudo “como se viesse das mãos de Deus”.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/06.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}

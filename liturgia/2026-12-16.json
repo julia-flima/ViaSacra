@@ -53,7 +53,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "I230MnuxHMA",
     "salmo_video_titulo": "Salmo 84(85) - 16/12/2026: Que os céus lá do alto derramem o orvalho, que chova das nuvens...",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16.mp3?v=a4a6a0cde1adf8c7",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -61,59 +60,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=I230MnuxHMA",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "a4a6a0cde1adf8c7",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 65.96,
-      "evangelho": 129.23
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia.mp3?v=dc9bb790196efaf7",
-    "homilia_audio_hash": "dc9bb790196efaf7",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16.mp3?v=a4a6a0cde1adf8c7",
-        "hash": "a4a6a0cde1adf8c7",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 65.96,
-          "evangelho": 129.23
-        }
-      },
-      "pm_alex": {
-        "hash": "8af0096d35b24a4b",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 66.04,
-          "evangelho": 129.31
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-pm_alex.mp3?v=8af0096d35b24a4b"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia.mp3?v=dc9bb790196efaf7",
-        "hash": "dc9bb790196efaf7"
-      },
-      "pm_alex": {
-        "hash": "23a693dad8fd8654",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-16-homilia-pm_alex.mp3?v=23a693dad8fd8654"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "data": "2027-01-05",
-  "gerado_em": "2026-12-30T07:32:07-03:00",
+  "gerado_em": "2026-12-31T07:32:04-03:00",
   "calendario": {
     "data": "2027-01-05",
     "dia_semana": "Terça-feira",
@@ -50,15 +50,15 @@
   "audio": {
     "salmo_audio_url": null,
     "salmo_cifra_ou_melodia": null,
-    "salmo_video_id": "QTMDuHcgVTI",
-    "salmo_video_titulo": "(03/01/2027) Salmo  71(72)   As nações de toda a terra, hão de adorar-vos, ó Senhor!",
+    "salmo_video_id": "a-oUkTyszPk",
+    "salmo_video_titulo": "(05/01/2027) Salmo 71(72) Os reis de toda a terra, hão de adorar-vos, ó Senhor!",
     "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-05.mp3?v=35bcdb510cabf3c1",
     "creditos": [
       {
         "campo": "salmo_video_id",
         "interprete": "Edgar Borges (Salmos responsoriais)",
         "canal": "Edgar Borges (Salmos responsoriais)",
-        "url_fonte": "https://www.youtube.com/watch?v=QTMDuHcgVTI",
+        "url_fonte": "https://www.youtube.com/watch?v=a-oUkTyszPk",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
       },
       {
@@ -75,12 +75,12 @@
       }
     ],
     "fallback": "tts_local_pt_BR",
+    "liturgia_audio_hash": "35bcdb510cabf3c1",
     "liturgia_audio_marcas": {
       "primeira_leitura": 0.0,
       "salmo": 31.78,
       "evangelho": 77.96
     },
-    "liturgia_audio_hash": "35bcdb510cabf3c1",
     "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-05-homilia.mp3?v=eeb4e7a28472943b",
     "homilia_audio_hash": "eeb4e7a28472943b",
     "liturgia_vozes": {
