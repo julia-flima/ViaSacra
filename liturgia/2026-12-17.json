@@ -53,7 +53,6 @@
     "salmo_cifra_ou_melodia": null,
     "salmo_video_id": "aqeKmp-UYso",
     "salmo_video_titulo": "Salmo 71(72) - 17/12/2026: Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
-    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17.mp3?v=2410a4c77ba4190f",
     "creditos": [
       {
         "campo": "salmo_video_id",
@@ -61,59 +60,9 @@
         "canal": "Salmos para rezar...",
         "url_fonte": "https://www.youtube.com/watch?v=aqeKmp-UYso",
         "licenca": "YouTube Embed Oficial (Termos de Serviço)"
-      },
-      {
-        "campo": "liturgia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
-      },
-      {
-        "campo": "homilia_audio_url",
-        "interprete": "Voz Dora (pf_dora)",
-        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
-        "licenca": "Apache-2.0 (Kokoro-82M)"
       }
     ],
-    "fallback": "tts_local_pt_BR",
-    "liturgia_audio_hash": "2410a4c77ba4190f",
-    "liturgia_audio_marcas": {
-      "primeira_leitura": 0.0,
-      "salmo": 35.39,
-      "evangelho": 100.02
-    },
-    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia.mp3?v=5c5641b7dc5c11af",
-    "homilia_audio_hash": "5c5641b7dc5c11af",
-    "liturgia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17.mp3?v=2410a4c77ba4190f",
-        "hash": "2410a4c77ba4190f",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 35.39,
-          "evangelho": 100.02
-        }
-      },
-      "pm_alex": {
-        "hash": "030755848fe1c686",
-        "marcas": {
-          "primeira_leitura": 0.0,
-          "salmo": 35.18,
-          "evangelho": 100.41
-        },
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-pm_alex.mp3?v=030755848fe1c686"
-      }
-    },
-    "homilia_vozes": {
-      "pf_dora": {
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia.mp3?v=5c5641b7dc5c11af",
-        "hash": "5c5641b7dc5c11af"
-      },
-      "pm_alex": {
-        "hash": "90c1f1c8462c7a81",
-        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2026-12-17-homilia-pm_alex.mp3?v=90c1f1c8462c7a81"
-      }
-    }
+    "fallback": "tts_local_pt_BR"
   },
   "homilias": {
     "vaticano": {

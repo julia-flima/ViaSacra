@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "data": "2027-01-07",
+  "gerado_em": "2027-01-01T07:54:34-03:00",
+  "calendario": {
+    "data": "2027-01-07",
+    "dia_semana": "Quinta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Tempo do Natal depois da Epifania",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "luminosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 4,19-5,4",
+      "introducao": "Leitura da Primeira Carta de São João 4,19-5,4",
+      "aclamacao": null,
+      "texto": "Caríssimos,\n\nquanto a nós, amemos Deus\nporque ele nos amou primeiro.\n\nSe alguém disser:\n\"Amo a Deus\",\nmas entretanto odeia o seu irmão,\né um mentiroso;\npois quem não ama o seu irmão, a quem vê,\nnão poderá amar a Deus, a quem não vê.\n\nE este é o mandamento que dele recebemos:\naquele que ama a Deus,\name também o seu irmão.\n\n5,1\n\nTodo o que crê que Jesus é o Cristo,\nnasceu de Deus,\ne quem ama aquele que gerou alguém,\namará também aquele que dele nasceu.\n\nPodemos saber que amamos os filhos de Deus,\nquando amamos a Deus e guardamos os seus mandamentos.\n\nPois isto é amar a Deus:\nobservar os seus mandamentos.\nE os seus mandamentos não são pesados,\n\npois todo o que nasceu de Deus vence o mundo.\nE esta é a vitória que venceu o mundo: a nossa fé.",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 71(72),1-2.14 e 15bc.17",
+      "refrao": "As nações de toda a terra,\nhão de adorar-vos, ó Senhor!",
+      "estrofes": [
+        "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!",
+        "Com justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.",
+        "Há de livrá-los da violência e opressão, *\npois vale muito o sangue deles a seus olhos!",
+        "Hão de rezar também por ele sem cessar, *\nbendizê-lo e honrá-lo cada dia.",
+        "Seja bendito o seu nome para sempre! *\nE que dure como o sol sua memória!\nTodos os povos serão nele abençoados, *\ntodas as gentes cantarão o seu louvor!"
+      ],
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, *\nvossa justiça ao descendente da realeza!\n\nCom justiça ele governe o vosso povo, *\ncom equidade ele julgue os vossos pobres.\n\nHá de livrá-los da violência e opressão, *\npois vale muito o sangue deles a seus olhos!\n\nHão de rezar também por ele sem cessar, *\nbendizê-lo e honrá-lo cada dia.\n\nSeja bendito o seu nome para sempre! *\nE que dure como o sol sua memória!\nTodos os povos serão nele abençoados, *\ntodas as gentes cantarão o seu louvor!",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 4,14-22a",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 4,14-22a",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. O Espírito do Senhor repousa sobre mim\ne enviou-me a anunciar aos pobres o Evangelho.",
+      "texto": "Naquele tempo,\n\nJesus voltou para a Galileia, com a força do Espírito,\ne sua fama espalhou-se por toda a redondeza.\n\nEle ensinava nas suas sinagogas e todos o elogiavam.\n\nE veio à cidade de Nazaré, onde se tinha criado.\nConforme seu costume, entrou na sinagoga no sábado,\ne levantou-se para fazer a leitura.\n\nDeram-lhe o livro do profeta Isaías.\nAbrindo o livro, Jesus achou a passagem em que está escrito:\n\n\"O Espírito do Senhor está sobre mim,\nporque ele me consagrou com a unção\npara anunciar a Boa-Nova aos pobres;\nenviou-me para proclamar a libertação aos cativos\ne aos cegos a recuperação da vista;\npara libertar os oprimidos\n\ne para proclamar um ano da graça do Senhor\".\n\nDepois fechou o livro,\nentregou-o ao ajudante, e sentou-se.\nTodos os que estavam na sinagoga\ntinham os olhos fixos nele.\n\nEntão começou a dizer-lhes:\n\"Hoje se cumpriu esta passagem da Escritura\nque acabastes de ouvir\".\n\nTodos davam testemunho a seu respeito,\nadmirados com as palavras cheias de encanto\nque saíam da sua boca.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": "a-oUkTyszPk",
+    "salmo_video_titulo": "(05/01/2027) Salmo 71(72) Os reis de toda a terra, hão de adorar-vos, ó Senhor!",
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07.mp3?v=cbaebbeb96d7cc61",
+    "creditos": [
+      {
+        "campo": "salmo_video_id",
+        "interprete": "Edgar Borges (Salmos responsoriais)",
+        "canal": "Edgar Borges (Salmos responsoriais)",
+        "url_fonte": "https://www.youtube.com/watch?v=a-oUkTyszPk",
+        "licenca": "YouTube Embed Oficial (Termos de Serviço)"
+      },
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 48.43,
+      "evangelho": 93.26
+    },
+    "liturgia_audio_hash": "cbaebbeb96d7cc61",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07-homilia.mp3?v=a95da65faaefadef",
+    "homilia_audio_hash": "a95da65faaefadef",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07.mp3?v=cbaebbeb96d7cc61",
+        "hash": "cbaebbeb96d7cc61",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 48.43,
+          "evangelho": 93.26
+        }
+      },
+      "pm_alex": {
+        "hash": "93c888c6e80b6db5",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 48.48,
+          "evangelho": 93.71
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07-pm_alex.mp3?v=93c888c6e80b6db5"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07-homilia.mp3?v=a95da65faaefadef",
+        "hash": "a95da65faaefadef"
+      },
+      "pm_alex": {
+        "hash": "6079a494dadfdcb1",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-07-homilia-pm_alex.mp3?v=6079a494dadfdcb1"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Jesus, «tendo ouvido dizer que João fora preso» (v. 12), começou a sua pregação. Esta ocorre, portanto, num momento que não parece ser o melhor (...) Trata-se de um tempo que recomendaria prudência, mas é precisamente nesta situação obscura que Jesus começa a trazer a luz da boa nova: «Está próximo o Reino do Céu» (v. 17). Também na nossa vida pessoal e eclesial, por vezes devido a resistências interiores ou a circunstâncias que consideramos desfavoráveis, pensamos não ser o momento certo para anunciar o Evangelho (...) quando o Evangelho nos pede o risco da confiança: Deus trabalha em todo o tempo, sendo bom qualquer momento para o Senhor, mesmo se não nos sentimos preparados ou se a situação não parece ser a melhor. O relato evangélico também nos mostra o lugar onde Jesus começa a sua missão pública: Ele, «abandonando Nazaré, foi habitar em Cafarnaúm» (v. 13). (...) O Evangelho diz-nos, desta forma, que o Messias vem de Israel, mas ultrapassa as fronteiras da sua terra para anunciar o Deus que se aproxima de todos, não exclui ninguém e não veio apenas para os puros, antes pelo contrário, envolve-se nas situações e nas relações humanas. Também nós, cristãos, devemos vencer a tentação de nos fecharmos: o Evangelho deve ser anunciado e vivido em todas as circunstâncias e ambientes, para que seja fermento de fraternidade e paz entre as pessoas, as culturas, as religiões e os povos.\n\n( Papa Leão XIV, Angelus de 25 de janeiro de 2026 )",
+      "resumo": "Jesus, «tendo ouvido dizer que João fora preso» (v. 12), começou a sua pregação. Esta ocorre, portanto, num momento que não parece ser o melhor (...) Trata-se de um tempo que recomendaria prudência, mas é precisamente nesta situação obscura que Jesus começa a trazer a luz da boa…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/07.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "São Jerônimo",
+        "obra": "Comentário ao Profeta Isaías, Prólogo",
+        "texto": "Ignorar as Escrituras é ignorar o próprio Cristo. Aproxima-te da Palavra com humildade e oração, para que o mesmo Espírito que a inspirou abra o teu coração para a compreender.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Commentarii in Isaiam) — domínio público."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Raimundo de Penhaforte, presbítero dominicano, co-fundador dos Mercedários",
+      "resumo": "Raimundo de Peñafort, sacerdote da Ordem dos Pregadores, foi um profundo conhecedor de Direito Canônico. Por isso, foi declarado Protetor dos Juristas. Dedicou-se à formação dos missionários e como Mestre Geral dos Dominicanos, visitou os numerosos conventos da Ordem, percorrendo a pé a Europa.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/07/s--raimundo-de-penhaforte--presbitero-dominicano--co-fundador-do.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Luciano, sacerdote de Antioquia, mártir",
+      "resumo": "Luciano, sacerdote erudito e austero de Antioquia da Síria, foi um exegeta rigoroso do Antigo e do Novo Testamento. Morreu como mártir na Nicomédia, em 7 de janeiro de 312, durante a perseguição do imperador romano Maximino Trácio. Outro imperador, Constantino, foi batizado perto da sua sepultura.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/07.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "São Polieuto, mártir",
+      "resumo": "Na época das perseguições de Décio, em Melitene, Armênia, o soldado Polieuto foi intimado a oferecer sacrifícios aos deuses: a sua rejeição custou-lhe o martírio, em cujo sangue foi batizado. Hoje, este soldado romano é celebrado, quase sempre, junto com São Nearco.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/07.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
