@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "data": "2027-01-08",
+  "gerado_em": "2027-01-02T07:09:34-03:00",
+  "calendario": {
+    "data": "2027-01-08",
+    "dia_semana": "Sexta-feira",
+    "tempo": "natal",
+    "tempo_nome": "Tempo do Natal",
+    "semana": null,
+    "cor": "branco",
+    "celebracao": "Tempo do Natal depois da Epifania",
+    "grau": "feria",
+    "ciclo_dominical": "B",
+    "ciclo_ferial": "I",
+    "misterios_do_dia": "dolorosos",
+    "cor_origem": "calculada"
+  },
+  "leituras": {
+    "primeira_leitura": {
+      "referencia": "1Jo 5,5-13",
+      "introducao": "Leitura da Primeira Carta de São João 5,5-13",
+      "aclamacao": null,
+      "texto": "Caríssimos,\n\nquem é o vencedor do mundo,\nsenão aquele que crê\nque Jesus é o Filho de Deus?\n\nEste é o que veio pela água e pelo sangue:\nJesus Cristo.\n(Não veio somente com a água,\nmas com a água e o sangue).\nE o Espírito é que dá testemunho,\nporque o Espírito é a Verdade.\n\nAssim, são três que dão testemunho:\n\no Espírito, a água e o sangue;\ne os três são unânimes.\n\nSe aceitamos o testemunho dos homens,\no testemunho de Deus é maior.\nEste é o testemunho de Deus,\npois ele deu testemunho a respeito de seu Filho.\n\nAquele que crê no Filho de Deus\ntem este testemunho dentro de si.\nAquele que não crê em Deus\nfaz dele um mentiroso,\nporque não crê no testemunho\nque Deus deu a respeito de seu Filho.\n\nE o testemunho é este:\nDeus nos deu a vida eterna,\ne esta vida está em seu Filho.\n\nQuem tem o Filho, tem a vida;\nquem não tem o Filho, não tem a vida.\n\nEu vos escrevo estas coisas\na vós que acreditastes no nome do Filho de Deus,\npara que saibais que possuís a vida eterna.\nPalavra do Senhor.\n</div",
+      "fonte": "CNBB"
+    },
+    "salmo": {
+      "referencia": "Sl 147",
+      "refrao": "Glorifica o Senhor, Jerusalém!",
+      "estrofes": [
+        "Glorifica o Senhor, Jerusalém! *\nÓ Sião, canta louvores ao teu Deus!",
+        "Pois reforçou com segurança as tuas portas, *\ne os teus filhos em teu seio abençoou.",
+        "a paz em teus limites garantiu *\ne te dá como alimento a flor do trigo.",
+        "Ele envia suas ordens para a terra, *\ne a palavra que ele diz corre veloz.",
+        "Anuncia a Jacó sua palavra, *\nseus preceitos, suas leis a Israel.",
+        "Nenhum povo recebeu tanto carinho, *\na nenhum outro revelou os seus preceitos."
+      ],
+      "texto": "Glorifica o Senhor, Jerusalém! *\nÓ Sião, canta louvores ao teu Deus!\n\nPois reforçou com segurança as tuas portas, *\ne os teus filhos em teu seio abençoou.\n\na paz em teus limites garantiu *\ne te dá como alimento a flor do trigo.\n\nEle envia suas ordens para a terra, *\ne a palavra que ele diz corre veloz.\n\nAnuncia a Jacó sua palavra, *\nseus preceitos, suas leis a Israel.\n\nNenhum povo recebeu tanto carinho, *\na nenhum outro revelou os seus preceitos.",
+      "fonte": "CNBB"
+    },
+    "segunda_leitura": null,
+    "evangelho": {
+      "referencia": "Lc 5,12-16",
+      "introducao": "Proclamação do Evangelho de Jesus Cristo segundo Lucas 5,12-16",
+      "aclamacao": "R. Aleluia, Aleluia, Aleluia.\nV. Jesus pregava a Boa-Nova, o Reino anunciando,\ne curava toda espécie de doenças entre o povo.",
+      "texto": "Aconteceu que Jesus estava numa cidade,\ne havia aí um homem leproso.\nVendo Jesus, o homem caiu a seus pés, e pediu:\n\"Senhor, se queres, tu tens o poder de me purificar\".\n\nJesus estendeu a mão, tocou nele,\ne disse:\n\"Eu quero, fica purificado.\"\nE, imediatamente, a lepra o deixou.\n\nE Jesus recomendou-lhe:\n\"Não digas nada a ninguém.\nVai mostrar-te ao sacerdote\ne oferece pela purificação\no prescrito por Moisés como prova de tua cura\".\n\nNão obstante, sua fama ia crescendo,\ne numerosas multidões acorriam para ouvi-lo e\nserem curadas de suas enfermidades.\n\nEle, porém, se retirava para lugares solitários\ne se entregava à oração.",
+      "fonte": "CNBB"
+    }
+  },
+  "audio": {
+    "salmo_audio_url": null,
+    "salmo_cifra_ou_melodia": null,
+    "salmo_video_id": null,
+    "salmo_video_titulo": null,
+    "liturgia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08.mp3?v=09a19a6f3936e3b4",
+    "creditos": [
+      {
+        "campo": "liturgia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      },
+      {
+        "campo": "homilia_audio_url",
+        "interprete": "Voz Dora (pf_dora)",
+        "canal": "Via Sacra — Voz Neural Kokoro-82M (Dora, pt-BR)",
+        "licenca": "Apache-2.0 (Kokoro-82M)"
+      }
+    ],
+    "fallback": "tts_local_pt_BR",
+    "liturgia_audio_marcas": {
+      "primeira_leitura": 0.0,
+      "salmo": 59.07,
+      "evangelho": 95.91
+    },
+    "liturgia_audio_hash": "09a19a6f3936e3b4",
+    "homilia_audio_url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08-homilia.mp3?v=2e0acee89abada0e",
+    "homilia_audio_hash": "2e0acee89abada0e",
+    "liturgia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08.mp3?v=09a19a6f3936e3b4",
+        "hash": "09a19a6f3936e3b4",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.07,
+          "evangelho": 95.91
+        }
+      },
+      "pm_alex": {
+        "hash": "5a5ce1841d78b9ce",
+        "marcas": {
+          "primeira_leitura": 0.0,
+          "salmo": 59.32,
+          "evangelho": 96.14
+        },
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08-pm_alex.mp3?v=5a5ce1841d78b9ce"
+      }
+    },
+    "homilia_vozes": {
+      "pf_dora": {
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08-homilia.mp3?v=2e0acee89abada0e",
+        "hash": "2e0acee89abada0e"
+      },
+      "pm_alex": {
+        "hash": "1175c66d386b2c1e",
+        "url": "https://cdn.jsdelivr.net/gh/julia-flima/ViaSacra@data/audio/2027-01-08-homilia-pm_alex.mp3?v=1175c66d386b2c1e"
+      }
+    }
+  },
+  "homilias": {
+    "vaticano": {
+      "titulo": "As palavras dos Papas",
+      "autor": "Papa Leão XIV",
+      "texto": "Cristo sacia verdadeiramente a fome da humanidade, a nossa fome de verdade e de vida. Ao mesmo tempo, o seu gesto ensina que nada se desperdiça quando é partilhado. A acumulação e o desperdício, por outro lado, são duas faces do mesmo mal: a ganância. Esta doença da alma faz perder o juízo, porque embriaga de riquezas, ao ponto de ignorar aqueles que choram de fome e clamam de sede. E assim, perante a opulência das coisas que perecem, estão as mãos estendidas de quem não tem o que comer, as casas incendiadas de quem não tem paz. No deserto da guerra e da arrogância, observemos com que benevolência o Senhor «ergueu os olhos ao céu», «pronunciou a bênção», «partiu os pães e deu-os» aos seus discípulos, para que os distribuíssem à multidão (...). Neste milagre da caridade, reconhecemos os gestos característicos de Jesus, que encontram na Última Ceia o seu ápice. Com efeito, nessa ocasião o Filho de Deus entrega-nos a sua própria vida, como nosso irmão na humanidade. Enquanto saboreamos a graça da Eucaristia, comprometamo-nos a testemunhar a sua beleza nos nossos gestos quotidianos, a começar pela bênção da mesa, quando partilhamos o pão em família e entre amigos. (...) Peçamos, portanto, à Virgem Maria, mãe atenciosa, que nos faça crescer na caridade, para que a ninguém falte o pão de cada dia.\n\n( Papa Leão XIV, Angelus de 2 de agosto de 2026 )",
+      "resumo": "Cristo sacia verdadeiramente a fome da humanidade, a nossa fome de verdade e de vida. Ao mesmo tempo, o seu gesto ensina que nada se desperdiça quando é partilhado. A acumulação e o desperdício, por outro lado, são duas faces do mesmo mal: a ganância. Esta doença da alma faz…",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/08.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    "cnbb": null,
+    "patristica": [
+      {
+        "autor": "Santo Agostinho",
+        "obra": "O Sermão do Senhor na Montanha, I, 1, 1",
+        "texto": "Quem meditar com piedade e sobriedade o sermão que Nosso Senhor Jesus Cristo pronunciou no monte, tal como o lemos no Evangelho segundo Mateus, encontrará nele, quanto aos bons costumes, a norma perfeita da vida cristã.",
+        "url": "https://www.newadvent.org/fathers/16011.htm",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (De Sermone Domini in Monte). Este trecho abre também a Catena Aurea de São Tomás de Aquino sobre Mt 5 em várias edições; curadoria aberta à comunidade."
+      },
+      {
+        "autor": "Santo Agostinho",
+        "obra": "Sermão 185 (no Natal do Senhor), 1",
+        "texto": "Desperta, ó homem: por ti Deus se fez homem. Estarias morto para sempre se Ele não tivesse nascido no tempo. Jamais serias libertado da carne do pecado se Ele não tivesse assumido a semelhança da carne do pecado.",
+        "url": "https://www.newadvent.org/fathers/",
+        "fonte": "Santos Padres e Doutores da Igreja (domínio público)",
+        "licenca": "Domínio público",
+        "nota": "Tradução livre do latim (Sermo 185) para fins devocionais."
+      }
+    ]
+  },
+  "santos": [
+    {
+      "nome": "S. Severino, abade, apóstolo de Nórico",
+      "resumo": "Nascido em uma nobre família romana da Nórica, hoje Áustria (séc. V), Severino viveu de modo austero, com esmolas e jejuns, unindo a ação à contemplação. Impressionados pela sua santidade, era ouvido por poderosos e até bárbaros. Fundou mosteiros, socorreu os pobres, defendeu aldeias dos bárbaros.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/08.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "nome": "S. Lourenço Justiniano, patriarca de Veneza",
+      "resumo": "Lourenço, primeiro Patriarca de Veneza, desde 1451, foi um grande reformador da Igreja, não com sermões, mas com a pena e o exemplo. Nobre de nascimento, não hesitou em pedir esmolas, com saio e alforje, chamando este seu gesto de \"vitória sobre si mesmo\". Foi canonizado por Alexandre VIII, em 1690.",
+      "url": "https://www.vaticannews.va/pt/santo-do-dia/01/08.html",
+      "fonte": "Vatican News (Português) — Dicastério para a Comunicação",
+      "licenca": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    }
+  ],
+  "fontes": [
+    {
+      "id": "cnbb",
+      "nome": "CNBB — Conferência Nacional dos Bispos do Brasil",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br",
+      "nota": "Textos litúrgicos reproduzidos para uso devocional e não comercial. Fonte: CNBB / Edições CNBB."
+    },
+    {
+      "id": "vaticannews",
+      "nome": "Vatican News (Português) — Dicastério para a Comunicação",
+      "url": "https://www.vaticannews.va/pt.html",
+      "nota": "© Libreria Editrice Vaticana / Dicastério para a Comunicação. Reprodução para fins pastorais e não comerciais, com citação da fonte e link para o original."
+    },
+    {
+      "id": "patristica",
+      "nome": "Santos Padres e Doutores da Igreja (domínio público)",
+      "url": "https://www.newadvent.org/fathers/",
+      "nota": "Obras em domínio público; traduções do projeto Via Sacra (GPL-3.0 / CC0 para o texto)."
+    }
+  ],
+  "url_original": "https://liturgiadiaria.edicoescnbb.com.br",
+  "status": {
+    "cnbb": "ok",
+    "vaticano": "ok",
+    "santo_do_dia": "ok",
+    "patristica": "ok"
+  }
+}
